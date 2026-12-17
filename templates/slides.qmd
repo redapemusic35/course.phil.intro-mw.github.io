@@ -1,0 +1,21 @@
+---
+title: "<font style='font-size:1em;'>🗓️ Week {{N}}<br/> {{TITLE}}</font>"
+subtitle: "{{< meta course.code >}} -- {{< meta course.title >}}"
+author: Prof. [Reynolds](#)
+institute: "{{< meta course.institution >}}"
+from: markdown+emoji
+format:
+  revealjs:
+    theme: moon
+    slide-number: true
+    incremental: true
+    auto-play-media: true
+    preview-links: auto
+    logo: /figures/icons/course_favicon.png
+    css: /css/styles_slides.css
+    footer: "{{< meta course.code >}} -- {{TITLE}}"
+---
+
+# {{TITLE}}
+
+*
