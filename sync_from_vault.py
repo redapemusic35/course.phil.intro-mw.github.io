@@ -6,9 +6,13 @@ named "Course site <repo folder>" (for example 01-Schedule/Course site 2026_intr
 per file, named "<week folder> <file>.md":
 
     week09 page.md                    ->  2026_intro/weeks/week09/page.qmd
+    topic04 notes.md                  ->  2027_intro/topics/topic04/notes.qmd
     week08-predicates slides.md       ->  2026_logic/weeks/week08-predicates/slides.qmd
     course site home page.md          ->  2026_intro/index.qmd
     rubric.md                         ->  2026_intro/weeks/rubric.qmd   (unless vault-sync.yml says otherwise)
+
+A course organized by topic also names its one slide-deck note in vault-sync.yml (deck:);
+it becomes <folder>/deck/slides.qmd, the "Course slides" link.
 
 Obsidian-only syntax ([[links]], ![[images]], > [!note] callouts, ==highlights==, %%comments%%,
 and Slides Extended speaker notes written as a "note:" line) is converted for Quarto on the way.
@@ -181,7 +185,10 @@ def attach_images(text, note, target, vault):
 
 
 def to_quarto(text):
-    """Convert Obsidian-only syntax, leaving code blocks and Quarto syntax alone."""
+    """Convert A course organized by topic also names its one slide-deck note in vault-sync.yml (deck:);
+it becomes <folder>/deck/slides.qmd, the "Course slides" link.
+
+Obsidian-only syntax, leaving code blocks and Quarto syntax alone."""
     parts = re.split(r"(^```.*?^```[ \t]*$)", text, flags=re.M | re.S)
     for n in range(0, len(parts), 2):
         p = parts[n]
@@ -211,9 +218,9 @@ def repo_path(course, name):
     special = course.get("paths", {})
     if name in special:
         return f"{folder}/{special[name]}" if special[name] else None
-    m = re.match(r"^(week\S*) (.+)$", name)
+    m = re.match(r"^((week|topic)\S*) (.+)$", name)
     if m:
-        return f"{folder}/weeks/{m.group(1)}/{m.group(2)}.qmd"
+        return f"{folder}/{m.group(2)}s/{m.group(1)}/{m.group(3)}.qmd"
     if name == "course site home page":
         return f"{folder}/index.qmd"
     return f"{folder}/weeks/{name}.qmd"
@@ -226,6 +233,15 @@ def plan(vault, slug, course):
         sys.exit(f"{slug}: no folder {base}")
     label = f"Course site {course['folder']}"
     found, skipped = {}, []
+    if course.get("deck"):
+        # the whole course's slides, one note anywhere in the course's vault folder
+        f = base / course["deck"]
+        if not f.is_file():
+            sys.exit(f"{slug}: deck note not found: {f}")
+        target = f"{course['folder']}/deck/slides.qmd"
+        text = f.read_text(encoding="utf-8").replace("\r\n", "\n")
+        text, images = attach_images(to_quarto(text), f, target, vault)
+        found[target] = (f, text, images)
     for d in sorted(base.rglob(label)):
         if not d.is_dir() or any(part in course.get("ignore_dirs", ["_archive"]) for part in d.relative_to(base).parts):
             continue

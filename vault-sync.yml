@@ -29,3 +29,9 @@ courses:
   aesthetics-2026:
     vault: Courses Database/Courses/Aesthetics
     folder: 2026_sc-aesthetics
+
+  intro-2027:
+    vault: Courses Database/Courses/Introduction to Philosophy
+    folder: 2027_intro
+    # the whole course's slides, one note (the "Course slides" link on the site)
+    deck: 04-Slides/Introduction to Philosophy --- Spring 2027.md

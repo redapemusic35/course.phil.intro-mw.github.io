@@ -22,7 +22,7 @@ format:
     footer: 'PHIL104Q -- Introduction to Logic'
 ---
 
-# Introduction to the Course
+# Introduction: A Philosophy of Awe and Wonder
 
 ::: {.notes}
 

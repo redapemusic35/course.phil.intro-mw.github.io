@@ -1,0 +1,18 @@
+---
+title: "{{< meta course.code >}} -- {{< meta course.title >}}"
+subtitle: "{{< meta course.term >}}"
+format: html
+---
+
+## 👋 Welcome
+
+Welcome to {{< meta course.title >}}. Each topic in the menu has its own notes page.
+
+## 📽️ Course slides
+
+All the slides for the course are in one slideshow: [open the course slides](deck/slides.qmd).
+Use the arrow keys to move through it, or press **M** for the slide menu.
+
+## 📬 Contact
+
+{{< meta course.instructor >}} -- {{< meta course.email >}}

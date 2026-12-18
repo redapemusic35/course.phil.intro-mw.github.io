@@ -18,6 +18,18 @@ Add a line to `weeks:` and run step 3. The folder, `page.qmd` and `slides.qmd` a
 pre-filled with the right week number, title, course code and Canvas link.
 Existing files are never overwritten.
 
+## Courses organized by topic (new courses)
+
+A course file with `layout: topics` lists `topics:` instead of `weeks:`. The sidebar then shows
+**📽️ Course slides** (one slideshow for the whole course) and one notes page per topic.
+
+- Topic notes: in the vault, `Course site <folder>/topicNN notes.md` -> `<folder>/topics/topicNN/notes.qmd`.
+- The deck: one vault note, named by `deck:` in vault-sync.yml -> `<folder>/deck/slides.qmd`.
+  Only `---` starts a new slide (headings stay inside their slide), as in Obsidian.
+- `<folder>/deck/_metadata.yml` is generated from the course file (title, theme, footer): don't edit it.
+- New courses (`--new`, or "New term from this course" in the Hub) are organized by topic;
+  the old course's weeks become its topics.
+
 ## Starting another course
 
     python3 build_course.py logic-2027 --new --from intro-2026

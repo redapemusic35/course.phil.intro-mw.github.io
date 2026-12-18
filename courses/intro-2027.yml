@@ -1,0 +1,51 @@
+# Drafted by Claude: Intro organized by topic, with one slide deck. Import into the MIHLab Hub
+# (Courses -> Import from GitHub) to manage it there; after that the Hub replaces this file.
+course:
+  slug: intro-2027
+  folder: 2027_intro
+  layout: topics
+  code: PHIL101B
+  title: Introduction to Philosophy
+  term: Spring 2027
+  instructor: Dr. Monty Reynolds
+  email: mreynolds1@stetson.edu
+  institution: Stetson University
+  lms: ''
+  meets: ''
+  slide_theme: moon
+extra_pages:
+- text: 🏠 Course home
+  href: index.qmd
+topics:
+- n: 1
+  title: 'Introduction: A Philosophy of Awe and Wonder'
+- n: 2
+  title: Contemplation and God's Goodness
+- n: 3
+  title: 'Modeling the Real Life: Narrative and the Limits of Analytic Philosophy'
+- n: 4
+  title: Belief, Knowledge, and Faith
+- n: 5
+  title: What can we know?
+- n: 6
+  title: What can we prove?
+- n: 7
+  title: Verificationism and the simulation hypothesis
+- n: 8
+  title: God and Existence
+- n: 9
+  title: Tradition and Apologia
+- n: 10
+  title: Analytic Theism and Quantum Measurements
+- n: 11
+  title: Virtual Narrative and Game Design
+- n: 12
+  title: Surviving the Self
+- n: 13
+  title: God and Other Minds
+- n: 14
+  title: Love thy Neighbor as Thyself
+- n: 15
+  title: Otherworldly-Redemption
+- n: 16
+  title: The Cognitive Revolution of 1989

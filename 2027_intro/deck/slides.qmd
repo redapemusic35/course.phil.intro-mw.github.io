@@ -1,0 +1,161 @@
+---
+type: slides
+course:
+  - Introduction to Philosophy
+---
+# Introduction to Philosophy --- Spring 2027
+
+---
+
+# 01. Introduction: A Philosophy of Awe and Wonder
+
+ > Wonder and awe are appropriate attitudes we can cultivate in response to living things. (De Cruz 2024, 154)
+
+Eleonore Stump calls this non-propositional knowledge and through it, a love of others can be cultivated.
+
+> It will be my contention that the sort of union of love appropriate to friendship among mentally fully functioning adult human beings requires two things: personal presence and mutual closeness. (Stump 2010, 109)
+
+::: {.notes}
+
+This course is called *The Slow Existential Death of a Spaceman*. There is a reason for this nomenclature. Scientists often use thought experiments. These are attempts to draw instruction from a process of hypothetical reasoning (Horowitz et al. 1991). Planning and imagination play important roles in many of the activities that we carry out on a daily basis. Some of these activities are associated with escape, daydreaming, and fantasy. However, many of the other ones are associated with learning and discovery. Sometimes our imaginative activities enable us to learn about what the world is like, including our place in it. This is the premise that this course is built on.
+
+Video games can, and often do, function as thought experiments. They can at one time be used to escape or daydream, but they can also be used to help us learn about the world as it is, for instance when we use them to model problems in metaphysics, values, epistemology, or the hard sciences.
+
+The first video game is likely *Tennis for Two* created in 1958 by the physicist William Higinbotham at the Brookhaven National Laboratory. The first ever space game was a collaboration between [Steve Russell](https://en.wikipedia.org/wiki/Steve_Russell_(computer_scientist)), Martin Graetz, Wayne Wiitanen, [Bob Saunders](https://en.wikipedia.org/wiki/Robert_Alan_Saunders), Steve Piner, and others, and involved two ships being controlled by human players navigating the gravity well of a star. 
+
+Games have come a long way since these early examples. Grand space games such as Eve Online, Elite Dangerous, and Star Citizen, are perhaps more often than not, called “space-sims” for short. They are also known as Mass Multi-Player Online games (MMOs). The persistent universe / space simulations Eve Online, Star Citizen and Elite Dangerous are large scale open universe games and whether an aspiration or actual description of a game developer’s aims, in addition to telling social elements, these games often possess physical elements such as gravity with various game engines replicating known physical laws in order to create immersive experiences for the player. 
+
+The in-game mechanics of space-sims likes Elite, Eve, and SC, often model not only real-world physical laws, but social ones. Eve Online entered the space-sim market on May 6, 2003 and as of 2008, for instance has had a robust player economy with a secondary real-world market value equal to about US$0.07 and US$0.08 per million ISK. ISK (Interstellar Kredit), is the in-game currency of Eve Online with Eve’s Gross Domestic Product equaling about 51 Trillion ISK, roughly 4 million US dollars [Information Operations in and around EVE Online]. This equates to about US$227.27 per user, an economy larger than several real-world nations [Information Operations in and around EVE Online; . Eve is also notable for the fact that not only do online content streamers cite Eve as their full-time occupation, but there are others who consider Eve their full-time occupation, performing the many monotonous tasks (grind) that players are expected to perform when they are just starting out.
+
+Elite Dangerous is a space-sim that differs from Eve owning to the player’s ability to extract resources from planets, moons and other space environments. As of the Odyssey expansion, now players can walk on planet and space station surfaces, conduct fps (first person shooter) activities, scan biological and geological data on terrestrial surfaces. Additionally, Frontier, the game studio that hosts Elite, is more hands-on regarding the player’s experiences in that they regularly initiate player campaigns like “The Thargoid Wars”. Elite uses a game engine that generates roughly 400 billion star systems in a 1:1 scale model of the Milky Way galaxy. These systems include planetary collisions, tidal forces, gravity mechanics simulations based on real-world astronomical data. All of these contributes the awe like experiences players frequently articulate having. These mechanics also are able to somewhat model the scale and vastness of our place in the universe. What this means is that players to date, have only explored about ~ 0.06 to ~ 0.07 percent of Elite’s simulated galaxy.
+
+MMOs such as Eve, Elite Dangerous and Star Citizen often host large numbers of players, enabling them to model complex social dynamics. As of 2008, Eve Online hosted around 236,000 active accounts with approximately 500,000 player characters. Sometimes collective play inside its single instanced universe can involve tens of thousands of players in a single activity. It is a virtual world set in science fiction where players pilot space ships as members of interplanetary corporations. It boasts of having over 5,000 solar systems each containing objects such as planets, space stations and moons and is notable for its robust and nearly complete player economy. Notably, raw materials are found (because they only spawn) in certain areas of the game’s virtual environment. Large player organizations control and conduct large inter-organizational conflicts for control over these materials. 
+
+The virtual space of Eve Online is divided into three categories based on how active non-player (computer controlled) law enforcement bodies are. High security space is inhabited by newer players or players with little to no in-game resources or experience, weapons, ships, and strategic partnerships, time spent grinding. Low security space is monitored but interstellar law is not enforced. Instead, players that commit infractions such as killing another player, receive restrictions on their ability to visit high security spaces. Lawless, or null sec is virtual space where crimes are ignored by computer controlled law enforcement. The most valuable in-game resources can be found here leading players to colonize and exploit these regions. Players therefore create alliances with one-another, self-organizing into player controlled organizations providing one another with support and social networking opportunities. These organizations practice their own forms of government and social strategy to ensure frictionless cooperative activity to exploit the game of its most valuable items. Strategies used by these corporations often include inter-corporate alliances that include shared foreign policy stances, military cooperation treaties and freedom of movement as well as trade agreements with members communicating with one another through third party external communication channels. 
+
+Conflicts between organizations do not only include active inter-organizational combat however, but can also include negotiations between two organizations [The three faces of Eve; Information Operations in and around EVE Online], espionage when a player from one organization infiltrates another and steals valuable intellectual property, players have been known to sow disinformation to opposing organizations and so on. It is often the case that during conflicts such as these that a character dies (i.e. a player loses the engagement). But what happens to the player afterwards? The majority of the items available to the player in order to successfully experience game play, such as ships, weapons, and ammunition, is provided by players who mine and manufacture raw materials to produce these in-game items. But this fact says nothing about the ontological status of the player's character. This raises a question then about the relationship between a player and their character. 
+
+Like most video games, MMOs often use some form of  “character regeneration” mechanic (or respawning) in order to allow the player to continuing playing the game after a particular defeat without too much loss. A game without this mechanic may at first blush appear strange. If the aim of video games is to sometimes model reality, which aspects of reality should it focus on and which can be ignored. Respawn mechanics tell us that the standard human life cycle can be discarded in favor of more dynamic game play. A character's birth and childhood are often not included in that character's narrative arc. In addition, the players death does not result in their loss of agency.
+
+In her book *Wonderstruck*, Helen De Cruz states that the emotions of wonder and awe are appropriate to cultivate as apt responses to living things. 
+
+> Wonder and awe are appropriate attitudes we can cultivate in response to living things. (De Cruz 2024, 154)
+
+In this respect, awe and wonder is a kind of virtue. A virtue for someone or something is a trait that makes that thing what it is. Famous examples of this include knives where the virtue of a knife is its sharpness. Is it necessary that a knife be sharp. For instance, we might ask ourselves whether a dull knife is a knife at all? Further, just because some trait is a virtue for some things, does not mean that that trait is a virtue for all things. A father possessing the trait of sharpness would not be virtuous. It is another open question whether or not a sharp father is a father at all. Another concept of virtue includes flourishing. What traits are possessed by a thing that allows it to live well, or to live a life of flourishing. For a thing to flourish, it has certain interests and requirements that are particular to its circumstances (Bendik-Keymer 2017).
+
+What is a video game? What is its ontological status? This course will focus on the application of permadeath in video games arguing that respawn mechanics are important to the ontological status of a given video game. At first, there are two distinct possibilities. The first says that video games are no different than other forms of media. These are called narratologists and they argue that video games are like other forms of media such as literature, and as such, should be judged on account of their plot, narrative and character development. The other possibility is ludic, here, video games are a form of play. The ontology of video games can best be understood by treating them as a unique form of media, one that encourages interactivity with game analysis focusing on the mechanics and the types of play that the mechanic enables [Notion/Moral Imagination and Hope Laboratory/Notero Advanced/Simulating Philosophy; Unit Operations An Approach to Videogame Criticism. Marcus Schulzke and other philosophers have pointed out that thought experiments can be used to assess myriad theoretical and empirical research questions, therefore interpreting games as thought experiments goes beyond strictly treating them as narratives or play since video games encourage audiences to give answers to the questions they pose.
+
+So central to our focus in this course, is the idea that we can use video games to "simulate philosophical reflection" (Schulzke 2014).  What I mean by simulating philosophical reflection, is the idea that we can cultivate the virtue of self-reflection by modeling it in a video game. But what is the virtue of self-reflection? What does it mean? For this, I will borrow a point defended by Eleonore Stump in her book *Wandering in Darkdness*.
+
+In *Wandering*, Stump tackles the problem of evil. What this argument concludes is that the existence of God is incompatible with the existence of evil. Stump rejects the moniker *evil* and adapts *suffering* as it is a concept that is more difficult to square with God's existence.
+
+1. There is suffering in the world.
+2. There is an omniscient, omnipotent, perfectly good God.
+3. There is no morally sufficient reason for an omniscient, omnipotent, perfectly good God to allow suffering in the world.
+
+According to Stump, what is bad about suffering is that it undermines or destroys what the sufferer centrally cares about. These include:
+
+- her own flourishing
+- the desires of her heart
+- or both
+
+Stump defends both an externalist conception of care and an internalist one. The externalist is concerned with "what we care about" while the internalist is more concerned with "what we are conscious of caring about". For instance, we can imagine someone who we regard as a "sufferer" even though the sufferer is unaware that they are suffering. Stump gives the example of a torture victim who is also subjected to sexual abuse. 
+
+> It is part of the horror of her story that she consents to what is in fact non-consensual sex. In this case, the evil suffered does not violate the will of the sufferer. It diminishes her and makes her less than the flourishing self she would be if she were to flourish. (Stump 2010, 8; see also Burkett 1997, 56–60)
+
+Stump goes on to focus on suffering as an objective element of what we care about which she concludes to be a desire for "the good of the beloved" and a desire for "union with the beloved". However, it is my worry that frustrating our desire for union with our beloved is not always sufficient to explain our suffering. There are many times wherein we are prevented from desiring union more generally since these two desires "require internal integration of the psyche" which itself is central to love and friendship (Stump 2010, 109). Further, I think that the sort of union mentioned here is rooted in an internal integration of the psyche which itself is rooted in a special kind of moral understanding.
+
+Eleonore Stump calls this special kind of moral understanding non-propositional knowledge and through it, a love of others can be cultivated.
+
+> It will be my contention that the sort of union of love appropriate to friendship among mentally fully functioning adult human beings requires two things: personal presence and mutual closeness. (Stump 2010, 109)
+:::
+
+---
+
+# 02. Contemplation and God's Goodness
+
+- 
+
+---
+
+# 03. Modeling the Real Life: Narrative and the Limits of Analytic Philosophy
+
+- 
+
+---
+
+# 04. Belief, Knowledge, and Faith
+
+- 
+
+---
+
+# 05. What can we know?
+
+- 
+
+---
+
+# 06. What can we prove?
+
+- 
+
+---
+
+# 07. Verificationism and the simulation hypothesis
+
+- 
+
+---
+
+# 08. God and Existence
+
+- 
+
+---
+
+# 09. Tradition and Apologia
+
+- 
+
+---
+
+# 10. Analytic Theism and Quantum Measurements
+
+- 
+
+---
+
+# 11. Virtual Narrative and Game Design
+
+- 
+
+---
+
+# 12. Surviving the Self
+
+- 
+
+---
+
+# 13. God and Other Minds
+
+- 
+
+---
+
+# 14. Love thy Neighbor as Thyself
+
+- 
+
+---
+
+# 15. Otherworldly-Redemption
+
+- 
+
+---
+
+# 16. The Cognitive Revolution of 1989
+
+- 
