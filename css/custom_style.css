@@ -3,6 +3,15 @@
   color: #ffffff;
 }
 
+/* Stetson logo in the margin: it is drawn for a white page, so give it a light card on the dark theme */
+#quarto-margin-sidebar .margin-header img,
+.quarto-margin-header img {
+  background: #ffffff;
+  border-radius: 0.75rem;
+  padding: 0.5rem 0.75rem;
+  max-width: 100%;
+}
+
 div.csl-entry {
   margin-top: 1rem;
 }
@@ -13,31 +22,31 @@ div.csl-entry a::before {
 }
 
 div.csl-entry a {
-  color: var(--bs-indigo);
+  color: #7DD3E8;
 }
 
 /* CSS */
 .button-61 {
     align-items: center;
     appearance: none;
-    border-radius: 4px;
+    border-radius: 9999px;
     border-style: none;
-    box-shadow: rgba(0, 0, 0, .2) 0 3px 1px -2px,rgba(0, 0, 0, .14) 0 2px 2px 0,rgba(0, 0, 0, .12) 0 1px 5px 0;
+    box-shadow: none;
     box-sizing: border-box;
-    color: var(--bs-white);
+    color: #0a1929;
     cursor: pointer;
     display: inline-flex;
-    font-family: Roboto,sans-serif;
+    font-family: Inter, system-ui, sans-serif;
     font-size: .875rem;
-    font-weight: 500;
-    height: 36px;
+    font-weight: 600;
+    min-height: 44px;
     justify-content: center;
     letter-spacing: .0892857em;
     line-height: normal;
     min-width: 64px;
     outline: none;
     overflow: visible;
-    padding: 0 16px;
+    padding: 0 24px;
     position: relative;
     text-align: center;
     text-decoration: none;
@@ -51,7 +60,8 @@ div.csl-entry a {
   }
   
   .button-61:hover {
-    box-shadow: rgba(0, 0, 0, .2) 0 2px 4px -1px, rgba(0, 0, 0, .14) 0 4px 5px 0, rgba(0, 0, 0, .12) 0 1px 10px 0;
+    background-color: #7DD3E8 !important;
+    box-shadow: 0 0 0 4px rgba(125, 211, 232, .18);
   }
   
   .button-61:disabled {
@@ -63,14 +73,15 @@ div.csl-entry a {
   }
   
   .button-61:not(:disabled) {
-    background-color: var(--bs-blue);
+    background-color: #4DBDD9;
   }
   
-  .button-61:focus {
-    box-shadow: rgba(0, 0, 0, .2) 0 2px 4px -1px, rgba(0, 0, 0, .14) 0 4px 5px 0, rgba(0, 0, 0, .12) 0 1px 10px 0;
+  .button-61:focus-visible {
+    outline: 2px solid #7DD3E8;
+    outline-offset: 3px;
   }
   
   .button-61:active {
-    box-shadow: rgba(0, 0, 0, .2) 0 5px 5px -3px, rgba(0, 0, 0, .14) 0 8px 10px 1px, rgba(0, 0, 0, .12) 0 3px 14px 2px;
-    background: var(--bs-blue);
+    box-shadow: none;
+    background: #3AA8C4;
   }

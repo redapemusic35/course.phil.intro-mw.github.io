@@ -141,7 +141,7 @@ def write_deck_settings(cfg):
         "institute": c.get("institution", ""),
         "from": "markdown+emoji",
         "format": {"revealjs": {
-            "theme": c.get("slide_theme") or "moon",
+            "theme": slide_theme(c, d),
             "slide-level": 0,
             "slide-number": True,
             "incremental": False,
@@ -155,6 +155,16 @@ def write_deck_settings(cfg):
         }},
     }
     (d / "_metadata.yml").write_text(DECK_SETTINGS_HEADER + yaml.safe_dump(meta, sort_keys=False, allow_unicode=True))
+
+
+def slide_theme(c, deck_dir):
+    """The course's slide theme. A built-in name (moon, dark...) is used as is; a path that starts
+    with / (e.g. /css/mihlab-slides.scss) means "from the top of this repo" and is rewritten relative
+    to the deck, because Quarto reads theme files relative to the document."""
+    theme = c.get("slide_theme") or "/css/mihlab-slides.scss"
+    if isinstance(theme, str) and theme.startswith("/"):
+        return os.path.relpath(ROOT / theme.lstrip("/"), deck_dir).replace(os.sep, "/")
+    return theme
 
 
 def write_missing_topics(cfg):

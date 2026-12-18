@@ -1,0 +1,114 @@
+/*-- scss:defaults --*/
+
+// MIHLab slide theme: same palette and type as mihlab.org and css/mihlab.scss.
+$mihlab-navy:       #0a1929;
+$mihlab-surface:    #0f2438;
+$mihlab-teal:       #4DBDD9;
+$mihlab-teal-light: #7DD3E8;
+$mihlab-text:       #e6f1f5;
+$mihlab-text-soft:  #a0c4d4;
+$mihlab-text-muted: #8aa9b8;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+$body-bg:      $mihlab-navy;
+$body-color:   $mihlab-text;
+$link-color:   $mihlab-teal-light;
+$selection-bg: rgba(125, 211, 232, 0.3);
+
+$font-family-sans-serif: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+$presentation-font-size-root: 32px;
+$presentation-line-height: 1.45;
+
+$presentation-heading-font:         $font-family-sans-serif;
+$presentation-heading-color:        #ffffff;
+$presentation-heading-font-weight:  700;
+$presentation-heading-text-transform: none;
+$presentation-heading-letter-spacing: -0.01em;
+$presentation-h1-font-size: 1.7em;
+$presentation-h2-font-size: 1.3em;
+$presentation-h3-font-size: 1.1em;
+
+$code-block-bg:          $mihlab-surface;
+$code-block-border-color: rgba(125, 211, 232, 0.14);
+$code-color:             $mihlab-teal-light;
+$code-bg:                transparent;
+
+/*-- scss:rules --*/
+
+.reveal .slide-number,
+.reveal .footer {
+  color: $mihlab-text-muted;
+  font-size: 0.45em;
+  letter-spacing: 0.06em;
+}
+.reveal .footer {
+  text-transform: uppercase;
+}
+.reveal .controls {
+  color: $mihlab-teal-light;
+}
+.reveal .progress {
+  color: $mihlab-teal;
+}
+
+// Section and title slides: a teal kicker line under the heading, like the preview
+.reveal .slides section h1::after,
+.reveal #title-slide .title::after {
+  content: "";
+  display: block;
+  width: 3.5rem;
+  height: 4px;
+  margin-top: 0.4em;
+  background: $mihlab-teal;
+  border-radius: 2px;
+}
+.reveal #title-slide .subtitle,
+.reveal #title-slide .institute,
+.reveal #title-slide .date {
+  color: $mihlab-text-soft;
+}
+.reveal #title-slide .subtitle {
+  font-size: 0.55em;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: $mihlab-teal-light;
+}
+
+.reveal h2 {
+  color: #ffffff;
+}
+.reveal h3,
+.reveal h4 {
+  color: $mihlab-teal-light;
+}
+.reveal strong {
+  color: #ffffff;
+}
+.reveal a {
+  text-decoration: underline;
+  text-decoration-color: rgba(125, 211, 232, 0.4);
+  text-underline-offset: 0.15em;
+}
+.reveal blockquote {
+  background: $mihlab-surface;
+  border-left: 4px solid $mihlab-teal;
+  border-radius: 0 0.75rem 0.75rem 0;
+  box-shadow: none;
+  color: $mihlab-text;
+  padding: 0.5em 1em;
+  width: auto;
+  font-style: normal;
+}
+.reveal .callout {
+  background: $mihlab-surface;
+  border-radius: 1rem;
+}
+.reveal table th {
+  color: $mihlab-teal-light;
+}
+.reveal table td,
+.reveal table th {
+  border-color: rgba(125, 211, 232, 0.14);
+}

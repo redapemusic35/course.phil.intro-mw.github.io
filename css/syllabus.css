@@ -14,12 +14,12 @@ table.syllabus tbody tr.even:last-child {
 }
 
 table.syllabus tr.odd {
-  background-color: var(--bs-blue);
-  color: var(--bs-white);
+  background-color: #0f2438;
+  color: #e6f1f5;
 }
 
 details.special {
-    border: 1px solid #aaa;
+    border: 1px solid rgba(125, 211, 232, 0.3);
     border-radius: 4px;
     padding: .5em .5em 0;
 }
@@ -35,6 +35,6 @@ details.special[open] {
 }
 
 details.special[open] summary {
-    border-bottom: 1px solid #aaa;
+    border-bottom: 1px solid rgba(125, 211, 232, 0.3);
     margin-bottom: .5em;
 }

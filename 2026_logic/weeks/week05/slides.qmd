@@ -14,7 +14,7 @@ format:
   revealjs:
     header-includes:
       - \usepackage{mathpartir}
-    theme: moon
+    theme: ../../../css/mihlab-slides.scss
     fig-responsive: true
     slide-number: true
     incremental: true
