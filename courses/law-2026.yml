@@ -1,15 +1,14 @@
-# Drafted by Claude from the course's week folders and slides, Dec 17, 2026.
-# Import it into the Hub (Course Publishing -> Import courses from GitHub) and edit it there;
-# from then on the Hub replaces this file on every publish.
+# Published from MIHLab Hub (Site Course 'law-2026').
+# Edit the course in the Hub: this file is replaced on every publish.
 course:
   slug: law-2026
   folder: 2026_law
   code: PHI 284
   title: Philosophy of Law
+  term: Spring 2026
   instructor: Dr. Monty Reynolds
   email: mreynolds1@stetson.edu
   institution: Stetson University
-  term: Spring 2026
   slide_theme: moon
 extra_pages:
 - text: 🏠 Course home
