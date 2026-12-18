@@ -132,4 +132,4 @@ course:
   institution: Stetson University
   lms: https://stetson.instructure.com/courses/38093
   meets: Mondays and Wednesdays, 10:30am - 11:45am
-  slide_theme: moon
+  slide_theme: /css/mihlab-slides.scss

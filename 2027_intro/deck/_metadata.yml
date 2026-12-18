@@ -6,7 +6,7 @@ institute: Stetson University
 from: markdown+emoji
 format:
   revealjs:
-    theme: moon
+    theme: ../../css/mihlab-slides.scss
     slide-level: 0
     slide-number: true
     incremental: false

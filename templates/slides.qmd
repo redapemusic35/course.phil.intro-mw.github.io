@@ -6,7 +6,7 @@ institute: "{{< meta course.institution >}}"
 from: markdown+emoji
 format:
   revealjs:
-    theme: moon
+    theme: ../../../css/mihlab-slides.scss
     slide-number: true
     incremental: true
     auto-play-media: true

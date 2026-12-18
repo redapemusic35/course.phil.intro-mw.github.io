@@ -61,4 +61,4 @@ course:
   institution: Stetson University
   lms: ''
   meets: ''
-  slide_theme: moon
+  slide_theme: /css/mihlab-slides.scss

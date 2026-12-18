@@ -9,7 +9,7 @@ course:
   instructor: Dr. Monty Reynolds
   email: mreynolds1@stetson.edu
   institution: Stetson University
-  slide_theme: moon
+  slide_theme: /css/mihlab-slides.scss
 extra_pages:
 - text: 🏠 Course home
   href: index.qmd
