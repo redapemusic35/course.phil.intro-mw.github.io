@@ -1,0 +1,31 @@
+# Where each course's pages live in the Obsidian vault. Read by sync_from_vault.py.
+# The vault is the place to edit course pages; the sync copies them into this repository.
+
+vault: C:\Users\Administrator\Desktop\Obsidian Vault
+
+# Vault notes skipped for every course (wildcards allowed)
+skip:
+  - "*backup*"
+
+courses:
+  intro-2026:
+    vault: Courses Database/Courses/Introduction to Philosophy
+    folder: 2026_intro
+
+  logic-2026:
+    vault: Courses Database/Courses/Logic
+    folder: 2026_logic
+    skip:
+      - "syllabus (*"          # importer copies; the syllabus page isn't in the repository yet
+      - "week05 page-2"
+      - "week05 slides-2"
+
+  law-2026:
+    vault: Courses Database/Courses/Philosophy of Law Courses
+    folder: 2026_law
+    paths:
+      paper-guidelines: paper-guidelines.qmd   # lives at the top of the course folder, not in weeks/
+
+  aesthetics-2026:
+    vault: Courses Database/Courses/Aesthetics
+    folder: 2026_sc-aesthetics

@@ -1,17 +1,12 @@
 ---
-title: "🗓️ Introduction to Logic, Week 05"
+title: "🗓️ Week 05 - PL Syntax, WFFs"
 ---
 
-In this first week, we will cover what you can expect to learn from this course and the course logistics: all you need to know about the structure of the lectures, classes, assessments, and how we will interact throughout this course.
-
-| Unit | Topic | Pages |
+||||
 |---|---|---|
-|1 | What is deductive logic? | 1-8 |
-|2 | Validity and soundness | 9-19 |
-| 3 | Forms of inference | 20 |
-| 4 | Proofs | 28 |
-
-In this first week, we will cover what you can expect to learn from this course and the course logistics: all you need to know about the structure of the lectures, classes, assessments, and how we will interact throughout this course.
+| 6-8 | Review and Connectives | |
+| 9 |PL syntax | 72 |
+| 11 | ‘P’s, ‘Q’s, ‘α’s, ‘β’s – and form again | 94 |
 
 ## 👨‍🏫 Lecture Slides
 

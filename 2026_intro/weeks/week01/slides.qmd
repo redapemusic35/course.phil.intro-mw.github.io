@@ -25,43 +25,14 @@ format:
 
 # Classical Propositional Logic
 
-## Syntax {.smaller}
-
-::: columns
-
-::: {.column style="display:inline-block;width:40%;height:60%;border-radius:1em;margin:1%;padding:1.5%;background-color:#f5f5f5"}
-<figure>
-    <img src="/figures/people/professor_octopus.png" alt="Photo of Professor Octopian" role="presentation" style="object-fit: cover;width:5em;height:5em;border-radius: 50%;font-size:1em;" class="img-responsive atto_image_button_text-bottom">
-    <figcaption>
-        <strong>Prof.&nbsp;<span><a href="#" target="_blank" class="external">Monty</a></span></strong>
-        <br/>Visiting Assistant Professor of Philosophy
-        <br/>Ask me about the ethics bowl team!
-    </figcaption>
-</figure>
-:::
-
-::: {.column style="width:50%;font-size:0.85em;margin-left:3%;"}
-- PhD in Philosophy, AOS: Moral Epistemology
-- **Background**: Played in a lot of bands (not well)
-- Former **Many**
-
-<span class="tag" style="background-color:var(--quarto-hl-st-color)">deep ocean</span>
-<br/>
-<span class="tag" style="background-color:var(--quarto-hl-fu-color)">engineering</span>
-<br/>
-<span class="tag" style="background-color:var(--quarto-hl-dv-color)">octopus</span>
-
-:::
-
-:::
-
-
+---
 # Course Materials
 
 **Required**
 
 John Nolt's *Logics* 2nd Edition (pdf)
 
+---
 # Course Requirements
 
 ---
@@ -78,6 +49,8 @@ John Nolt's *Logics* 2nd Edition (pdf)
 
 ***Homework set 4: *** Thursday, Nov 25, Week 14
 
+---
+
 ## 2 Exams
 
 * 300 points (50% of final grade)
@@ -86,6 +59,7 @@ John Nolt's *Logics* 2nd Edition (pdf)
 
 ***Final Exam:*** Thursday, Dec 9, Week 16
 
+---
 ## Attendance
 
 5% percent of total grade
@@ -102,20 +76,24 @@ John Nolt's *Logics* 2nd Edition (pdf)
 
 * 8 or more unexcused absences: 0 points
 
+---
+
 ## Seeking out Help
 
 * 5% percent
 
 This course has a TA. You will receive pts for scheduling time to meet with the TA and asking for help on at least 1 assignment.
 
+---
+
 ## Make Up
 
 Make up exams are available for University officially excused absences. (*See syllabus*).
 
+---
+
 ## Final Letter Grade
 
-:::::::::::::: {.columns}
-::: {.column width="50%"}
 ***Total points out of 600***
 
 * 2 exams worth 300 points total.
@@ -123,8 +101,6 @@ Make up exams are available for University officially excused absences. (*See sy
 * Attendance, 30 points
 * At least 1 office Hours visit, 30 points
 
-:::
-::: {.column width="50%"}
 ***Grading Scale***
 
 | A+ 97-100% | B+ 87-89% |
@@ -135,13 +111,12 @@ Make up exams are available for University officially excused absences. (*See sy
 | C 73-76%   | D 63-66%  |
 | C- 70-72%  | D- 60-62% |
 | F <59%     |           |
-:::
-::::::::::::::
 
+---
 ## Assignment Schedule
 
 | Week | Date        | Chapter/Section     | Assignment   |
-|------+-------------+---------------------+--------------|
+| ---- | ----------- | ------------------- | ------------ |
 | 2    | Sep 8       | Chapter 2           | Ex. 2.1.1    |
 | 5    | Sep 22      | Chapter 3           | Ex. 3.3.1    |
 | 6    | Oct 1       | Chapter, 1,2, and 3 | 1st Exam     |
@@ -150,6 +125,7 @@ Make up exams are available for University officially excused absences. (*See sy
 | 14   | Nov 26      | Chapter 8           | From Chapter |
 | 16   | Finals Week | Cumulative          | Final Exam   |
 
+---
 ## Course Schedule
 
 * Each chapter has exercises.
@@ -157,6 +133,8 @@ Make up exams are available for University officially excused absences. (*See sy
 * The one's that are required need to be turned in by the night before the second class meeting of that week.
 * This will give me the weekend to grade and return feedback the following class meeting.
 * If you have trouble with any of the assignments, whether required or recommended, bring them to office hours either mine or the Grey's.
+
+---
 
 ## Advice
 
@@ -166,9 +144,13 @@ Make up exams are available for University officially excused absences. (*See sy
 * Keep up with the assignment schedule.
 * Cramming will not be a helpful way to prepare for the exams in this course.
 
+---
+
 # Early Logics
 
 A deduction is speech (logos) in which, certain things having been supposed, something different from those supposed results of necessity because of their being so. (Prior Analytics I.2, 24b18–20)
+
+---
 
 # Some Early Logic Manuals
 
@@ -178,6 +160,8 @@ A deduction is speech (logos) in which, certain things having been supposed, som
 * Posterior Analytics
 * Topics
 * On Sophistical Refutations
+
+---
 
 ## The Elimination of Metaphysics
 
@@ -189,25 +173,25 @@ phy would lead one to suppose. For if there are any questions which science
 leaves it to philosophy to answer, a straightforward process of elimination
 must lead to their discovery. [Alfred Jules Ayer, *Language, Truth, and Logic*]
 
-## What Makes a Sentence Meaningful?
+---
 
-::: {.incremental}
+## What Makes a Sentence Meaningful?
 
 Consider:
 
-- > ‘the Absolute enters into, but is itself incapable of, evolution and progress’,
+> ‘the Absolute enters into, but is itself incapable of, evolution and progress’,
 
 - or one cannot conceive of an observation which would enable one to determine whether the Absolute did, or did not, enter into evolution and progress.
 
-:::
+---
 
 ## Criterion of Verifiability
 
-::: {.incremental}
 * A sentence is meaningful when it is factually significant.
 * In order to determine whether a sentence is facutally significant?
 * It must be empirically verifiable
-:::
+
+---
 
 # What's the point?! What is Logic!? {.bigger}
 
@@ -215,9 +199,13 @@ Consider:
 * Book says logic is the study of reason.
 * Words are the language of thought.
 
+---
+
 ## What is a good thought?
 
 > We need only formulate the criterion which enables us to test whether a sentence expresses a genuine proposition about a matter of fact, and then point out that the sentences under consideration fail to satisfy it. [Criterion of Verifiability]
+
+---
 
 ## Ayer's Attempt
 
@@ -226,36 +214,38 @@ significant to any given person, if, and only if, he knows how to verify the
 proposition which it purports to express—that is, if he knows what observations would lead him, under certain conditions, to accept the proposition
 as being true, or reject it as being false.
 
+---
+
 ## What is a proposition?
 
 ## Some Possibilities
 
-::: {.incremental}
 * Sentences
 * Words
 * Indicatives
 * Imperatives
 * Declarative Statements
-:::
+
+---
 
 ## A statement that is true or false
 
 * Ways to determine whether a statement is true or false.
 
-::: {.incremental}
 * Understand the historical meaning.
 * See the truth of what it purports with your own eyes.
 * Perhaps trust the testimonial source.
 * ?
-:::
+
+---
 
 ## But can you *empirically* prove the original moon landing?
 
-::: {.incremental}
 * Or that every single bird you see is not a mechanical robot?
 * That the earth is not flat?
 * Yes you can.
-:::
+
+---
 
 ## Through Argument
 
@@ -264,35 +254,43 @@ as being true, or reject it as being false.
 * One is a conclusion
 * Both premises and conclusions are propositions
 
+---
+
 ## All women are mortal
 
-::: {.incremental}
+
 * Can this be verified?
 * Can ***we*** verify it?
-:::
 
 ---
 
-::: {.incremental}
--< All women are mortal
--< I am a woman
--< I am mortal
-:::
+
+- All women are mortal
+- I am a woman
+- I am mortal
+
+---
 
 ### Is this a good argument? Why?
 
 Is it a good argument if I am the speaker?
+
+---
 
 ## There are two ways to evaluate an argument
 
 * Is it valid?
 * Is it sound?
 
+---
+
 # Review
 
 ## August 28
 
 ~~:• 1.1: What is Logic?~~
+
+---
 
 ### Review Some Exercises
 

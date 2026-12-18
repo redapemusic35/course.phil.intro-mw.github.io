@@ -1,17 +1,14 @@
 ---
-title: "🗓️ Introduction to Logic, Week 08"
+title: "🗓️ Week 08 - Translations and QL Proofs"
 ---
 
-In this first week, we will cover what you can expect to learn from this course and the course logistics: all you need to know about the structure of the lectures, classes, assessments, and how we will interact throughout this course.
-
-| Unit | Topic | Pages |
+||||
 |---|---|---|
-|1 | What is deductive logic? | 1-8 |
-|2 | Validity and soundness | 9-19 |
-| 3 | Forms of inference | 20 |
-| 4 | Proofs | 28 |
-
-In this first week, we will cover what you can expect to learn from this course and the course logistics: all you need to know about the structure of the lectures, classes, assessments, and how we will interact throughout this course.
+| 29 | Simple translations | 271 |
+| 30 | More on translations | 282 |
+|| Interlude: Arguing in QL | 290 |
+| 31 | Informal quantifier rules | 293 |
+| 32 | QL proofs | 299 |
 
 ## 👨‍🏫 Lecture Slides
 

@@ -1,6 +1,6 @@
 ---
-subtitle: "PHIL104Q -- Classical Propositional Logic, (Semantics)"
-title: "<font style='font-size:1em;'>🗓️ Week 03<br/> Introduction</font>"
+subtitle: "PHIL104Q -- Logical validity, Propositions, forms, and connectives"
+title: "<font style='font-size:1em;'>🗓️ Week 04<br/> Informal to Formal Logic</font>"
 author: Prof. [Reynolds](#)
 institute: '[Stetson University](#)'
 date: 02 September 2026
@@ -8,7 +8,7 @@ date-meta: 14 March 2023
 date-format: "MMM DD YYYY"
 toc: false
 toc-depth: 1
-toc-title: "Argument Forms, Formalization, Formation Rules:"
+toc-title: "Logical validity, props and forms, connectives"
 center-title-slide: false
 from: markdown+emoji
 format:
@@ -22,365 +22,483 @@ format:
     preview-links: auto
     logo: /figures/icons/course_favicon.png
     css: /css/styles_slides.css
-    footer: 'PHIL104Q -- Introduction to Logic'
+    footer: 'PHIL104Q -- Informal to Formal Logic'
 ---
 
-# Classical Propositional Logic
+# Logical Validity
 
-## Semantics
-
-* Semantics is the Study of Meaning
-
-::: {.notes}
-
-* How do you define meaning?
-
-* How does the book define meaning?
-
-> The logical meaning of an expression is usually understood as its contribution to the truth or falsity of sentences in which it occurs. [31]
-
-* Meaning is a characterization of the meaning of the use of logical operators within a given sentence.
-
-What this correlates to, I think, is a question about how a logical operator attirbutes truth or falsehood to a sentence.
-
-For instance, in what situations would the sentence "James knows that God exists" be true?
-
-How might we imagine various sentences that confirm the truth of *P*?
-
-> One day, I asked James 'do you know who God is?' He said yes and then pointed down at a rock. I then asked James 'does God exist?' Again he pointed down at the rock and said yes, 'God exists'.
-
-Is the sentence 'James knows God exists', true in this situation?
-
-In otherwords, the meaning of a term is its ***'truth conditions'***
-
-What are truth conditions? The meaning of a term. Conditions on which a proposition is true or false.
-
-> The truth conditions for a term are rules which specify the possible situations in which sentences containing that term are true and the possible situations in which sentences containing that term are false.
-
-> In this section, we will give the truth-conditional semantics for the five logical operators introduced in the previous section.
-
-:::
-
-## Truth Conditions
-
-> The truth value of a conjunction is T in a given situation iff the truth value of each of its conjuncts is T in that situation.
-
-and
-
-> The truth value of a conjunction is F in a given situation iff one or both of its conjuncts does not have the value T in that situation.
+* logically valid arguments are deductively valid
+* but not all deductively valid arguments are logically valid
 
 ---
 
-### Interpretations
+::: {.r-fit-text}
 
-::: {.notes}
-
-* How do we give meaning to a sentence letter such as *P*, or *Q*?
-
-* We first look at a distinction between statements of natural language and their abstraction via formal logic.
-
-*W & H* could mean 'it's Wednesday and it's hot' or 'Water is H$_2$O'
-
-We use ***Interpretations*** to associate sentence letters with statements of natural language.
+1. Vocabulary such as: 'all' and 'some', 'and' and 'or' and 'if', that does not refer to specific things, properties or relations, are topic-neutral
+2. An inference step is logically valid iff it is deductively valid
+   * given how the topic-neutral notions occur in the premisses and conclusion
+   * ***and*** some premisses logically entail a certain conclusion if the inference form premisses to conclusion is logically valid.
+3. A proposition is logically necessary iff it is necessarily true, in virtue of how topic-neutral notions feature in it.
+4. We only need to concern ourselves with validity which depends on uncontroversially topic-neutral vocabulary: 'all', 'some', 'and' and 'or' etc.
+5. We will accept that our given definitions of validity lead to strange arguments
 
 :::
 
 ---
 
-### Valuation: '$\upsilon$'
+We will accept that our given definitions of validity lead to strange arguments
 
-***Valuations***, are needed to make 'sense of the notion of a possible situation'.
+> Jack is married. Jack is not married. So th eworld will end tomorrow!
 
-> A ***valuation*** of a formula or set of formulas of propositional logic is an assignment of one and only one of the truth values T and F to each of the sentence letters occuring in that formula or any formula of that set.
+* The above is logically valid given our definition in 2.1:
 
-::: {.notes}
+* An inference step is *valid* iff there is no possible situation in which its premises would be true and its conclusion false.
 
-* Start by defining the meanings of each logical operator
+---
 
-* Begin with conjunction operator
+* Deductive Validity: An inference step is *valid* iff there is no possible situation in which its premises would be true and its conclusion false.
+* Logical Validity: Arguments whose load-bearing principles of inference can be laid out using only topic-neutral notions.
+* Logical Validity: Patterns of reasoning that can be used when talking about any subject matter at all.
+* Logical Validity: Universally applicable patterns of reasoning
+
+---
+
+Therefore:
+
+* An inference step is logically valid if and only if it is deductively valid in
+virtue of the way that topic-neutral notions occur in the premisses and
+conclusion.
+
+## Topic Neutral Terminology
+
+Vocabulary like 'all' and 'some' and 'or', 'not' and 'if' etc.
+
+* does not refer to specific things, properties or relations,
+* useful for discussing any topic (topic neutral)
+
+---
+
+Deductively Valid:
+
+1. Jill is a mother
+2. So, Jill is a parent
+
+---
+
+Logically Valid:
+
+1. Anything that is a mother is a parent
+2. Jill is a mother
+2. So, Jill is a parent
+
+---
+
+Consider:
+
+
+1. Any *m* is a *p*
+2. [Jill] is a *m*
+2. So, [Jill] is a *p*
+
+---
+
+1. Any *m* is a *p*
+2. Bob is a mother
+3. So Bob is a parent
+
+---
+
+1. Jack is a bachelor
+2. So Jack is unmarried
+
+---
+
+> How can we show that an unobviously valid inference is logically valid? By
+a suitable proof, of course – meaning a proof where the pattern of inference used
+at each step can be displayed using a purely logical schema.
+
+---
+
+Logically Valid:
+
+1. Anything that is a mother is a parent
+2. Jill is a mother
+2. So, Jill is a parent
+
+---
+
+Consider:
+
+
+1. Any *m* is a *p*
+2. [Jill] is a *m*
+2. So, [Jill] is a *p*
+
+---
+
+1. Any *m* is a *p*
+2. Bob is a *m*
+3. So Bob is a *p*
+
+---
+
+1. Jack is a bachelor
+2. So Jack is unmarried
+
+---
+
+Proof:
+
+1. A bachelor is an unmarried male
+2. Jack is a bachelor
+3. So Jack is a male (from 2)
+4. So Jack is unmarried (from 1, 2, 3)
+
+---
+
+1. A *b* is a (*u* and *m*)
+2. Jack is a *b*
+3. So Jack is a (*u* and *m*)
+
+---
+
+# Exercises
+
+(1) Only [logicians] are [wise]. (premiss)
+(2) Some [philosophers] are not [logicians]. (premiss)
+(3) All [who love Aristotle] are [wise]. (premiss)
+(4) All [who love Aristotle] are [logicians]. (from 1, 3)
+(5) Some [philosophers] do not [love Aristotle]. (from 2, 5)
+(6) Some of those [who don’t love Aristotle] are [philosophers]. (from 6)
+
+---
+
+(1) Only l's are w. (premiss)
+(2) Some p's are not l's. (premiss)
+(3) All who A are w. (premiss)
+(4) If w then l (from 1)
+(5) All who A are l's. (from 1, 3)
+(6) Some p's are not A. (from 2, 4)
+(7) Some who are not A are p's. (from 5)
+
+---
+
+1. The Battle of Hastings happened before the Battle of Waterloo.
+2. The Battle of Marathon happened before the Battle of Hastings.
+3. Hence the Battle of Marathon happened before the Battle of Waterloo.
+
+---
+
+1. The H before the W.
+2. The M before the H.
+3. The M before the W.
+
+---
+
+1. Jane is no taller than Jill.
+2. Jill is no taller than Jo.
+3. Jo is no taller than Jane.
+4. So Jane, Jill and Jo are the same height.
+
+---
+
+1. Jane is taller than Jill.
+2. Jill is taller than Jo
+3. Jo is taller than Jane.
+4. So Jane, Jill and Jo are the same height.
+
+---
+
+::: {.r-text-fit}
+
+1. J is [more t than] I.
+2. I is [more t than] O.
+3. O is [more t than] J.
+4. J is [more t than] O. (from 1, 2)
+5. J is [more t than] J. (say what?! That's insane!)
+6. But is it though?
+7. Depends on what [more t than] means.
+8. So not deductively valid and therefore not logically valid.
 
 :::
 
 ---
 
-### First Remember:
+Why?
 
-> The truth value of a conjunction is T in a given situation iff the truth value of each of its conjuncts is T in that situation.
+'is [more t than]' is a predicate:
 
-and
-
-> The truth value of a conjunction is F in a given situation iff one or both of its conjuncts does not have the value T in that situation.
+![Predicate](./../../../figures/logic/predicate.png)
 
 ---
 
-#### Therefore, there are four valuations, $\upsilon$, of a formula that contains two propositions as shown below:
+Is 'is' a predicate?
 
-::: columns
-
-::: {.column style="display:inline-block;width:40%;height:60%;border-radius:1em;margin:1%;padding:1.5%;background-color:#f5f5f5"}
-<figure>
-| W | H |
-|---+---|
-| T | T |
-| T | F |
-| F | T |
-| F | F |
-</figure>
-:::
-
-::: {.column style="width:50%;font-size:0.85em;margin-left:3%;"}
-<img src="/figures/people/walker.webp" alt="Photo of Professor Octopian" role="presentation" style="object-fit: cover;width:5em;height:5em;border-radius: 50%;font-size:1em;" class="img-responsive atto_image_button_text-bottom">
-<span class="tag" style="background-color:var(--quarto-hl-st-color)">***W*** is True and ***H*** is True
-</span>
-<br/>
-<span class="tag" style="background-color:var(--quarto-hl-fu-color)">***W*** is True, but ***H*** is False</span>
-<br/>
-<span class="tag" style="background-color:var(--quarto-hl-fu-color)">***W*** is False, but ***H*** is True</span>
-<br/>
-<span class="tag" style="background-color:var(--quarto-hl-fu-color)">***W*** is False and ***H*** is False
-</span>
-
-
-:::
-
-:::
-
-::: {.notes}
-
-* Each valuation defines a situation
-
-1. There is some situation where ***W***, say 'Walker is a Texas Ranger', and ***H***, 'Walker wears a hat', are both true.
-
-2. But there is another situation where 'Walker is a Texas Ranger', but 'Walker does not wear a hat'.
-
-3. Another where 'Walker is not a Texas Ranger, but 'does wear a hat'.
-
-4. and another where 'Walker is not a Texas Ranger', nor does he wear a hat.
-
-:::
+John 'is' tall.
 
 ---
 
+1. Someone loves Alex.
+2. But Alex loves no-one.
+3. The person who loves Dr Jones, if anyone does, is Dr Jones.
+4. So Alex isn’t Dr Jones.
 
-::: columns
-
-::: {.column }
-<img src="/figures/people/walker.webp" alt="Photo of Professor Octopian" role="presentation">
-:::
-
-::: {.column style="width:100%;font-size:0.85em;margin-left:3%;"}
-<span class="tag" style="background-color:var(--quarto-hl-st-color)">'Walker is a Texas Ranger', and 'wears a hat'.
-</span>
-<br/>
-<span class="tag" style="background-color:var(--quarto-hl-fu-color)">'Walker is a Texas Ranger', and 'does not wear a hat'.
-</span>
-<br/>
-<span class="tag" style="background-color:var(--quarto-hl-fu-color)">'Walker is not a Texas Ranger', and 'does wear a hat'.
-</span>
-<br/>
-<span class="tag" style="background-color:var(--quarto-hl-fu-color)">'Walker is not a Texas Ranger', and 'does not wear a hat'.
-</span>
-:::
-
-:::
-
-## How do the truth values of sentences containing a given logical operator depend on the truth values of their components. {.center}
-
-::: {.notes}
-
-As we have seen, a ***valuation*** is a pattern of truth values.
-
-:::
-
-## We've seen this before:
-
-> The truth value of a conjunction is T $\underline{\text{on a given valuation}}$ iff the truth value of each of its conjuncts is T in that situation.
-
-and
-
-> The truth value of a conjunction is F $\underline{\text{on a given valuation}}$ iff one or both of its conjuncts does not have the value T in that situation.
-
-## Valuation ***Rules***
-
-> Because these more abstract truth conditions are stated in terms of valuations, they are often referred to as ***valuation rules***.
-
-## As we've seen,
-
-* $\upsilon$ stands for ***valuation***
-
-and
-
-* Greek letters stand for formulas
-
-## So instead of writing,
-
-<p class="fragment" data-fragment-index="1">The truth value of a conjunction is T $\underline{\text{on a given valuation}}$ iff the truth value of each of its conjuncts is T on that valuation.</p>
-
-<p class="fragment" data-fragment-index="2">or</p>
-
-<p class="fragment" data-fragment-index="3">The truth value of a disjunction is T $\underline{\text{on a given valuation}}$ iff the truth value of at least one of its disjuncts is T on that valuation.</p>
-
-# We use
-
-$\upsilon$($\phi$ $\&$ $\psi$) = T iff both $\upsilon$($\phi$) = T and $\upsilon$($\psi$) = T.
-
-## Where
-
-<p class="fragment" data-fragment-index="1">$\upsilon$($\phi$) = T</p>
-
-<p class="fragment" data-fragment-index="2">and</p>
-
-<p class="fragment" data-fragment-index="3">$\upsilon$($\psi$) = T</p>
-
-## and
-
-$\upsilon$($\phi$ $\&$ $\psi$) = F iff $\underline{\text{either}}$ $\upsilon$($\phi$) = F or $\upsilon$($\psi$) = F, or both.
-
-or
-
-$\upsilon$($\phi$ $\&$ $\psi$) = F iff $\underline{\text{either}}$ $\upsilon$($\phi$) $\neq$ T or $\upsilon$($\psi$) $\neq$ T, or both.
-
-
-::: {.notes}
-
-* If you read the footnote, you'd realize I did it the other way.
-
-$\upsilon$($\phi$ $\&$ $\psi$) = F iff $\underline{\text{either}}$ $\upsilon$($\phi$) $\neq$ T or $\upsilon$($\psi$) $\neq$ T, or both.
-
-
-:::
 ---
 
-### In otherwords,
+1. Someone l's A.
+2. But A l's n.
+3. The p who l's D, if anyone does, is D.
+4. If anyone l's D, then D l's D. (from 3)
+  1. If any *x* l's D, then D l's D. (from 4)
+5. A does not l any *x* (from 2)
+6. A does not l D.
+7. A is not D (4, 6)
 
-$\upsilon$($\phi$ $\&$ $\psi$) = F
+---
 
-<p class="fragment" data-fragment-index="1">***If and only If either***
-</p>
+1. Whoever respects Socrates respects Plato too.
+2. All who respect Euclid respect Aristotle.
+3. No one who respects Plato respects Aristotle.
+4. Therefore Jo respects Euclid if she doesn’t respect Socrates.
 
-<p class="fragment" data-fragment-index="2">$\upsilon$($\phi$) = F</p>
+---
 
-<p class="fragment" data-fragment-index="3">or</p>
+1. Whoever respects Socrates respects Plato too.
+2. All who respect Euclid respect Aristotle.
+3. No one who respects Plato respects Aristotle.
 
-<p class="fragment" data-fragment-index="4">$\upsilon$($\psi$) = F</p>
+---
 
-<p class="fragment" data-fragment-index="5">or both</p>
+1. All respects S respects P too.
+2. All who respect E respect A.
+3. No one who respects P respects A.
 
-## Finally, Truth Tables
+---
 
-In tabular form, the previous rules can be expressed in the following way:
+1. All S's are P's.
+2. All E's are A's.
+3. No P's are A's.
+4. No S's are A's. (from 1 and 3)
+5. No S's are E's (from 2, and 4)
+6. Therefore, if S than not E (from 5)
 
-| $\phi$ | $\psi$ | ($\phi$ | $\&$ | $\psi$) |
-|--------+--------+---------+------+---------|
-| T      | T      |         | T    |         |
-| T      | F      |         | F    |         |
-| F      | T      |         | F    |         |
-| F      | F      |         | F    |         |
+---
 
-## Truth Conditions for the Negation Operator
+But look at the original conclusion:
 
-$\upsilon$($\neg\phi$) = T iff $\upsilon$($\phi$) $\neq$ T.
+1. Whoever respects Socrates respects Plato too.
+2. All who respect Euclid respect Aristotle.
+3. No one who respects Plato respects Aristotle.
+4. Therefore Jo respects Euclid if she doesn’t respect Socrates.
 
-$\upsilon$($\neg\phi$) = F iff $\upsilon$($\phi$) = T.
+---
 
-| $\phi$ | $\neg\phi$ |
-|--------+------------|
-|        |            |
-| T      | F          |
-|        |            |
-| F      | T          |
-|        |            |
+::: {.r-text-fit}
 
-## Disjunction, 'Or'
+In other words:
 
-Inclusive
-
-* Either . . . or . . ., possibly both
-
-Exclusive
-
-* Either . . . or . . ., not both
-
-::: {.notes}
-
-Four is both even and square, so
-
-Four is either an even number or a square number, or both.
-
-So you can mark it both wrong and right.
+1. All S's are P's.
+2. All E's are A's.
+3. No P's are A's.
+4. No S's are A's. (from 1 and 3)
+5. No S's are E's (from 2, and 4)
+6. Therefore, E if not S
+7. (Or rather) If not S then E (from 6)
+8. (not this) If S than not E
 
 :::
 
 ---
 
-latin *vel* is inclusive sense of or, whereas latin *aut* is the exclusive sense.
+::: {.r-text-fit}
 
-> Licet tibi habere aut vim aut laetitiam.
-
-* "You are allowed to have either power or happiness but definitely not both, and this is a matter of fact."
-
-
-::: {.notes}
-
-This means, "You are allowed to have either power or happiness but definitely not both, and this is a matter of fact."
-
-:::
-
----
-
-<p class="fragment" data-fragment-index="1">Licet tibi habere vel vim vel laetitiam.</p>
-
-<p class="fragment" data-fragment-index="2">quī aethēr vel caelum nōminātur, which is called aether or heaven</p>
-
-::: {.notes}
-
-This conflicts with the idea of other possibilities, though (introduced through the use of licet), so while probably possible, it isn't recommended.
-
-But there is a distinction between subjective and objective inclusivity and exclusivity. So the following example is more illustrative.
+1. Whoever respects Socrates respects Plato too.
+2. All who respect Euclid respect Aristotle.
+3. No one who respects Plato respects Aristotle.
+4. No one who respects Socrates respects A
+5. No one who respects Socrates respects Euclid
+6. Therefore, Jo respects Euclid if she doesn’t respect Socrates.
+7. (Or rather) Therefore, If Jo does not respect Socrates, then she respects Euclid.
 
 :::
 
 ---
 
-## $\upsilon$($\phi$ $\lor$ $\psi$) = T iff $\underline{\text{either}}$ $\upsilon$($\phi$) = T or $\upsilon$($\psi$) = T, or both. {.center .smaller}
-
-## $\upsilon$($\phi$ $\lor$ $\psi$) $\neq$ T iff $\underline{\text{either}}$ $\upsilon$($\phi$) $\neq$ T or $\upsilon$($\psi$) $\neq$ T, or both. {.center .smaller}
+![](./../../../figures/logic/6-answer.png)
 
 ---
 
-| $\phi$ | $\psi$ | ($\phi$ | $\lor$ | $\psi$) |
-|--------+--------+---------+--------+---------|
-| T      | T      |         | T      |         |
-| T      | F      |         | T      |         |
-| F      | T      |         | T      |         |
-| F      | F      |         | F      |         |
-
-# Our Terms
-
-| Term | Definition |
-|-|-|
-| Semantics | Study of Meaning |
-| Truth Conditions | Conditions on which a proposition is true or false |
-| Truth Value | T or F, A kind of semantic property that chacterizes propositions |
-| Principle of Bivalence | Every proposition has exactly one of the two truth values, T or F |
-| Assertibility Conditions | Conditions under which a proposition can be asserted |
-| Interpretations | Association of sentence letters with statements of natural language |
-| Valuation | A formula or set of formulas of propositional logic is an assignment of one and only one of the truth values T and F to each of the sentence letters occuring in that formula or any formula of that set |
+1. Jill is a good logician only if she admires either Gödel or Gentzen.
+2. Jill admires Gödel only if she understands his incompleteness theorem.
+3. Whoever admires Gentzen must understand his proof of the consistency of arithmetic.
+4. No one can understand Gentzen’s proof of the consistency of arithmetic without also understanding Gödel’s incompleteness theorem.
+5. So if Jill is a good logician, then she understands Gödel’s incompleteness theorem.
 
 ---
 
-| Terms | Definition |
-|-|-|
-| Valuation Rules | Rules which specify the possible situations in which sentences containing that term are true and the possible situations in which sentences containing that term are false |
-| Truth Tables | A table showing the truth values of a compound proposition for every possible combination of truth values of its components |
-| Inclusive and Exclusive 'Or', disjunction | Inclusive 'or' is true if at least one of its disjuncts is true, including the case where both are true. Exclusive 'or' is true if exactly one of its disjuncts is true, but false if both are true or both are false. |
-| Material Conditional | A logical connective that is false only when the antecedent is true and the consequent is false; otherwise, it is true. |
-| Truth-Functional | A property of logical connectives where the truth value of a compound statement is determined solely by the truth values of its components. |
-| Material Biconditional | A logical connective that is true when both components have the same truth value (both true or both false) and false when they differ. |
-| Materially Equivalent | Two statements are materially equivalent if they have the same truth value in every possible valuation. |
-| Material Equivalents | Statements that are logically equivalent, meaning they have the same truth value in all possible valuations. |
-| Calculus | Affirm our understanding that in some cases one forumla must be true if others are true |
-| Counter-example | A situation in which the premises are true and the conclusion false. |
-Valuation Rules
+1. Jill is a good logician only if she admires either Gödel or Gentzen.
+2. Jill admires Gödel only if she understands his incompleteness theorem.
+3. Whoever admires Gentzen must understand his proof of the consistency of arithmetic.
+4. No one can understand Gentzen’s proof of the consistency of arithmetic without also understanding Gödel’s incompleteness theorem.
 
+---
+
+1. [Jill is a good logician] only if [either (Jill admires Gödel) or (Jill admires Gentzen).]
+2. [L] only if [either (O or E)]
+3. Therefore, if L then either (O or E).
+
+---
+
+1. If L then either (O or E).
+2. Jill admires Gödel only if she understands his incompleteness theorem.
+
+---
+
+1. Jill admires Gödel only if she understands his incompleteness theorem.
+2. [Jill admires Gödel] only if [she understands his incompleteness theorem.]
+3. O only if I
+4. If O then I
+
+---
+
+1. If L then either (O or E).
+2. If O then I.
+
+---
+
+1. [Jill is a good logician] only if [she admires either Gödel or Gentzen.]
+2. [Jill admires Gödel] only if [she understands his incompleteness theorem.]
+3. Whoever [admires Gentzen] must [understand his proof of the consistency of arithmetic.]
+4. No one can [understand Gentzen’s proof of the consistency of arithmetic] without also [understanding Gödel’s incompleteness theorem.]
+
+---
+
+1. Whoever [admires Gentzen] must [understand his proof of the consistency of arithmetic.]
+2. If E then P
+
+---
+
+1. If L then either (O or E).
+2. If O then I.
+3. If E then P
+4. No one can [understand Gentzen’s proof of the consistency of arithmetic] without also [understanding Gödel’s incompleteness theorem.]
+
+---
+
+1. No one can [understand Gentzen’s proof of the consistency of arithmetic] without also [understanding Gödel’s incompleteness theorem.]
+2. No one can P and not I
+3. If P then I
+
+---
+
+1. If L then either (O or E).
+2. If O then I.
+3. If E then P
+4. If P then I
+
+---
+
+Looking at the conclusion:
+
+1. So if Jill is a good logician, then she understands Gödel’s incompleteness theorem.
+2. If Jill L's then Jill I's.
+3. If L then I.
+
+---
+
+Recreating the argument:
+
+1. If L then either (O or E).
+2. If O then I.
+3. If E then P
+4. If P then I
+5. If L then I
+
+---
+
+Creating Our Proof:
+
+1. If L then either (O or E). (Premise)
+2. If O then I. (Premise)
+3. If E then P. (Premise)
+4. If P then I. (Premise)
+5. If E then I. (from 3 and 4)
+6. If L then (I or I). (from 1, 2, and 5)
+7. Therefore, if L then I. (from 6)
+
+---
+
+1. All the Brontë sisters supported one another.
+2. The Brontë sisters were Anne, Charlotte and Emily.
+3. Hence Anne, Charlotte and Emily supported one another.
+
+---
+
+1. There are exactly two logicians at the party.
+2. There is just one literary theorist at the party.
+3. No logician is a literary theorist.
+4. Therefore, of the party-goers, there are exactly three who are either logicians or literary theorists.
+
+---
+
+1. There are exactly two [logicians at the party.]
+2. There is just one [literary theorist at the party.]
+3. No [logician] is [a literary theorist.]
+4. Therefore, of the party-goers, there are exactly three (who are either) [logicians or literary theorists.]
+
+---
+
+1. There are 2 P's.
+2. There is 1 T's.
+3. P is not T.
+4. Therefore P and P and T
+
+# Connectives
+
+(1) Either Jill is in the library or she is in the coffee bar.
+(2) Jill isn’t in the library.
+(3) Therefore, Jill is in the coffee bar.
+
+---
+
+(1) Either [Jill is in the library] or [Jill is in the coffee bar.]
+(2) It is not the case that [Jill isn’t in the library.]
+(3) Therefore, [Jill is in the coffee bar.]
+(4) Either (L or C)
+(5) Not L
+(6) So C
+
+---
+
+It is easier:
+
+1. L or C
+2. Not L
+3. So, C
+
+---
+
+1. L $\lor$ C
+2. $\neg$ L
+3. C
+
+---
+
+(1) It’s not the case that [Jack (played lots of football) and (also did well in his exams.)]
+(2) [Jack played lots of football.]
+(3) So [Jack did not do well in his exams.]
+
+---
+
+1. $\neg$ (F and E)
+2. F
+3. $\neg$ E
+
+---
+
+
+1. $\neg$ (F $\land$ E) (Premise)
+2. F (Premise)
+3. F $\lor$ E (from 1)
+3. $\neg$ E (From 2, and 3)
 

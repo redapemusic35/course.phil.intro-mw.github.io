@@ -1,6 +1,6 @@
 ---
-subtitle: "PHIL343A -- Aesthetics"
-title: "<font style='font-size:1em;'>🗓️ Week 09<br/> Thomas Aquinas</font>"
+subtitle: "PHIL101B -- Mind"
+title: "<font style='font-size:1em;'>🗓️ Chapter 15<br/> Consciousness</font>"
 author: Prof. [Reynolds](#)
 institute: '[Stetson University](#)'
 date: 02 September 2026
@@ -8,174 +8,282 @@ date-meta: 14 March 2023
 date-format: "DD MMM YYYY"
 toc: false
 toc-depth: 1
-toc-title: "The Art of Imitation:"
+toc-title: "Consciousness"
 center-title-slide: false
 from: markdown+emoji
 format:
   revealjs:
-    theme: moon
+    theme:
+      league
+    data-background-image: city.jpg
+    transition:
+      zoom
     fig-responsive: true
     slide-number: true
+    showNotes: 'separate-page'
     incremental: true
     mouse-wheel: false
     auto-play-media: true
     preview-links: auto
     logo: /figures/icons/course_favicon.png
     css: /css/styles_slides.css
-    footer: 'PHIL343A -- Aesthetics Aristotle'
+    footer: 'PHIL101B -- Mind'
 ---
 
-# Summa Theologiae (Theologica)
+## {background-image=alone.jpg}
 
-* 4 *Parts*: include Prima Pars (First Part), Prima Secundae Partis (First part of the second), Secundae Secundae Partis (Second Part of the Second), Tertiae Partis (Third Part).
-
-* Each part is divided into *Questions* which are further divided into *Articles*.
-
-* Articles are divided into *Objections*, *On the Contrary*, *I answer that*, and *Replies to Objections (Responses)*.
-
-# Happiness 1st part, question 5
-
-## The Key Concepts here Include: {.smaller}
-
-***Man's Final End*** – The ultimate goal of all human life. All of our other goals are chosen for the sake of this final end.
-
-***Highest Good*** – The greatest good for a human being.
-
-***Happiness*** – The final end and highest good of human life. The perfect good that objectively fulfills human nature and subjectively satisfies desire.
-
-***Object of Happiness*** – The thing in which happiness essentially consists, the attainment of which will make us truly happy.
-
-***Happiness Criteria*** – The conditions that the true object of happiness must satisfy. They are: finality, intrinsic value, purity, internality, authenticity, stability, self-sufficiency, completeness.a
-
-## Articles
-
-1. Can man attain happiness?
-
-2. Can one man be happier than another?
-
-3. Can man be happy in this life?
-
-4. Can happiness be lost once it is attained?
-
-5. Can happiness be attained through our own abilities?
-
-6. Does man attain happiness through the actions of a higher creature?
-
-7. Does man need to perform certain actions to attain happiness from God?
-
-8. Does every man desire happiness?
-
-To understand Aquinas' position on happiness, it first will help to understand his views on human nature.
-
-Following Aristotle, Aquinas' view is teleological. This means that everything in nature has a purpose or end (telos) that it is directed towards.
-
-This include:
-
-* ends
-
-* goals
-
-* and purposes
+> Today's experience, which is not tomorrow's, has in it some hints and implications which are tomorrow on the horizon of today. Each man's experience may be added to by the experience of other men, who are living in his day or have lived before; and so a common world of experience, larger than that of his own observations, can be lived in by each man. [@lang07]
 
 ::: {.notes}
 
-But what are these and do we necessarily have access to them? The person who intends to rob a bank because it is enjoyable, is that person really pursuing the goal of robbery? Or is the goal something else? Is the goal of robbery really enjoyment? If so, then what is the goal of enjoyment? Is it pleasure? If so, then what is the goal of pleasure? Is it happiness? If so, then what is the goal of happiness?
+Lets imagine a complete broad historical analysis of the development of knowledge in the West.
+
+This development first begins with a number of assumptions, for instance that my inner life shares a relationship to the physical world.
+
+That my experiences can be explained by my observations.
+
+:::
+
+# The Zombie {background-image=./dawn.jpeg}
+
+* [ ] Some Background
+* [ ] Initial Criteria for Consciousness
+* [ ] Is Data a Zombie?
+
+::: {.notes}
+
+Is Data conscious?
+
+* Creation & Background: Discovered by Starfleet on Omicron Theta in 2338 as the sole survivor of the Crystalline Entity attack, Data was built by Dr. Noonien Soong, who previously created an unstable android named Lore.
+* Starfleet Career: He joined the academy in 2341, graduated in 2345, and later served as the second officer and chief operations officer on the USS Enterprise-D and USS Enterprise-E.
+* Abilities: Data has immense memory capacity, high computational speeds, and, according to a user on The Robot Hall of Fame, super-strength. He is immune to most biological diseases.
+* Personality & Evolution: Though designed with superior cognitive abilities, he initially lacked emotions, which he often sought to understand. Later in the series, he acquires an "emotion chip". He is known to be a "humanity's outsider" character, often questioning his own humanity.
+* Personal Life: He owned a cat named Spot, pursued painting, music, and poetry, and was close friends with Chief Engineer Geordi La Forge.
+* Enduring Legacy: Data appears across The Next Generation television series, four feature films, and the series Picard.
 
 :::
 
 ---
 
-* What is their end?
+### Ai Sim Generation
 
-* What is their purpose?
+[ai town](https://convex.dev/ai-town)
+
+[life sim](https://www.thelifesim.com/)
 
 ::: {.notes}
-It would seem that what this example shows is that we can be mistaken about our ends, goals, and purposes.
+
+We did the second one yesterday but I would not implement it in class again I think. It seems to me that one question we should be asking with regard to ai agents, is whether or not they are conscious. Even apart from this question however, there is a related question about our obligations towards them. It seems that the way we treat games like GTA etc, is a predictor of how we treat one another, and how we will treat sims in the future. Further, the only way to mitigate this aggression, is if the other entity represents some potential harmful response. If the sim can build a nuclear weapon before they are destroyed, then they will be treated with respect and autonomy.
+
+Life sim allows the user to define a life by selecting attributes they think is appropriate for that kind of life. If a person is divorced and lives in Gilbert AZ, then of course they live in a trailer and have many cats. Of course they post regularly on Reddit.
+
+We see a similar question arising with Data. Ultimately, this problem will become *The Problem with other minds*.
 
 :::
 
----
+## Developments in the Philosophy of Mind {background-image=landscape.jpg}
 
-# Wealth
+::: {.columns}
+::: {.column width="40%"}
 
-The first candidate for the object of happiness that Aquinas considers is wealth – money and possessions.
+:::
 
-## Article 1
+::: {.column width="60%"}
+1. Avoid causal mysteries about the working of the mind.
+2. Provide a reasonable account of what we can know or infer about the mental states of other people.
 
-> I answer that, It is impossible for man’s happiness to consist in wealth. For wealth is twofold, as the Philosopher [Aristotle] says (Polit. i, 3), viz., natural and artificial. Natural wealth is that which serves man as a remedy for his natural wants, such as food, drink, clothing, carriages, dwellings, and such like; while artificial wealth is that which is not a direct help to nature, as money, but is invented by the art of man, for the convenience of exchange, and as a measure of things salable.
+:::
 
-> Now it is evident that man’s happiness cannot consist in natural wealth. For wealth of this kind is sought for the sake of something else, viz., as a support of human nature. Consequently, it cannot be man’s last end, rather is it ordained to man as to its end. Wherefore in the order of nature, all such things are below man and made for him, according to Psalm 8: “Thou hast subjected all things under his feet.”
+:::
 
-> And as to artificial wealth, it is not sought save for the sake of natural wealth, since man would not seek it except because, by its means, he procures for himself the necessaries of life. Consequently, much less can it be considered in the light of the last end. Therefore, it is impossible for happiness, which is the last end of man, to consist in wealth.
+::: {.notes}
 
-# Power
+I am meant to assume that my thoughts are free and uniquely my own and that they are not limited in any way.
 
-## Article 4
+* I have visual, auditory, thought, experiences
 
-> On the contrary, Happiness is the perfect good. But power is most imperfect. For as Boethius says (De Consol. iii), “the power of man cannot relieve the gnawings of care, nor can it avoid the thorny path of anxiety.” And further on: “Think you a man is powerful who is surrounded by attendants, whom he inspires with fear indeed, but whom he fears still more?” Therefore, happiness does not consist in power.
+:::
 
-> I answer that, It is impossible for happiness to consist in power; and this for two reasons. First because power has the nature of principle, as is stated in [Aristotle’s] Metaph. v, 12, whereas happiness has the nature of last end. Second, because power has relation to good and evil, whereas happiness is man’s proper and perfect good. Wherefore some happiness might consist in the good use of power, which is by virtue, rather than in power itself.
+## {background-image=planet-home.png}
 
-# Honor, Fame, and Glory
+::: {.r-fit-text}
 
-## Article 2
+::: {.columns}
 
-> On the contrary, Happiness is in the happy. But honor is not in the honored, but rather in him who honors, and who offers deference to the person honored, as the Philosopher says (Ethic. i, 5). Therefore, happiness does not consist in honor.
+::: {.column width="25%"}
 
-> I answer that, It is impossible for happiness to consist in honor. For honor is given to a man on account of some excellence in him; and consequently, it is a sign and attestation of the excellence that is in the person honored. Now a man’s excellence is in proportion, especially, to his happiness, which is man’s perfect good; and to its parts, i.e., those goods by which he has a certain share of happiness. And therefore honor can result from happiness, but happiness cannot principally consist therein.
+:::
 
-## Article 3
+::: {.column width="75%"}
 
-> On the contrary, Happiness is man’s true good. But it happens that fame or glory is false: for as Boethius says (De Consol. iii), “many owe their renown to the lying reports spread among the people. Can anything be more shameful? For those who receive false fame, must needs blush at their own praise.” Therefore, man’s happiness does not consist in fame or glory. […]
+> Human beings are complex biological organisms and as such are part of the natural order, being subject to the same laws of nature as everything else in the world. [@bott03]
 
-> Reply to Objection 3: Fame has no stability; in fact, it is easily ruined by false report. And if sometimes it endures, this is by accident. But happiness endures of itself, and forever.
+:::
 
-# Pleasure
+::: {.columns}
 
-In the second half of Question 2, Aquinas turns to internal goods, starting with pleasure or delight: pleasant experience, enjoyment, and having fun. Pleasure can take the form of either a bodily sensation (such as the taste of ice cream) or a mental attitude of taking pleasure in something (such as a job well done).
+::: {.column width="55%"}
+
+:::
+
+::: {.column width="45%"}
+
+* Why is there consciousness in the universe?
+* How do physical causes give rise to immaterial experiences
+* How is there subjective experience in an objective world?
+
+* A philosophy of mind: Our minds relationship to the outside world.
+* A philosophy of psychology: The outside world's relationship to our minds.
+
+:::
+
+:::
+
+:::
+
+:::
+
+::: {.notes}
+
+However, according to naturalism:
+
+If there were limits to what I can think about, or if my thoughts in themselves are predetermined in anyway, it will only be because there are some "fundamental assumptions": these would have a direct causal relationship to prior events.
+
+My experiences represent a kind of training data that includes perceptions, reactions, feelings, and ideas. In other words, my thoughts are the outputs of a complex process of input, (my experiences), and the functional or algorithmic activity of my inner thought life.
+
+The dichotomy and attempts to answer it can be summed up nicely.
+
+:::
+
+## Attempts in the philosophy of mind
+
+::: {.columns}
+
+::: {.column width="65%"}
+
+> the dichotomy of all reality into *inner experience and outer world*, subject and object, private reality and public truth. [@lang07, 12]
+
+:::
+
+::: {.column width="35%"}
 
 
+:::
 
-## Article 6
+:::
 
-I answer that, […] in every thing, that which pertains to its essence is distinct from its proper accident: thus in man it is one thing that he is a mortal rational animal, and another that he is a risible animal. We must therefore consider that every delight is a proper accident resulting from happiness, or from some part of happiness; since the reason that a man is delighted is that he has some fitting good, either in reality, or in hope, or at least in memory […] Therefore, it is evident that neither is delight, which results from the perfect good, the very essence of happiness, but something resulting therefrom as its proper accident.
+::: {.notes}
 
-# Goods of the Body
+When we think about these assumptions, we are likely also thinking about that specific behavior that we are performing, thought, and those inputs whatever they are.
 
-## Article 5
+However, upon reflection, it would seem that the quality of thought, even more specifically, what is happening such that my experience of the phenomenon of "thinking", seems so drastically different from any other experiences that I have.
 
-I answer that, It is impossible for man’s happiness to consist in the goods of the body, and this for two reasons. First, because if a thing be ordained to another as to its end, its last end cannot consist in the preservation of its being. Hence a captain does not intend as a last end the preservation of the ship entrusted to him, since a ship is ordained to something else as its end, viz., to navigation. Now just as the ship is entrusted to the captain that he may steer its course, so man is given over to his will and reason, according to Ecclus. 15:14: “God made man from the beginning and left him in the hand of his own counsel.” Now it is evident that man is ordained to something as his end, since man is not the supreme good. Therefore, the last end of man’s reason and will cannot be the preservation of man’s being.
+That my thoughts are in an important way, qualitatively different from all of my other experiences that are not thought.
 
-Second, because, granted [for the sake of argument] that the end of man’s will and reason be the preservation of man’s being, it could not be said that the end of man is some good of the body. For man’s being consists in soul and body; and though the being of the body depends on the soul, yet the being of the human soul depends not on the body, as shown above [ST I, q. 75, a. 2]; and the very body is for the soul, as matter for its form, and the instruments for the man that puts them into motion, that by their means he may do his work. Wherefore all goods of the body are ordained to the goods of the soul, as to their end. Consequently, happiness, which is man’s last end, cannot consist in goods of the body.
+:::
 
-# Goods of the Soul
+## The New Epoch {background-image=ruins.jpg}
 
-## Article 7
+::: {.columns}
 
-I answer that, As stated above [ST I-II, q. 1, a. 8], the end is twofold: namely, the thing itself, which we desire to attain, and the use, namely, the attainment or possession of that thing. If, then, we speak of man’s last end as to the thing itself which we desire as last end, it is impossible for man’s last end to be the soul itself or something belonging to it. Because the soul, considered in itself, is as something existing in potentiality: for it becomes knowing actually from being potentially knowing, and actually virtuous from being potentially virtuous. Now since potentiality is for the sake of actuality as for its fulfillment, that which in itself is in potentiality cannot be the last end. Therefore, the soul itself cannot be its own last end.
+::: {.column width="50%"}
 
-In like manner neither can anything belonging to it, whether power, habit, or act. For that good which is the last end is the perfect good fulfilling the desire. Now man’s appetite, otherwise [known as] the will, is for the universal good. And any good inherent to the soul is a participated good, and consequently a portioned good. Therefore, none of them can be man’s last end.
+* Dualism
+* Logical Behaviorism
+* Identity Theory
+* Functonalism
+* Theory-Theory
 
-# Any Created Good
+:::
 
-## Article 8
+::: {.column width="50%"}
 
-It is impossible for any created good to constitute man’s happiness. For happiness is the perfect good, which lulls the appetite altogether; else it would not be the last end, if something yet remained to be desired. Now the object of the will, i.e., of man’s appetite, is the universal good; just as the object of the intellect is the universal true. Hence it is evident that naught can lull man’s will save the universal good. This is to be found, not in any creature, but in God alone, because every creature has goodness by participation. Wherefore God alone can satisfy the will of man, according to the words of Psalm 102: “Who satisfieth thy desire with good things.” Therefore, God alone constitutes man’s happiness.
+* Folk-Psychology
+* Methodological Behaviorism
+* Cognition and the Functional Paradigm
+* Cognition and Computation
+* Connectionism and Neural Networks
 
-# Summary of Happiness
+:::
 
-God Alone Can Make Us Happy
+:::
 
-## Aquinas’s argument in this passage can be formulated as follows:
+::: {.notes}
 
-Premise 1: Happiness fully satisfies our desires.
+We are already familiar with dualism. Logical behaviorism, posited by Gilbert Ryle (1949) is that it is a mistake to think of the "mental" as a set of "inner causes of behavior", but rather as a set of dispositions to behave and patters of behavior. We might also think that mental states are identical to states or events of the brain. Functionalists classify a thing by what it does. Mental states then are just states with a particular role, whatever they are and theory-theorists argue that mental state concepts come from their position in the causal structure and functioning of the mind.
 
-Premise 2: Our intellect and will are naturally aimed at unlimited (“universal”) truth and goodness.
+:::
 
-Premise 3: So, we desire unlimited truth and goodness.
+## {background-image=desolate-landscape.jpg}
 
-Premise 4: So, only unlimited truth and goodness can bring us happiness.
+### Dualism
 
-Premise 5: God alone is unlimited truth and goodness.
+::: {.r-fit-text}
 
-Conclusion: Therefore, God alone can bring us happiness.
+* Strong Dualism: Mind and Body are distinct
+  * mind and body are distinct,
+  * bodies are physical things that are extended in space,
+  * they are subject to the laws of physics and chemistry,
+  * minds to not take up any space.
+* Weak Dualism: Mental properties are not physical
+  * mind and body properties may share a single object like a person
+  * but mental properties are not physical
+  * can vary independently
+  * minds to not take up any space.
+:::
+
+::: {.notes}
+
+These three chapters look at different theories about the mind. For our purposes, we will primarily be looking at two philosophical disciplines which ask questions about the mind.
+
+If you are listening, you likely know a lot about the mind already. As such, you will likely already be familiar with a wide range of mental phenomena such as thoughts, perceptions, emotions, moods, and bodily sensations.
+
+According to ***Strong dualism***
+
+* mind and body are distinct,
+* bodies are physical things that are extended in space,
+* they are subject to the laws of physics and chemistry,
+* minds to not take up any space.
+
+ According to ***Weak dualism***
+
+* mind and body properties may share a single object like a person
+* but mental properties are not physical
+* can vary independently
+* minds to not take up any space.
+
+:::
+
+## Logical Behaviorism $\Rightarrow$ Physicalism
+
+Forms of physicalism
+
+* Supervenience
+* Emergence
+* Intelligibility
+
+::: {.notes}
+
+What the above says is that if logical behaviorism is true, then physicalism is true.
+
+Recall that according to @bott03, logical behaviorism is the view that an observation of our internal experiences:
+
+* feelings, emotions, beliefs, and thoughts,
+* should not lead to a discussion about whether these experiences, the causes of the mental states, are grounded in physical reality or not.
+* Rather it is a talk about a disposition to behavior.
+
+However, logical behaviorism was only offered as an account of *conceptual analysis*.
+
+What logical behaviorism says is that "mental events or states should actually be construed as 'iffy' or conditional statements about people's actual and possible behavior".
+
+Logical behaviorism is an important part of understanding our experiences and more importantly, the divergent nature of our subjective and objective experiences. It gives us a way to account for the difference between our experiences and observations where we experience the world subjectively, but our observations do not seem to support those experiences.
+
+A challenge in building a physicalist theory, is developing theories corresponding with the physical.
+
+* What does it mean to be physical?
+  * Chalmers gives an account of the physical that includes small constituent components of matter and accompanying facts about how those constituent components of matter are arranged.
+  * What ever theory we come up with, needs to explain the difference between our experiences and our observations however.
+
+:::
+
+# References
