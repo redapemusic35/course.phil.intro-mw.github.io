@@ -11,7 +11,9 @@ per file, named "<week folder> <file>.md":
     rubric.md                         ->  2026_intro/weeks/rubric.qmd   (unless vault-sync.yml says otherwise)
 
 Obsidian-only syntax ([[links]], ![[images]], > [!note] callouts, ==highlights==, %%comments%%)
-is converted for Quarto on the way. The repository copy is replaced: edit in the vault, not here.
+is converted for Quarto on the way. Slide breaks (---) get blank lines around them, so Quarto
+never mistakes a break for a settings block, and old date-meta lines are dropped.
+The repository copy is replaced: edit in the vault, not here.
 
 Usage:
     python sync_from_vault.py                 # dry run: lists what would change, writes nothing
@@ -79,6 +81,31 @@ def _callouts(text):
     return "\n".join(out)
 
 
+def safe_breaks(text):
+    """Blank lines around --- slide breaks; drop date-meta from the settings block.
+
+    Quarto reads a '---' line followed by text as the start of a settings (YAML) block,
+    so a slide break written straight above a heading breaks the build."""
+    head, body = "", text
+    m = re.match(r"^---[ \t]*\n(.*?)\n---[ \t]*(\n|$)", text, re.S)
+    if m:
+        settings = re.sub(r"^date-meta:.*\n?", "", m.group(1) + "\n", flags=re.M).rstrip("\n")
+        head, body = "---\n" + settings + "\n---\n", text[m.end():]
+    lines, out, in_code = body.split("\n"), [], False
+    for i, line in enumerate(lines):
+        if line.startswith("```"):
+            in_code = not in_code
+        if not in_code and line.rstrip() == "---":
+            if out and out[-1].strip():
+                out.append("")
+            out.append("---")
+            if i + 1 < len(lines) and lines[i + 1].strip():
+                out.append("")
+            continue
+        out.append(line)
+    return head + "\n".join(out)
+
+
 def to_quarto(text):
     """Convert Obsidian-only syntax, leaving code blocks and Quarto syntax alone."""
     parts = re.split(r"(^```.*?^```[ \t]*$)", text, flags=re.M | re.S)
@@ -89,7 +116,7 @@ def to_quarto(text):
         p = re.sub(r"(?<!\{)\[\[([^\]]+)\]\](?!\})", _wikilink, p)
         p = re.sub(r"(?<![=!<>])==(?=\S)([^=\n]+?)(?<=\S)==(?!=)", r"[\1]{.mark}", p)
         parts[n] = _callouts(p)
-    return "".join(parts)
+    return safe_breaks("".join(parts))
 
 
 # ---------- mapping ----------

@@ -4,7 +4,6 @@ title: "<font style='font-size:1em;'>🗓️ Week 03<br/> Introduction to Logic<
 author: Prof. [Reynolds](#)
 institute: '[Stetson University](#)'
 date: 14 Jan 2026
-date-meta: 14 Jan 2026
 date-format: "MMM DD YYYY"
 toc: false
 toc-depth: 1

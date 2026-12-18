@@ -1,0 +1,115 @@
+# Drafted by Claude from the course's week folders and slides, Dec 17, 2026.
+# Import it into the Hub (Course Publishing -> Import courses from GitHub) and edit it there;
+# from then on the Hub replaces this file on every publish.
+course:
+  slug: law-2026
+  folder: 2026_law
+  code: PHI 284
+  title: Philosophy of Law
+  instructor: Dr. Monty Reynolds
+  email: mreynolds1@stetson.edu
+  institution: Stetson University
+  term: Spring 2026
+  slide_theme: moon
+extra_pages:
+- text: 🏠 Course home
+  href: index.qmd
+- text: Paper Guidelines
+  href: paper-guidelines.qmd
+weeks:
+- n: 1
+  title: Introduction
+  summary: true
+  folder: week01-intro
+- n: 2
+  title: Fuller, Speluncean Cave
+  summary: true
+  folder: week02-fuller
+- n: 3
+  title: Kretzmann
+  summary: true
+  folder: week03-kretzmann
+- n: 4
+  title: Bentham
+  summary: true
+  folder: week04-bentham
+- n: 5
+  title: 'Hart: Primary Rules'
+  summary: true
+  folder: week05-hart-primary
+- n: 6
+  title: 'Dworkin: Rules'
+  summary: true
+  folder: week06-dworkin-rules
+- n: 7
+  title: 'Dworkin: Integrity'
+  summary: true
+  folder: week07-dworkin-integrity
+- n: 8
+  title: Holmes and Frank
+  summary: true
+  folder: week08-holmes-frank
+- n: 9
+  title: Critical Legal Studies
+  summary: true
+  folder: week09-cls
+- n: 10
+  title: Crito
+  summary: true
+  folder: week10-crito
+- n: 11
+  title: Review for Exam 1
+  summary: true
+  folder: week11-review-exam1
+- n: 12
+  title: 'Hart: Retribution'
+  summary: true
+  folder: week12-hart-retribution
+- n: 13
+  title: Duff
+  summary: true
+  folder: week13-duff
+- n: 14
+  title: Parker
+  summary: true
+  folder: week14-parker
+- n: 15
+  title: Self-Defense
+  summary: true
+  folder: week15-self-defense
+- n: 16
+  title: Liability
+  summary: true
+  folder: week16-liability
+- n: 17
+  title: Mill
+  summary: true
+  folder: week17-mill
+- n: 18
+  title: Paternalism
+  summary: true
+  folder: week18-paternalism
+- n: 19
+  title: Devlin
+  summary: true
+  folder: week19-devlin
+- n: 20
+  title: Terrorism
+  summary: true
+  folder: week20-terrorism
+- n: 21
+  title: Dershowitz
+  summary: true
+  folder: week21-dershowitz
+- n: 22
+  title: Bork
+  summary: true
+  folder: week22-bork
+- n: 23
+  title: Student Choice
+  summary: true
+  folder: week23-student-choice
+- n: 24
+  title: Review for the Final
+  summary: true
+  folder: week24-review-final

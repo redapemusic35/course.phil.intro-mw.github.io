@@ -4,7 +4,6 @@ title: "<font style='font-size:1em;'>🗓️ Week 09<br/> The realness of virtua
 author: Prof. [Reynolds](#)
 institute: '[Stetson University](#)'
 date: 02 September 2026
-date-meta: 14 March 2023
 date-format: "DD MMM YYYY"
 toc: false
 toc-depth: 1
@@ -182,6 +181,7 @@ Descartes's response is often called a form of foundationalism grounded in what 
 * Verificationism: meaningful claims are verifiable.
   * Rudolf Carnap and other logical positivists
   * How does Chalmers respond to logical positivists?
+
 ---
 
 ## Is God a hacker in the next universe up?

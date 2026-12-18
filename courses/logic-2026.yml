@@ -1,0 +1,67 @@
+# Drafted by Claude from the course's week folders and slides, Dec 17, 2026.
+# Import it into the Hub (Course Publishing -> Import courses from GitHub) and edit it there;
+# from then on the Hub replaces this file on every publish.
+course:
+  slug: logic-2026
+  folder: 2026_logic
+  code: PHIL104Q
+  title: Introduction to Logic
+  instructor: Dr. Monty Reynolds
+  email: mreynolds1@stetson.edu
+  institution: Stetson University
+  term: Spring 2026
+  slide_theme: moon
+extra_pages:
+- text: 🏠 Course home
+  href: index.qmd
+weeks:
+- n: 1
+  title: Week 1 topic
+- n: 2
+  title: Week 2 topic
+- n: 3
+  title: Week 3 topic
+- n: 4
+  title: Entailment, Tautologies
+  summary: true
+- n: 5
+  title: PL Syntax, WFFs
+- n: 6
+  title: Week 6 topic
+  summary: true
+- n: 7
+  title: QL, Predicate Lanaguages
+  summary: true
+- n: 8
+  title: Translations and QL Proofs
+  summary: true
+  folder: week08-predicates
+- n: 9
+  title: More QL Language
+  summary: true
+  folder: week09-QLs
+- n: 10
+  title: Q-Validity
+  summary: true
+  folder: week10-q-validity
+- n: 11
+  title: QL Language
+  summary: true
+  folder: week11-ql-language
+- n: 12
+  title: Functions
+  summary: true
+  folder: week12-functions
+- n: 13
+  title: Week 13 topic
+  summary: true
+- n: 14
+  title: Week 14 topic
+  summary: true
+- n: 15
+  title: Week 15 topic
+  summary: true
+- n: 16
+  title: Final Review
+  summary: true
+  folder: week16_final-review

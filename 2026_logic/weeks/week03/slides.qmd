@@ -4,7 +4,6 @@ title: "<font style='font-size:1em;'>🗓️ Week 03<br/> Introduction</font>"
 author: Prof. [Reynolds](#)
 institute: '[Stetson University](#)'
 date: 02 September 2026
-date-meta: 14 March 2023
 date-format: "MMM DD YYYY"
 toc: false
 toc-depth: 1
@@ -249,6 +248,7 @@ $\upsilon$($\phi$ $\&$ $\psi$) = F iff $\underline{\text{either}}$ $\upsilon$($\
 
 
 :::
+
 ---
 
 ### In otherwords,
