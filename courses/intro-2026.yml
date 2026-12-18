@@ -20,46 +20,46 @@ extra_pages:
   href: /index.qmd
 weeks:
 - n: 1
-  title: Introduction
+  title: 'Introduction: A Philosophy of Awe and Wonder'
 - n: 2
-  title: Summary Until Now
+  title: Contemplation and God's Goodness
 - n: 3
-  title: The Problem of the External World
+  title: 'Modeling Real Life: Narrative and the limits of analytic philosophy'
 - n: 4
-  title: Verificationism
+  title: Knowledge and Belief
 - n: 5
-  title: Reality+, Chapters 5-7
+  title: What can we know?
   summary: true
 - n: 6
-  title: Week 6 topic
+  title: What can we prove?
   summary: true
 - n: 7
-  title: Week 7 topic
+  title: Verificationism and the simulation hypothesis
   summary: true
 - n: 8
-  title: Reality+, up to Chapter 10
+  title: God and Existence
   summary: true
 - n: 9
-  title: The Realness of the Virtual
+  title: Tradition and Apologia
   summary: true
 - n: 10
-  title: Thomas Aquinas
+  title: Analytic Theism and Quantum Measurement
   summary: true
 - n: 11
-  title: Week 11 topic
+  title: Virtual Narrative and Game Design
   summary: true
 - n: 12
-  title: Week 12 topic
+  title: Surviving the self
   summary: true
 - n: 13
-  title: Week 13 topic
+  title: God and Other Minds
   summary: true
 - n: 14
-  title: Week 14 topic
+  title: Love thy neighbor as thyself
   summary: true
 - n: 15
-  title: Aesthetics of Evil
+  title: Otherworldly-Redemption
   summary: true
 - n: 16
-  title: Week 16 topic
+  title: The Cognitive Revolution of 1990
   summary: true
