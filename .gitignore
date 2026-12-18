@@ -236,3 +236,10 @@ cython_debug/
 
 .vscode/
 **/*.quarto_ipynb
+
+# Course system / privacy
+_output/
+*:Zone.Identifier
+*Zone.Identifier
+**/assignments/
+*.docx

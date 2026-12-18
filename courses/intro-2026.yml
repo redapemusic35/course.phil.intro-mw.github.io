@@ -1,0 +1,65 @@
+# Published from MIHLab Hub (Site Course 'intro-2026').
+# Edit the course in the Hub: this file is replaced on every publish.
+course:
+  slug: intro-2026
+  folder: 2026_intro
+  code: PHIL101B
+  title: Introduction to Philosophy
+  term: Spring 2026
+  instructor: Dr. Monty Reynolds
+  email: mreynolds1@stetson.edu
+  institution: Stetson University
+  lms: https://stetson.instructure.com/courses/38093
+  meets: Mondays and Wednesdays, 10:30am - 11:45am
+  slide_theme: moon
+  root: true
+extra_pages:
+- text: Syllabus
+  href: weeks/syllabus.qmd
+- text: 🏠 Lecture Notes and Slides
+  href: /index.qmd
+weeks:
+- n: 1
+  title: Introduction
+- n: 2
+  title: Summary Until Now
+- n: 3
+  title: The Problem of the External World
+- n: 4
+  title: Verificationism
+- n: 5
+  title: Reality+, Chapters 5-7
+  summary: true
+- n: 6
+  title: Week 6 topic
+  summary: true
+- n: 7
+  title: Week 7 topic
+  summary: true
+- n: 8
+  title: Reality+, up to Chapter 10
+  summary: true
+- n: 9
+  title: The Realness of the Virtual
+  summary: true
+- n: 10
+  title: Thomas Aquinas
+  summary: true
+- n: 11
+  title: Week 11 topic
+  summary: true
+- n: 12
+  title: Week 12 topic
+  summary: true
+- n: 13
+  title: Week 13 topic
+  summary: true
+- n: 14
+  title: Week 14 topic
+  summary: true
+- n: 15
+  title: Aesthetics of Evil
+  summary: true
+- n: 16
+  title: Week 16 topic
+  summary: true
