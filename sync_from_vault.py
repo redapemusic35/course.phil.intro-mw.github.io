@@ -10,8 +10,9 @@ per file, named "<week folder> <file>.md":
     course site home page.md          ->  2026_intro/index.qmd
     rubric.md                         ->  2026_intro/weeks/rubric.qmd   (unless vault-sync.yml says otherwise)
 
-Obsidian-only syntax ([[links]], ![[images]], > [!note] callouts, ==highlights==, %%comments%%)
-is converted for Quarto on the way. Slide breaks (---) get blank lines around them, so Quarto
+Obsidian-only syntax ([[links]], ![[images]], > [!note] callouts, ==highlights==, %%comments%%,
+and Slides Extended speaker notes written as a "note:" line) is converted for Quarto on the way.
+Images a page uses that are only in the vault are copied next to the page. Slide breaks (---) get blank lines around them, so Quarto
 never mistakes a break for a settings block, and old date-meta lines are dropped.
 The repository copy is replaced: edit in the vault, not here.
 
@@ -29,7 +30,9 @@ import fnmatch
 import os
 import pathlib
 import re
+import shutil
 import sys
+import urllib.parse
 
 import yaml
 
@@ -106,6 +109,77 @@ def safe_breaks(text):
     return head + "\n".join(out)
 
 
+def speaker_notes(text):
+    """Slides Extended's 'note:' line -> Quarto's ::: {.notes} block, ending at the next slide break."""
+    lines, out, in_code, open_ = text.split("\n"), [], False, False
+    for line in lines:
+        if line.startswith("```"):
+            in_code = not in_code
+        if not in_code:
+            # only a line that is just "note:" (Slides Extended); "Note: ..." in a sentence stays text
+            if not open_ and re.match(r"^\s*notes?:\s*$", line, re.I):
+                out.append("::: {.notes}")
+                open_ = True
+                continue
+            if open_ and line.rstrip() == "---":
+                while out and not out[-1].strip():
+                    out.pop()
+                out += [":::", ""]
+                open_ = False
+        out.append(line)
+    if open_:
+        while out and not out[-1].strip():
+            out.pop()
+        out.append(":::")
+    return "\n".join(out)
+
+
+IMAGE_LINK = re.compile(r"(!\[[^\]]*\]\()(<[^>]+>|[^)\s]+)((?:\s+\"[^\"]*\")?\))")
+_vault_images = None
+
+
+def vault_images(vault):
+    """Image files anywhere in the vault, by lower-case file name."""
+    global _vault_images
+    if _vault_images is None:
+        _vault_images = {}
+        skip = {".git", ".obsidian", ".trash"}
+        for dirpath, dirs, files in os.walk(vault):
+            dirs[:] = [d for d in dirs if d not in skip]
+            for name in files:
+                if name.lower().endswith(IMAGE_EXT):
+                    _vault_images.setdefault(name.lower(), []).append(pathlib.Path(dirpath) / name)
+    return _vault_images
+
+
+def attach_images(text, note, target, vault):
+    """Point images that only exist in the vault at a copy next to the page.
+
+    Returns the new text and [(vault image, repository path)] to copy."""
+    page_dir = (ROOT / target).parent
+    copies = []
+
+    def fix(m):
+        raw = m.group(2).strip("<>")
+        if re.match(r"^(https?:|data:|/|#|\{\{)", raw):
+            return m.group(0)
+        rel = urllib.parse.unquote(raw)
+        if (page_dir / rel).exists():
+            return m.group(0)  # already in the repository (e.g. figures/)
+        found = note.parent / rel
+        if not found.is_file():
+            hits = vault_images(vault).get(pathlib.Path(rel).name.lower(), [])
+            same = [h for h in hits if h.parent == note.parent]
+            found = (same or hits or [None])[0]
+        if not found:
+            return m.group(0)  # not found anywhere: leave it for Quarto to report
+        dest = page_dir.relative_to(ROOT) / found.name
+        copies.append((found, str(dest).replace("\\", "/")))
+        return m.group(1) + urllib.parse.quote(found.name) + m.group(3)
+
+    return IMAGE_LINK.sub(fix, text), copies
+
+
 def to_quarto(text):
     """Convert Obsidian-only syntax, leaving code blocks and Quarto syntax alone."""
     parts = re.split(r"(^```.*?^```[ \t]*$)", text, flags=re.M | re.S)
@@ -116,7 +190,7 @@ def to_quarto(text):
         p = re.sub(r"(?<!\{)\[\[([^\]]+)\]\](?!\})", _wikilink, p)
         p = re.sub(r"(?<![=!<>])==(?=\S)([^=\n]+?)(?<=\S)==(?!=)", r"[\1]{.mark}", p)
         parts[n] = _callouts(p)
-    return safe_breaks("".join(parts))
+    return safe_breaks(speaker_notes("".join(parts)))
 
 
 # ---------- mapping ----------
@@ -163,7 +237,8 @@ def plan(vault, slug, course):
             if target in found:
                 sys.exit(f"{slug}: two vault notes map to {target}:\n  {found[target][0]}\n  {f}")
             text = f.read_text(encoding="utf-8").replace("\r\n", "\n")
-            found[target] = (f, to_quarto(text))
+            text, images = attach_images(to_quarto(text), f, target, vault)
+            found[target] = (f, text, images)
     return found, skipped
 
 
@@ -183,8 +258,12 @@ def main():
     for slug in slugs:
         course = SETTINGS["courses"].get(slug) or sys.exit(f"{slug} isn't in vault-sync.yml")
         found, skipped = plan(vault, slug, course)
-        new, changed, same = [], [], 0
-        for target, (src, text) in sorted(found.items()):
+        new, changed, same, pictures = [], [], 0, {}
+        for target, (src, text, images) in sorted(found.items()):
+            for img, dest_img in images:
+                d = ROOT / dest_img
+                if not d.exists() or d.read_bytes() != img.read_bytes():
+                    pictures[dest_img] = img
             dest = ROOT / target
             old = dest.read_text(encoding="utf-8").replace("\r\n", "\n") if dest.exists() else None
             if old == text:
@@ -198,17 +277,27 @@ def main():
             if a.write:
                 dest.parent.mkdir(parents=True, exist_ok=True)
                 dest.write_text(text, encoding="utf-8", newline="\n")
-        print(f"\n{slug} ({course['folder']}): {len(new)} new, {len(changed)} changed, {same} unchanged")
+        for dest_img, img in sorted(pictures.items()):
+            if a.write:
+                (ROOT / dest_img).parent.mkdir(parents=True, exist_ok=True)
+                shutil.copy2(img, ROOT / dest_img)
+        print(f"\n{slug} ({course['folder']}): {len(new)} new, {len(changed)} changed, {same} unchanged"
+              + (f", {len(pictures)} images to copy" if pictures else ""))
         for t in new:
             print(f"  + {t}")
         for t in changed:
             print(f"  ~ {t}")
+        for t in sorted(pictures):
+            print(f"  image: {t}")
         for s in skipped:
             print(f"  skipped: {s}")
         totals["new"] += len(new); totals["changed"] += len(changed); totals["same"] += same
+        totals["images"] = totals.get("images", 0) + len(pictures)
     verb = "Copied" if a.write else "Would copy"
-    print(f"\n{verb} {totals['new']} new and {totals['changed']} changed pages ({totals['same']} already match).")
-    if not a.write and totals["new"] + totals["changed"]:
+    imgs = totals.get("images", 0)
+    print(f"\n{verb} {totals['new']} new and {totals['changed']} changed pages ({totals['same']} already match)"
+          + (f" and {imgs} images." if imgs else "."))
+    if not a.write and totals["new"] + totals["changed"] + imgs:
         print("Nothing was written. Run again with --write to copy them.")
 
 

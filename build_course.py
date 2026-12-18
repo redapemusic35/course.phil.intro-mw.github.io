@@ -72,6 +72,8 @@ def write_profile(cfg):
         "render": (["index.qmd"] if c.get("root") else []) + [f"{c['folder']}/**/*.qmd"],
         "output-dir": "_output" if c.get("root") else f"_output/{c['slug']}",
     }
+    if c.get("root") and (ROOT / "CNAME").exists():
+        project["resources"] = ["CNAME"]  # the site's own address (courses.mihlab.org) for GitHub Pages
     if not c.get("root"):
         script = ROOT / f"_post_render_{c['slug']}.py"
         script.write_text(
