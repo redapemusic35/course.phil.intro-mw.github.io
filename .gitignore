@@ -243,3 +243,4 @@ _output/
 *Zone.Identifier
 **/assignments/
 *.docx
+.obsidian/

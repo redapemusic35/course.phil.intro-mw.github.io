@@ -1,40 +1,111 @@
 ---
-title: "PHIL104Q - Introduction to Logic"
+title: "PHIL101B - Introduction to Logic"
 subtitle: "Academic Year: 2025/26"
 format: html
 ---
 
+## 📢 Important Updates Winter/Spring Semester
+
+::: {layout="[ 0.5, -0.05, 0.45 ]"}
+
+:::: {###MLK}
+
+::: {.callout-important collapse=false}
+
+### Study Guide is Out!
+
+(02/07/2026)
+
+[Click Here for Study Guide](https://redapemusic35.github.io/course.phil.logic.github.io/2026_logic/weeks/week06/summary.html)
+
+:::
+
+::::
+
+:::: {###Office-hours}
+
+::: {.callout-important collapse=false}
+
+### Updated Office House
+
+I've added more flexibility this semester!
+
+* Tuesday: 1:00–3:00 PM
+* Thursday: 1:00–3:00 PM
+
+Come by anytime during these windows for help, discussion, or just to chat.
+
+:::
+
+::::
+
+:::
+
+## 📢 Weekly Philosophy Hangouts-Join us!
+
+::: {layout="[ 0.5, -0.05, 0.45 ]"}
+
+:::: {###lo-phi}
+
+::: {.callout-important collapse=false}
+
+### Lo-Phi in the Philosophy Lounge
+
+* Time: 2:00–4:00 PM (overlaps with office hours)
+* Location: Elizabeth Hall 104
+* What to expect: A relaxed space to hang out, read philosophy, talk ideas, and do some casual philosophizing with others. Bring your book, your thoughts, or just yourself!
+
+:::
+
+::::
+
+:::: {###TEXM}
+
+::: {.callout-important collapse=false}
+
+### Thursdays: The Experience Machine
+
+* Time: After office hours (1:00–3:00 PM)
+
+What it is: Come play video games with a philosophical twist! We'll explore deep questions raised by gaming.
+
+Some of the questions we'll think about together:
+
+* Is it okay to exploit game mechanics to your advantage?
+* Is sharing secrets outside the game world cheating?
+* Is it wrong to gang up on defenseless players?
+* What exactly makes someone an A$$Hole in a PVP environment?
+* Bonus debate: Is philosophy D&D better than regular D&D?
+ * Get ready for some weird unconventional DND adventures . . .
+
+Gaming with friends is always more fun (and thought-provoking) in a group:
+
+:::
+
+::::
+
+Hope to see many of you there—whether for quiet reading, heated game debates, or just good company! Questions? Drop by office hours. 😊
+
+:::
 
 ::: {.callout-important collapse=false}
 
 ## 📢 Important
 
-(01/18/2026)
+(01/16/2026)
 
-* Monday is MLK day, no classes
-* I am adding some flexibility to my office hours
- * Previously they were Thursday 1-5pm
- * Now, they are Tuesday 1-3pm
- * Thursday 1-3pm
+[Download the Text Book Here!](https://www.logicmatters.net/resources/pdfs/IFL2_LM.pdf)
 
-* Tuesday, we will be having lo-phi from 2-4pm
- * This is an opportunity for you to come hang out in our new philosophy lounge, read, talk, and do philosophy
- * Elizabeth Hall 104
-* Thursdays we will be hosting: ***The Experience Machine***
- * This is an opportunity to come play video games
-* With an eye towards exploring philosophical questions that they raise
- * Is it okay to exploit game mechanics to your advantage?
- * Is sharing secrets outside the game world cheating?
- * Is it wrong to gang up on defenseless players?
- * What is an A$$Hole in a PVP environment?
- * Is philosophy DND better than regular DND?
+[Access Additional Logic Resources Here!](https://www.logicmatters.net/ifl/)
+
+[Download the Syllabus Here!](./weeks/syllabus.qmd)
 
 :::
-
 
 # 🧑🏻‍🏫 Our Team
 
 ::: {.panel-tabset}
+
 ## Course Convenor
 
 ![](/figures/people/professor_octopus.png){fig-align="left" fig-alt="Photo of Dr. Reynolds" style="object-fit: cover;width:5em;height:5em;border-radius: 50%;"}
@@ -45,7 +116,9 @@ format: html
 
 Office Hours:
 
-- When: TTH 1-2pm or by appointment
+- When:
+  * Tuesday: 1:00–3:00 PM
+  * Thursday: 1:00–3:00 PM
 - Where: Elizabeth Hall 104
 - How to book: Drop in, email, or book via [Microsoft Bookings](https://outlook.office.com/bookwithme/user/59570715559b43fdabc651a89a3ed839@stetson.edu?anonymous&ismsaljsauthenabled&ep=plink)
 
@@ -55,12 +128,32 @@ Office Hours:
 **[Grey Smith](#)** <br/>
 Student Peer Instructor<br>
 📧 [asmith112@stetson.edu](mailto:)
+Location: Eliabeth Hall 135
+Times: Tue and Thurs 2:30-3pm
 
-~~[](/figures/people/ta_octopunian2.png){fig-align="left" fig-alt="Photo of TA_NAME" style="object-fit: cover;width:5em;height:5em;border-radius: 50%;"}~~
-~~**[TA_NAME](#)** <br/>~~
-~~PhD Candidate at PLACE <br>~~
-~~📧 [EMAIL](mailto:)~~
+## Course Schedule
 
+| Week | Unit | Topic | Pages |
+|---|---|---|---|
+| Week 1 |1-3 | What is deductive logic, validity and soundness? | 1-8 |
+| Week 2 | 4-6 | Proofs and counter examples, and logical validity | 28-51 |
+| Week 3 | 7-8 | Propositions, forms, and some syntax | 52-71 |
+| Week 4 | 9-11 | More syntax, some semantics, and form | 72-103 |
+| Week 5 | 12-14 | Truth functions, adequacy and tautologies | 104-126 |
+| Week 6 | 15-17 | Entailing tautologies, and absurdity | 127-147 |
+| Week 7 | 18-19 | The truth-functional conditionals and natural deduction | 148-173 |
+| Week 8 | 20-22 | Predicate proofs: conjunction, negation, disjunction and conditionals | 174-210 |
+| Week 9 | 23-24 | PL proofs: theorems, and metatheory | 211-229 |
+| Week 10 | 25-27 | Names, predicates, quantifiers, and variables | 230-257 |
+| Week 11 | 28-31 | QL languages, simple translations, and QL argumentation | 258-289 |
+| Week 12 || Interlude: Arguing in QL, informal QL rules, QL proofs | 290-314 |
+| Week 13 | 33-35 | More QL Proofs, empty domains, Q-Valuations | 315-345 |
+| Week 14 | 36 | Q-Validity | 346-353 |
+| | 37 | QL Proofs, metatheory | 354-360 |
+| Week 15 | 38 | Identity | 361-366 |
+| | 39 | QL=Languages | 367-374 |
+| | 40 | Definite Descriptions | 375-381 |
+| | 41 | QL=Proofs | 382 |
 
 :::
 
@@ -82,7 +175,9 @@ See Class Times Below
 
 # 💻 Class Meeting Times
 
-**Aesthetics 343A**
+**Phil 101B (5068)**
 
 - 📆 Mondays and Wednesdays
-- ⌚ 10:30am - 12:45pm
+- ⌚ 9:00am - 10:15pm
+
+

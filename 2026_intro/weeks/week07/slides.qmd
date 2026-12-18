@@ -1,15 +1,14 @@
 ---
-subtitle: "PHIL101B -- Introduction to Philosophy"
-title: "<font style='font-size:1em;'>🗓️ Week 05<br/> Chapters 5, 6, and 7 of Reality+</font>"
-author: Prof. [Reynolds](#)
+subtitle: "PHIL101B Introduction to Philosophy"
+title: "<font style='font-size:1em;'>🗓️ Week 07<br/> Hacker Apologetics</font>"
+author: Philip A. Pecorino
 institute: '[Stetson University](#)'
 date: 02 September 2026
 date-meta: 14 March 2023
 date-format: "DD MMM YYYY"
 toc: false
 toc-depth: 1
-toc-title: "God Arguments"
-
+toc-title: "Hacker Apologetics:"
 center-title-slide: false
 from: markdown+emoji
 format:
@@ -23,6 +22,7 @@ format:
     preview-links: auto
     logo: /figures/icons/course_favicon.png
     css: /css/styles_slides.css
+    footer: 'PHIL101B -- Introduction to Philosophy'
 ---
 
 # Ch 7, Feb 7: Is God a Hacker in the next Universe Up?
@@ -38,13 +38,11 @@ format:
 * All Knowing
 * All Good
 
----
+::: {.notes}
 
-### What about the Hacker?
+In the west, our concepts of God typically involve 4 distinct properties. Similarly, as we've seen throughout the rest of this course, if we are a non-sim player with a perfect representation of our universe in a device in our pocket, then would we also be thought to have these properties?
 
-=======
-    footer: 'PHIL101B -- Probability'
----
+:::
 
 # Summary of Chapter 5
 
@@ -174,6 +172,12 @@ Chalmer's View:
 - [ ] Knows Stuff?
 - [ ] Good?
 
+::: {.notes}
+
+We can ask ourselves which of these properties do we accept? Is God a creator? All powerful? Knows a bunch of stuff? Perfectly good? Which properties would we, as a non-sim player in charge of our simulation, have? Select the one or ones that you think you would have as a non-sim player.
+
+:::
+
 ---
 
 Important Distinction:
@@ -181,6 +185,12 @@ Important Distinction:
 - Local vs. Cosmic
 - Local Knowledge vs. Global Knowledge
 - Local Power vs. Global Power
+
+::: {.notes}
+
+It is important to point out here, that we might think there is a very big difference between ourselves as a non-sim player, how *our* sims conceive of us, and the four distinct attributes that we apply to our concepts of God.
+
+:::
 
 ## Proofs for the Existence of God
 
@@ -493,6 +503,8 @@ Aquinas, 1225 - 1274, once declared the official philosopher of the Catholic Chu
 
 ---
 
+::: {.r-fit-text}
+
 ### Other Philosophers and their Critiques:
 
 (a) [René Descartes, from The Philosophy of Descartes in Extracts from His Writings. H. A. P. Torrey. New York, 1892. P. 161 et seq.](https://www.qcc.cuny.edu/socialSciences/ppecorino/INTRO_TEXT/Chapter%203%20Religion/Ontological.htm#DESCARTES)
@@ -513,6 +525,8 @@ Aquinas, 1225 - 1274, once declared the official philosopher of the Catholic Chu
 
 (i) [Robert Flint, from Theism. New York, 1893. Seventh edition. P. 278 et seq.](https://www.qcc.cuny.edu/socialSciences/ppecorino/INTRO_TEXT/Chapter%203%20Religion/Ontological.htm#ROBERT%20FLINT)
 
+:::
+
 ---
 
 View also [Debunking the Teleological](http://www.youtube.com/watch?v=iRulK_ePLKM), [Cosmological](http://www.youtube.com/watch?v=iRulK_ePLKM), and [Ontological Arguments for the Existence of God](http://www.youtube.com/watch?v=iRulK_ePLKM)
@@ -523,16 +537,19 @@ View also [Debunking the Teleological](http://www.youtube.com/watch?v=iRulK_ePLK
 
 ### Concluding Summary:
 
+::: {.r-fit-text}
+
 1. What it does prove:
   (a) Anselm proves that if you think of the GCB you must THINK that it exists.
   (b) Descartes proves that if you conceive of an ALL PERFECT being you must CONCEIVE (THINK) of that being as existing.
-
 
 2. Kant points out that even though you must THINK that it exists does not mean that it does exist. Existence is not something we can know from the mere idea itself. It is not known as a predicate of a subject. Independent confirmation through experience is needed.
 
 3. The argument does give some support to those who are already believers. It has variations that establish the possibility of the existence of such a being.
 
 4. The argument will not convert the non-believer into a believer.
+
+:::
 
 ---
 
@@ -541,6 +558,8 @@ View also [Debunking the Teleological](http://www.youtube.com/watch?v=iRulK_ePLK
 This argument or proof does not establish the actual existence of a supernatural deity. It attempts to define a being into existence and that is not rationally legitimate. While the argument can not be used to convert a non-believer to a believer, the faults in the argument do not prove that there is no god. The Burden of Proof demands that the positive claim that there is a supernatural deity be established by reason and evidence and this argument does not meet that standard. The believer in god can use the argument to establish the mere logical possibility that there is a supernatural deity or at least that it is not irrational to believe in the possibility that there is such a being. The argument does not establish any degree of probability at all.
 
 ---
+
+::: {.r-fit-text}
 
 OUTCOME:
 
@@ -553,7 +572,11 @@ Premises
 * So, gcb1 would not be the GCB but gcb2 would be.
 * Thus to think of the GCB is to think of the gcb2, i.e. a being that exists in reality and not just in the mind.
 
+:::
+
 ---
+
+::: {.r-fit-text}
 
 ### Conclusion: The GCB ( Deity) exists
 
@@ -568,6 +591,8 @@ Problem with argument:
 4. __X__Premises are inadequate to support the conclusion
 
 5. ____Alternative arguments exist with equal or greater support
+
+:::
 
 ---
 

@@ -1,14 +1,14 @@
 ---
-subtitle: "PHIL104Q -- Classical Propositional Logic, (Syntax)"
-title: "<font style='font-size:1em;'>🗓️ Week 03<br/> Introduction</font>"
+subtitle: "PHIL104Q -- Proofs, Counter Examples and Logical Validity"
+title: "<font style='font-size:1em;'>🗓️ Week 03<br/> Introduction to Logic</font>"
 author: Prof. [Reynolds](#)
 institute: '[Stetson University](#)'
-date: 02 September 2026
-date-meta: 14 March 2023
+date: 14 Jan 2026
+date-meta: 14 Jan 2026
 date-format: "MMM DD YYYY"
 toc: false
 toc-depth: 1
-toc-title: "Argument Forms, Formalization, Formation Rules:"
+toc-title: "Proofs, Counter Examples and Logical Validity"
 center-title-slide: false
 from: markdown+emoji
 format:
@@ -35,90 +35,254 @@ format:
 code-annotations: below
 ---
 
-# Classical Propositional Logic
+# Proofs
 
-## Syntax {.smaller}
+## First Examples
 
-* Explain notions like
-  * itemize
-  * deduction, deductive validity;
-  * logical consistency;
-  * induction, inference to best explanation.
-* Introduce tests for validity, provide tools for fallacy-spotting, etc.
-* Familiarize you with logical symbolism -- i.e. give a ‘reading knowledge’ of some of the languages of logic.
+:::: {.columns}
 
-# Test Done
+::: {.column width="10%"}
 
-\begin{prooftree}
-  \AxiomC{$A \to B$}
-  \AxiomC{$A$}
-  \BinaryInfC{$B$}
-  \AxiomC{$B \to C$}
-  \BinaryInfC{$C$}
-  \RightLabel{($\to$-E)}
-  \UnaryInfC{$D$}
-  \AxiomC{$A \to B$}
-\end{prooftree}
+***A***
 
-## Style
+:::
 
-\begin{prooftree}
-\rootAtTop
-\AxiomC{A}
-\AxiomC{F}
-\BinaryInfC{P}
-\AxiomC{Q}
-\AxiomC{$\lnot R$}
-\BinaryInfC{$Q \vee \lnot R$}
-\BinaryInfC{$P \vee (Q \vee \lnot R)$}
-\end{prooftree}
+::: {.column width="6%"}
 
-## Natural Deduction Example
+:::
 
-$$\begin{prooftree}
-  \AxiomC{$A \to B$}
-  \AxiomC{$A$}
-  \BinaryInfC{$B$}
-\end{prooftree}
-$$
+::: {.column width="70%"}
 
-## Test
+Babies are illogical; nobody is despised who can manage a crocodile; illogical persons are despised; so babies cannot manage a crocodile.
 
-\begin{prooftree}
-  \AxiomC{$A \to B$}
-  \AxiomC{$A$}
-  \BinaryInfC{$B$}
-  \AxiomC{$B \to C$}
-  \BinaryInfC{$C$}
-  \RightLabel{($\to$-E)}
-  \UnaryInfC{$D$}
-  \AxiomC{$A \to B$}
-\end{prooftree}
+:::
 
-# Blah
+::::
 
-Prove $P \vee (Q \vee \lnot R) \vdash \lnot P$
+## Derivations and Validity
 
-\begin{prooftree}
-\rootAtTop
-\AxiomC{A}
-\AxiomC{F}
-\BinaryInfC{P}
-\AxiomC{Q}
-\AxiomC{$\lnot R$}
-\BinaryInfC{$Q \vee \lnot R$}
-\BinaryInfC{$P \vee (Q \vee \lnot R)$}
-\end{prooftree}
+:::: {.columns}
 
+::: {.column width="5%"}
+
+***A'***
+
+:::
+
+::: {.column width="70%"}
+
+(1) Babies are illogical
+
+(2) Nobody is despised who can manage a crocodile
+
+(3) Illogical persons are despised
+
+(4) Babies are despised
+
+(5) Babies cannot manage a crocodile
+
+:::
+
+::: {.column width="20%"}
+
+(premiss)
+
+(Premiss)
+
+(premiss)
+
+(from 1, 3)
+
+(from 2, 4)
+
+:::
+
+::::
+
+## Exercises
+
+
+:::: {.columns}
+
+::: {.column width="5%"}
+
+***A'***
+
+:::
+
+::: {.column width="70%"}
+
+(1) No philosopher is illogical.
+(2) Jones keeps making argumentative mistakes.
+(3) No logical person keeps making argumentative mistakes.
+(4) All existentialists are philosophers.
+(5) Jones is illogical
+(6) Jones is not a philosopher
+(7) Jones is not an existentialist
+
+:::
+
+::: {.column width="20%"}
+
+(1) (premiss)
+
+(2) (Premiss)
+
+(3) (premiss)
+
+(4) (premiss)
+
+(5) from 2, 3
+
+(6) from 1, 5
+
+(7) from 4, 6
+
+:::
+
+::::
+
+## Fully annotated proofs
 
 ---
 
-\begin{prooftree}
-  \AxiomC{$P \vee (Q \vee \lnot R)$}
-  \AxiomC{$P \rightarrow \lnot R$}
-  \BinaryInfC{$P \vee (Q \vee \lnot R)$}
-  \AxiomC{$P \rightarrow \lnot R$}
-  \UnaryInfC{$Q \rightarrow \lnot R$}
-\end{prooftree}
+### Two types of valid argument forms
+
+:::: {.columns}
+
+::: {.column width="15%"}
+
+R
+
+:::
+
+::: {.column width="20%"}
+
+No *F* is *G*
+
+*n* is *F*
+
+So: *n* is not *G*
+
+:::
+
+::: {.column width="5%"}
+
+:::
+
+::: {.column width="5%"}
+
+:::
+
+::: {.column width="15%"}
+
+S
+
+:::
+
+::: {.column width="20%"}
+
+No *F* is *G*
+
+So: *G* is *F*
+
+:::
+
+::: {.column width="100%"}
+
+1. No [ . . . ] is [ . . .]
+
+2. [ some *x* ] is [ . . .]
+
+3. So: [ some *x* ] is *not* [ . . .]
+
+:::
+
+::::
+
+---
+
+:::: {.columns}
+
+::: {.column width="5%"}
+
+***C***
+
+:::
+
+::: {.column width="95%"}
+
+No logician is bad at abstract thought. Jo is bad at abstract thought. So Jo is not a logician
+
+:::
+
+::::
+
+
+:::: {.columns}
+
+::: {.column width="5%"}
+
+***C'***
+
+:::
+
+::: {.column width="95%"}
+
+1. No logician is bad at abstract thought. (premiss)
+2. Jo is bad at abstract thought. (premiss)
+3. No one bad at abstract thought is a logician (from 1 by ***S***)
+4. So Jo is not a logician (from 3, 2 by ***R***)
+
+:::
+
+::::
+
+---
+
+:::: {.columns}
+
+::: {.column width="5%"}
+
+***D***
+
+:::
+
+::: {.column width="95%"}
+
+Anyone who understand human nature is clever; every true poet can stir the heart; Shakespeare wrote Hamlet; no one who does not understand human nature can stir the heart; no one who is not a true poet wrote Hamlet: so Shakespeare is clever.
+
+:::
+
+::::
+
+---
+
+
+:::: {.columns}
+
+::: {.column width="5%"}
+
+***D'***
+
+:::
+
+::: {.column width="85%"}
+
+1. Anyone who understands human nature is clever.
+2. Every true poet can stir the heart.
+3. Shakespeare wrote Hamlet.
+4. No one who does not understand human nature can stir the heart.
+5. No one who is not a true poet wrote Hamlet.
+6.
+11. So Shakespeare is clever.
+
+:::
+
+::: {.column width="10%"}
+
+:::
+
+::::
 
 
