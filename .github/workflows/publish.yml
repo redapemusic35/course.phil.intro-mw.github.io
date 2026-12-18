@@ -3,7 +3,7 @@ on:
   push:
     branches: main
 
-name: Quarto Publish
+name: Build and publish all courses
 
 jobs:
   build-deploy:
@@ -11,29 +11,26 @@ jobs:
     permissions:
       contents: write
     steps:
-      - name: Check out repository
-        uses: actions/checkout@v2
+      - uses: actions/checkout@v4
 
-      #- name: Install jupyter
-        #  run: python3 -m pip install jupyterlab==3.6.0 pandas==1.5.3 numpy==1.24
-
-      - uses: r-lib/actions/setup-r@v2
+      - uses: actions/setup-python@v5
         with:
-          use-public-rspm: true
+          python-version: "3.12"
+      - run: pip install pyyaml
 
-      - name: Install rmarkdown
-        run: install.packages("rmarkdown");install.packages("ggplot2")
-        shell: Rscript {0}
-
-      - name: Set up Quarto
-        uses: quarto-dev/quarto-actions/setup@v2
+      - uses: quarto-dev/quarto-actions/setup@v2
         with:
-          tinytex: true
-          
-      - name: Render and Publish
-        uses: quarto-dev/quarto-actions/publish@v2
-        with:
-          target: gh-pages
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          tinytex: true   # needed for the syllabus PDF
 
+      # The top-of-site course builds first; the others land in /<slug>/ folders.
+      - name: Build each course
+        run: |
+          for slug in $(python3 build_course.py --list); do
+            python3 build_course.py "$slug"
+            quarto render --profile "$slug"
+          done
+
+      - uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./_output
