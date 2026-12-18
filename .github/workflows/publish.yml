@@ -4,6 +4,9 @@ on:
     branches: main
 
 name: Build and publish all courses
+concurrency:
+  group: publish-site
+  cancel-in-progress: false
 
 jobs:
   build-deploy:
