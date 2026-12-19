@@ -6,6 +6,7 @@
     "section": "Informal Inferences",
     "text": "Informal Inferences\nWhich of the following arguments are valid? Where an argument is valid, sketch an informal proof.\n\nOnly medical school graduates are good doctors. No existentialists are medical school graduates. Some existentialists are French doctors. So, some French doctors are not good doctors.\nEverything that happens is determined by a prior event. No action should be punished if the agent isn’t responsible for it. Agents are only responsible for actions they can avoid doing. Hence no action should be punished.",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 16",
       "💻 Notes and Summary"
@@ -18,6 +19,7 @@
     "section": "",
     "text": "In this first week, we will cover what you can expect to learn from this course and the course logistics: all you need to know about the structure of the lectures, classes, assessments, and how we will interact throughout this course.",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 16"
     ]
@@ -29,6 +31,7 @@
     "section": "👨‍🏫 Lecture Slides",
     "text": "👨‍🏫 Lecture Slides\nEither click on the slide area below or click here to view it in fullscreen. Use your keypad to navigate the slides.",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 16"
     ]
@@ -40,6 +43,7 @@
     "section": "✍️ Coursework",
     "text": "✍️ Coursework\n🚧 Come back after the lecture to read the coursework instructions for the week 🚧",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 16"
     ]
@@ -51,6 +55,7 @@
     "section": "📚 Recommended Reading",
     "text": "📚 Recommended Reading\n\nCheck the end of slides for the list of references cited in the lecture.",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 16"
     ]
@@ -62,6 +67,7 @@
     "section": "📟 Communication",
     "text": "📟 Communication\n\nIf you feel like it, introduce your ‘selves’ in the #introductions channel in Discussions",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 16"
     ]
@@ -80,6 +86,7 @@
     "section": "",
     "text": "See? Hard\n\n\n\n\n\n\nSee? Easy\n\n\n\n\n\n\n\n\n\n\nnegation  negated negation  conjunction  negated conjunction  disjunction  negated disjunction  conditional  negated conditional  biconditional  negated bi-conditional\n\n\n\n\n\nConsider the following proposition:",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 14",
       "💻 Notes and Summary"
@@ -92,6 +99,7 @@
     "section": "",
     "text": "See? Hard\n\n\n\n\n\n\nSee? Easy",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 14",
       "💻 Notes and Summary"
@@ -104,6 +112,7 @@
     "section": "",
     "text": "negation  negated negation  conjunction  negated conjunction  disjunction  negated disjunction  conditional  negated conditional  biconditional  negated bi-conditional",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 14",
       "💻 Notes and Summary"
@@ -116,6 +125,7 @@
     "section": "",
     "text": "Consider the following proposition:",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 14",
       "💻 Notes and Summary"
@@ -128,6 +138,7 @@
     "section": "We have",
     "text": "We have\nA number of formulas that together form the proposition below. (Formula is a fancy way of saying ‘claim’)\nClaim / Formula: P \\(\\rightarrow\\) (Q & (R \\(\\lor\\) S))",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 14",
       "💻 Notes and Summary"
@@ -140,6 +151,7 @@
     "section": "This claim / formula is made up of the following claims / formulas:",
     "text": "This claim / formula is made up of the following claims / formulas:\n\nThe claim that: ‘Jim stole the cookie’; ‘P’\nThe claim that: ‘Jim is guilty’; ‘Q’\nThe claim that: ‘Jim deserves life in prison’; ‘R’\nThe claim that: ‘Jim deserves death’; ‘S’",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 14",
       "💻 Notes and Summary"
@@ -152,6 +164,7 @@
     "section": "Any one of these can be true,",
     "text": "Any one of these can be true,\nOr . . . they can all be true. What we ultimately want to know, is whether together, they make a true proposition, that if:\n\nJim stole the cookie,\n\nThen\n\nJim is guilty,\n\nand",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 14",
       "💻 Notes and Summary"
@@ -164,6 +177,7 @@
     "section": "He either",
     "text": "He either\n\ndeserves life in prison,",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 14",
       "💻 Notes and Summary"
@@ -176,6 +190,7 @@
     "section": "But there are many other claims as well . . .",
     "text": "But there are many other claims as well . . .\n\nIf Jim stole the cookie, then he is guilty.\n\nThis claim is an independent one.\n\nJim is guilty and deserves either life in prison, or death\nHe deserves life in prison or he deserves death\n\nThese are all independent claims\n\nWhat we want to know, is whether any of them acts as a logical contradiction, or fail in some other way when combined with the others. Consider the two claims below:\n\n‘The boy is tall’\n‘The boy is not tall’",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 14",
       "💻 Notes and Summary"
@@ -188,6 +203,7 @@
     "section": "4 Semantic properties we can test for",
     "text": "4 Semantic properties we can test for\n\n\n\nSemantic Properties\n\n\n\n\nValid: The formula or sequent (argument), is true on all valuations. No counter examples (open paths)\nContingent: True on at least one, but not all valuations. (At least one open path, but not all)\nInconsistent: True on no valuations. All paths are closed.\nConsistent: At least one valuation where all formulas are true. (Open paths show valuations that make the formula or set of formulas true)\n\n\n\n\n\n\n\n\n\n\n\nType of Formula\nDefinition\nTruth Tree Result\n\n\n\n\nValid Sequent\nThere are no counter examples\nNo Open Paths\n\n\nInvalid Sequent\nThere is at least one valuation where the sequent is not true\nAt least one open path\n\n\nValid Formula\nThe formula is true on all its valuations (T under main operator)\nAll the paths are closed\n\n\nInvalid\nThere is at least one valuation on which the formula is False\nOpen paths display valuations on which formula is false\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nType of Formula\nDefinition\nTruth Tree Result\n\n\n\n\nContingent\nTrue on at least one, but not all valuations\nAt least one open path, but not all\n\n\nInconsistent\nNot true on any valuations\nAll paths are closed\n\n\nConsistent\nAt least one valuation where all formulas are true\nOpen paths show valuations that make the formula or set of formulas true",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 14",
       "💻 Notes and Summary"
@@ -200,6 +216,7 @@
     "section": "This is an argument",
     "text": "This is an argument",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 14",
       "💻 Notes and Summary"
@@ -212,6 +229,7 @@
     "section": "Jim is guilty and deserves life in prison or death",
     "text": "Jim is guilty and deserves life in prison or death\nIf Jim stole the cookie, then Jim is guilty and either he deserves life in prison or he deserves death.\nJim did steal the cookie.\nTherefore, Jim is guilty and either he deserves life in prison or he deserves death.\n\nP \\(\\rightarrow\\) (Q & (R \\(\\lor\\) S))\nP\nTherefore,\n(Q & (R \\(\\lor\\) S))",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 14",
       "💻 Notes and Summary"
@@ -224,6 +242,7 @@
     "section": "However, we are only looking at a formula, a single claim. Not an argument.",
     "text": "However, we are only looking at a formula, a single claim. Not an argument.\n\nAn argument has a premise\nAnd an argument has a conclusion\nOurs is a single claim",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 14",
       "💻 Notes and Summary"
@@ -236,6 +255,7 @@
     "section": "Is it possible for . . .",
     "text": "Is it possible for . . .\n\nThe claim that: ‘Jim stole the cookie’; ‘P’\nThe claim that: ‘Jim is guilty’; ‘Q’\nThe claim that: ‘Jim deserves life in prison’; ‘R’\nThe claim that: ‘Jim deserves death’; ‘S’\n\nTo all be true at the same time?",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 14",
       "💻 Notes and Summary"
@@ -248,6 +268,7 @@
     "section": "Will our paths close like this?",
     "text": "Will our paths close like this?",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 14",
       "💻 Notes and Summary"
@@ -260,6 +281,7 @@
     "section": "Then look at the main operator . . .",
     "text": "Then look at the main operator . . .\nP \\(\\rightarrow\\) (Q & (R \\(\\lor\\) S))",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 14",
       "💻 Notes and Summary"
@@ -272,6 +294,7 @@
     "section": "This is what we are paying attention to . . .",
     "text": "This is what we are paying attention to . . .",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 14",
       "💻 Notes and Summary"
@@ -284,6 +307,7 @@
     "section": "In other words . . .",
     "text": "In other words . . .",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 14",
       "💻 Notes and Summary"
@@ -296,6 +320,7 @@
     "section": "This means that",
     "text": "This means that\n\n\n\n~ P\nQ\nR\nS\n\n\n\n\nT\nT\nT\nT\n\n\n\nor\n\n\n\nP\nQ\nR\nS\n\n\n\n\nF\nT\nT\nT",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 14",
       "💻 Notes and Summary"
@@ -308,6 +333,7 @@
     "section": "Or",
     "text": "Or",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 14",
       "💻 Notes and Summary"
@@ -320,6 +346,7 @@
     "section": "",
     "text": "42\nFunctions\n391",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 14"
     ]
@@ -331,6 +358,7 @@
     "section": "👨‍🏫 Lecture Slides",
     "text": "👨‍🏫 Lecture Slides\nEither click on the slide area below or click here to view it in fullscreen. Use your keypad to navigate the slides.",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 14"
     ]
@@ -342,6 +370,7 @@
     "section": "✍️ Coursework",
     "text": "✍️ Coursework\n🚧 Come back after the lecture to read the coursework instructions for the week 🚧",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 14"
     ]
@@ -353,6 +382,7 @@
     "section": "📚 Recommended Reading",
     "text": "📚 Recommended Reading\n\nCheck the end of slides for the list of references cited in the lecture.",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 14"
     ]
@@ -364,6 +394,7 @@
     "section": "📟 Communication",
     "text": "📟 Communication\n\nIf you feel like it, introduce your ‘selves’ in the #introductions channel in Discussions",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 14"
     ]
@@ -382,6 +413,7 @@
     "section": "",
     "text": "See? Hard\n\n\n\n\n\n\nSee? Easy\n\n\n\n\n\n\n\n\n\n\nnegation  negated negation  conjunction  negated conjunction  disjunction  negated disjunction  conditional  negated conditional  biconditional  negated bi-conditional\n\n\n\n\n\nConsider the following proposition:",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 12",
       "💻 Notes and Summary"
@@ -394,6 +426,7 @@
     "section": "",
     "text": "See? Hard\n\n\n\n\n\n\nSee? Easy",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 12",
       "💻 Notes and Summary"
@@ -406,6 +439,7 @@
     "section": "",
     "text": "negation  negated negation  conjunction  negated conjunction  disjunction  negated disjunction  conditional  negated conditional  biconditional  negated bi-conditional",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 12",
       "💻 Notes and Summary"
@@ -418,6 +452,7 @@
     "section": "",
     "text": "Consider the following proposition:",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 12",
       "💻 Notes and Summary"
@@ -430,6 +465,7 @@
     "section": "We have",
     "text": "We have\nA number of formulas that together form the proposition below. (Formula is a fancy way of saying ‘claim’)\nClaim / Formula: P \\(\\rightarrow\\) (Q & (R \\(\\lor\\) S))",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 12",
       "💻 Notes and Summary"
@@ -442,6 +478,7 @@
     "section": "This claim / formula is made up of the following claims / formulas:",
     "text": "This claim / formula is made up of the following claims / formulas:\n\nThe claim that: ‘Jim stole the cookie’; ‘P’\nThe claim that: ‘Jim is guilty’; ‘Q’\nThe claim that: ‘Jim deserves life in prison’; ‘R’\nThe claim that: ‘Jim deserves death’; ‘S’",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 12",
       "💻 Notes and Summary"
@@ -454,6 +491,7 @@
     "section": "Any one of these can be true,",
     "text": "Any one of these can be true,\nOr . . . they can all be true. What we ultimately want to know, is whether together, they make a true proposition, that if:\n\nJim stole the cookie,\n\nThen\n\nJim is guilty,\n\nand",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 12",
       "💻 Notes and Summary"
@@ -466,6 +504,7 @@
     "section": "He either",
     "text": "He either\n\ndeserves life in prison,",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 12",
       "💻 Notes and Summary"
@@ -478,6 +517,7 @@
     "section": "But there are many other claims as well . . .",
     "text": "But there are many other claims as well . . .\n\nIf Jim stole the cookie, then he is guilty.\n\nThis claim is an independent one.\n\nJim is guilty and deserves either life in prison, or death\nHe deserves life in prison or he deserves death\n\nThese are all independent claims\n\nWhat we want to know, is whether any of them acts as a logical contradiction, or fail in some other way when combined with the others. Consider the two claims below:\n\n‘The boy is tall’\n‘The boy is not tall’",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 12",
       "💻 Notes and Summary"
@@ -490,6 +530,7 @@
     "section": "4 Semantic properties we can test for",
     "text": "4 Semantic properties we can test for\n\n\n\nSemantic Properties\n\n\n\n\nValid: The formula or sequent (argument), is true on all valuations. No counter examples (open paths)\nContingent: True on at least one, but not all valuations. (At least one open path, but not all)\nInconsistent: True on no valuations. All paths are closed.\nConsistent: At least one valuation where all formulas are true. (Open paths show valuations that make the formula or set of formulas true)\n\n\n\n\n\n\n\n\n\n\n\nType of Formula\nDefinition\nTruth Tree Result\n\n\n\n\nValid Sequent\nThere are no counter examples\nNo Open Paths\n\n\nInvalid Sequent\nThere is at least one valuation where the sequent is not true\nAt least one open path\n\n\nValid Formula\nThe formula is true on all its valuations (T under main operator)\nAll the paths are closed\n\n\nInvalid\nThere is at least one valuation on which the formula is False\nOpen paths display valuations on which formula is false\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nType of Formula\nDefinition\nTruth Tree Result\n\n\n\n\nContingent\nTrue on at least one, but not all valuations\nAt least one open path, but not all\n\n\nInconsistent\nNot true on any valuations\nAll paths are closed\n\n\nConsistent\nAt least one valuation where all formulas are true\nOpen paths show valuations that make the formula or set of formulas true",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 12",
       "💻 Notes and Summary"
@@ -502,6 +543,7 @@
     "section": "This is an argument",
     "text": "This is an argument",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 12",
       "💻 Notes and Summary"
@@ -514,6 +556,7 @@
     "section": "Jim is guilty and deserves life in prison or death",
     "text": "Jim is guilty and deserves life in prison or death\nIf Jim stole the cookie, then Jim is guilty and either he deserves life in prison or he deserves death.\nJim did steal the cookie.\nTherefore, Jim is guilty and either he deserves life in prison or he deserves death.\n\nP \\(\\rightarrow\\) (Q & (R \\(\\lor\\) S))\nP\nTherefore,\n(Q & (R \\(\\lor\\) S))",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 12",
       "💻 Notes and Summary"
@@ -526,6 +569,7 @@
     "section": "However, we are only looking at a formula, a single claim. Not an argument.",
     "text": "However, we are only looking at a formula, a single claim. Not an argument.\n\nAn argument has a premise\nAnd an argument has a conclusion\nOurs is a single claim",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 12",
       "💻 Notes and Summary"
@@ -538,6 +582,7 @@
     "section": "Is it possible for . . .",
     "text": "Is it possible for . . .\n\nThe claim that: ‘Jim stole the cookie’; ‘P’\nThe claim that: ‘Jim is guilty’; ‘Q’\nThe claim that: ‘Jim deserves life in prison’; ‘R’\nThe claim that: ‘Jim deserves death’; ‘S’\n\nTo all be true at the same time?",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 12",
       "💻 Notes and Summary"
@@ -550,6 +595,7 @@
     "section": "Will our paths close like this?",
     "text": "Will our paths close like this?",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 12",
       "💻 Notes and Summary"
@@ -562,6 +608,7 @@
     "section": "Then look at the main operator . . .",
     "text": "Then look at the main operator . . .\nP \\(\\rightarrow\\) (Q & (R \\(\\lor\\) S))",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 12",
       "💻 Notes and Summary"
@@ -574,6 +621,7 @@
     "section": "This is what we are paying attention to . . .",
     "text": "This is what we are paying attention to . . .",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 12",
       "💻 Notes and Summary"
@@ -586,6 +634,7 @@
     "section": "In other words . . .",
     "text": "In other words . . .",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 12",
       "💻 Notes and Summary"
@@ -598,6 +647,7 @@
     "section": "This means that",
     "text": "This means that\n\n\n\n~ P\nQ\nR\nS\n\n\n\n\nT\nT\nT\nT\n\n\n\nor\n\n\n\nP\nQ\nR\nS\n\n\n\n\nF\nT\nT\nT",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 12",
       "💻 Notes and Summary"
@@ -610,6 +660,7 @@
     "section": "Or",
     "text": "Or",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 12",
       "💻 Notes and Summary"
@@ -622,6 +673,7 @@
     "section": "",
     "text": "42\nFunctions\n391",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 12"
     ]
@@ -633,6 +685,7 @@
     "section": "👨‍🏫 Lecture Slides",
     "text": "👨‍🏫 Lecture Slides\nEither click on the slide area below or click here to view it in fullscreen. Use your keypad to navigate the slides.",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 12"
     ]
@@ -644,6 +697,7 @@
     "section": "✍️ Coursework",
     "text": "✍️ Coursework\n🚧 Come back after the lecture to read the coursework instructions for the week 🚧",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 12"
     ]
@@ -655,6 +709,7 @@
     "section": "📚 Recommended Reading",
     "text": "📚 Recommended Reading\n\nCheck the end of slides for the list of references cited in the lecture.",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 12"
     ]
@@ -666,6 +721,7 @@
     "section": "📟 Communication",
     "text": "📟 Communication\n\nIf you feel like it, introduce your ‘selves’ in the #introductions channel in Discussions",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 12"
     ]
@@ -684,6 +740,7 @@
     "section": "",
     "text": "See? Hard\n\n\n\n\n\n\nSee? Easy\n\n\n\n\n\n\n\n\n\n\nnegation  negated negation  conjunction  negated conjunction  disjunction  negated disjunction  conditional  negated conditional  biconditional  negated bi-conditional\n\n\n\n\n\nConsider the following proposition:",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 10",
       "💻 Notes and Summary"
@@ -696,6 +753,7 @@
     "section": "",
     "text": "See? Hard\n\n\n\n\n\n\nSee? Easy",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 10",
       "💻 Notes and Summary"
@@ -708,6 +766,7 @@
     "section": "",
     "text": "negation  negated negation  conjunction  negated conjunction  disjunction  negated disjunction  conditional  negated conditional  biconditional  negated bi-conditional",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 10",
       "💻 Notes and Summary"
@@ -720,6 +779,7 @@
     "section": "",
     "text": "Consider the following proposition:",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 10",
       "💻 Notes and Summary"
@@ -732,6 +792,7 @@
     "section": "We have",
     "text": "We have\nA number of formulas that together form the proposition below. (Formula is a fancy way of saying ‘claim’)\nClaim / Formula: P \\(\\rightarrow\\) (Q & (R \\(\\lor\\) S))",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 10",
       "💻 Notes and Summary"
@@ -744,6 +805,7 @@
     "section": "This claim / formula is made up of the following claims / formulas:",
     "text": "This claim / formula is made up of the following claims / formulas:\n\nThe claim that: ‘Jim stole the cookie’; ‘P’\nThe claim that: ‘Jim is guilty’; ‘Q’\nThe claim that: ‘Jim deserves life in prison’; ‘R’\nThe claim that: ‘Jim deserves death’; ‘S’",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 10",
       "💻 Notes and Summary"
@@ -756,6 +818,7 @@
     "section": "Any one of these can be true,",
     "text": "Any one of these can be true,\nOr . . . they can all be true. What we ultimately want to know, is whether together, they make a true proposition, that if:\n\nJim stole the cookie,\n\nThen\n\nJim is guilty,\n\nand",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 10",
       "💻 Notes and Summary"
@@ -768,6 +831,7 @@
     "section": "He either",
     "text": "He either\n\ndeserves life in prison,",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 10",
       "💻 Notes and Summary"
@@ -780,6 +844,7 @@
     "section": "But there are many other claims as well . . .",
     "text": "But there are many other claims as well . . .\n\nIf Jim stole the cookie, then he is guilty.\n\nThis claim is an independent one.\n\nJim is guilty and deserves either life in prison, or death\nHe deserves life in prison or he deserves death\n\nThese are all independent claims\n\nWhat we want to know, is whether any of them acts as a logical contradiction, or fail in some other way when combined with the others. Consider the two claims below:\n\n‘The boy is tall’\n‘The boy is not tall’",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 10",
       "💻 Notes and Summary"
@@ -792,6 +857,7 @@
     "section": "4 Semantic properties we can test for",
     "text": "4 Semantic properties we can test for\n\n\n\nSemantic Properties\n\n\n\n\nValid: The formula or sequent (argument), is true on all valuations. No counter examples (open paths)\nContingent: True on at least one, but not all valuations. (At least one open path, but not all)\nInconsistent: True on no valuations. All paths are closed.\nConsistent: At least one valuation where all formulas are true. (Open paths show valuations that make the formula or set of formulas true)\n\n\n\n\n\n\n\n\n\n\n\nType of Formula\nDefinition\nTruth Tree Result\n\n\n\n\nValid Sequent\nThere are no counter examples\nNo Open Paths\n\n\nInvalid Sequent\nThere is at least one valuation where the sequent is not true\nAt least one open path\n\n\nValid Formula\nThe formula is true on all its valuations (T under main operator)\nAll the paths are closed\n\n\nInvalid\nThere is at least one valuation on which the formula is False\nOpen paths display valuations on which formula is false\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nType of Formula\nDefinition\nTruth Tree Result\n\n\n\n\nContingent\nTrue on at least one, but not all valuations\nAt least one open path, but not all\n\n\nInconsistent\nNot true on any valuations\nAll paths are closed\n\n\nConsistent\nAt least one valuation where all formulas are true\nOpen paths show valuations that make the formula or set of formulas true",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 10",
       "💻 Notes and Summary"
@@ -804,6 +870,7 @@
     "section": "This is an argument",
     "text": "This is an argument",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 10",
       "💻 Notes and Summary"
@@ -816,6 +883,7 @@
     "section": "Jim is guilty and deserves life in prison or death",
     "text": "Jim is guilty and deserves life in prison or death\nIf Jim stole the cookie, then Jim is guilty and either he deserves life in prison or he deserves death.\nJim did steal the cookie.\nTherefore, Jim is guilty and either he deserves life in prison or he deserves death.\n\nP \\(\\rightarrow\\) (Q & (R \\(\\lor\\) S))\nP\nTherefore,\n(Q & (R \\(\\lor\\) S))",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 10",
       "💻 Notes and Summary"
@@ -828,6 +896,7 @@
     "section": "However, we are only looking at a formula, a single claim. Not an argument.",
     "text": "However, we are only looking at a formula, a single claim. Not an argument.\n\nAn argument has a premise\nAnd an argument has a conclusion\nOurs is a single claim",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 10",
       "💻 Notes and Summary"
@@ -840,6 +909,7 @@
     "section": "Is it possible for . . .",
     "text": "Is it possible for . . .\n\nThe claim that: ‘Jim stole the cookie’; ‘P’\nThe claim that: ‘Jim is guilty’; ‘Q’\nThe claim that: ‘Jim deserves life in prison’; ‘R’\nThe claim that: ‘Jim deserves death’; ‘S’\n\nTo all be true at the same time?",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 10",
       "💻 Notes and Summary"
@@ -852,6 +922,7 @@
     "section": "Will our paths close like this?",
     "text": "Will our paths close like this?",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 10",
       "💻 Notes and Summary"
@@ -864,6 +935,7 @@
     "section": "Then look at the main operator . . .",
     "text": "Then look at the main operator . . .\nP \\(\\rightarrow\\) (Q & (R \\(\\lor\\) S))",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 10",
       "💻 Notes and Summary"
@@ -876,6 +948,7 @@
     "section": "This is what we are paying attention to . . .",
     "text": "This is what we are paying attention to . . .",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 10",
       "💻 Notes and Summary"
@@ -888,6 +961,7 @@
     "section": "In other words . . .",
     "text": "In other words . . .",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 10",
       "💻 Notes and Summary"
@@ -900,6 +974,7 @@
     "section": "This means that",
     "text": "This means that\n\n\n\n~ P\nQ\nR\nS\n\n\n\n\nT\nT\nT\nT\n\n\n\nor\n\n\n\nP\nQ\nR\nS\n\n\n\n\nF\nT\nT\nT",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 10",
       "💻 Notes and Summary"
@@ -912,6 +987,7 @@
     "section": "Or",
     "text": "Or",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 10",
       "💻 Notes and Summary"
@@ -924,6 +1000,7 @@
     "section": "",
     "text": "36\nQ-Validity\n346\n\n\n37\nQL Proofs, metatheory\n354\n\n\nInterlude: Extending QL\n359\n\n\n\n38\nIdentity\n361",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 10"
     ]
@@ -935,6 +1012,7 @@
     "section": "👨‍🏫 Lecture Slides",
     "text": "👨‍🏫 Lecture Slides\nEither click on the slide area below or click here to view it in fullscreen. Use your keypad to navigate the slides.",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 10"
     ]
@@ -946,6 +1024,7 @@
     "section": "✍️ Coursework",
     "text": "✍️ Coursework\n🚧 Come back after the lecture to read the coursework instructions for the week 🚧",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 10"
     ]
@@ -957,6 +1036,7 @@
     "section": "📚 Recommended Reading",
     "text": "📚 Recommended Reading\n\nCheck the end of slides for the list of references cited in the lecture.",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 10"
     ]
@@ -968,6 +1048,7 @@
     "section": "📟 Communication",
     "text": "📟 Communication\n\nIf you feel like it, introduce your ‘selves’ in the #introductions channel in Discussions",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 10"
     ]
@@ -986,6 +1067,7 @@
     "section": "",
     "text": "See? Hard\n\n\n\n\n\n\nSee? Easy\n\n\n\n\n\n\n\n\n\n\nnegation  negated negation  conjunction  negated conjunction  disjunction  negated disjunction  conditional  negated conditional  biconditional  negated bi-conditional\n\n\n\n\n\nConsider the following proposition:",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 08",
       "💻 Notes and Summary"
@@ -998,6 +1080,7 @@
     "section": "",
     "text": "See? Hard\n\n\n\n\n\n\nSee? Easy",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 08",
       "💻 Notes and Summary"
@@ -1010,6 +1093,7 @@
     "section": "",
     "text": "negation  negated negation  conjunction  negated conjunction  disjunction  negated disjunction  conditional  negated conditional  biconditional  negated bi-conditional",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 08",
       "💻 Notes and Summary"
@@ -1022,6 +1106,7 @@
     "section": "",
     "text": "Consider the following proposition:",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 08",
       "💻 Notes and Summary"
@@ -1034,6 +1119,7 @@
     "section": "We have",
     "text": "We have\nA number of formulas that together form the proposition below. (Formula is a fancy way of saying ‘claim’)\nClaim / Formula: P \\(\\rightarrow\\) (Q & (R \\(\\lor\\) S))",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 08",
       "💻 Notes and Summary"
@@ -1046,6 +1132,7 @@
     "section": "This claim / formula is made up of the following claims / formulas:",
     "text": "This claim / formula is made up of the following claims / formulas:\n\nThe claim that: ‘Jim stole the cookie’; ‘P’\nThe claim that: ‘Jim is guilty’; ‘Q’\nThe claim that: ‘Jim deserves life in prison’; ‘R’\nThe claim that: ‘Jim deserves death’; ‘S’",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 08",
       "💻 Notes and Summary"
@@ -1058,6 +1145,7 @@
     "section": "Any one of these can be true,",
     "text": "Any one of these can be true,\nOr . . . they can all be true. What we ultimately want to know, is whether together, they make a true proposition, that if:\n\nJim stole the cookie,\n\nThen\n\nJim is guilty,\n\nand",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 08",
       "💻 Notes and Summary"
@@ -1070,6 +1158,7 @@
     "section": "He either",
     "text": "He either\n\ndeserves life in prison,",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 08",
       "💻 Notes and Summary"
@@ -1082,6 +1171,7 @@
     "section": "But there are many other claims as well . . .",
     "text": "But there are many other claims as well . . .\n\nIf Jim stole the cookie, then he is guilty.\n\nThis claim is an independent one.\n\nJim is guilty and deserves either life in prison, or death\nHe deserves life in prison or he deserves death\n\nThese are all independent claims\n\nWhat we want to know, is whether any of them acts as a logical contradiction, or fail in some other way when combined with the others. Consider the two claims below:\n\n‘The boy is tall’\n‘The boy is not tall’",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 08",
       "💻 Notes and Summary"
@@ -1094,6 +1184,7 @@
     "section": "4 Semantic properties we can test for",
     "text": "4 Semantic properties we can test for\n\n\n\nSemantic Properties\n\n\n\n\nValid: The formula or sequent (argument), is true on all valuations. No counter examples (open paths)\nContingent: True on at least one, but not all valuations. (At least one open path, but not all)\nInconsistent: True on no valuations. All paths are closed.\nConsistent: At least one valuation where all formulas are true. (Open paths show valuations that make the formula or set of formulas true)\n\n\n\n\n\n\n\n\n\n\n\nType of Formula\nDefinition\nTruth Tree Result\n\n\n\n\nValid Sequent\nThere are no counter examples\nNo Open Paths\n\n\nInvalid Sequent\nThere is at least one valuation where the sequent is not true\nAt least one open path\n\n\nValid Formula\nThe formula is true on all its valuations (T under main operator)\nAll the paths are closed\n\n\nInvalid\nThere is at least one valuation on which the formula is False\nOpen paths display valuations on which formula is false\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nType of Formula\nDefinition\nTruth Tree Result\n\n\n\n\nContingent\nTrue on at least one, but not all valuations\nAt least one open path, but not all\n\n\nInconsistent\nNot true on any valuations\nAll paths are closed\n\n\nConsistent\nAt least one valuation where all formulas are true\nOpen paths show valuations that make the formula or set of formulas true",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 08",
       "💻 Notes and Summary"
@@ -1106,6 +1197,7 @@
     "section": "This is an argument",
     "text": "This is an argument",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 08",
       "💻 Notes and Summary"
@@ -1118,6 +1210,7 @@
     "section": "Jim is guilty and deserves life in prison or death",
     "text": "Jim is guilty and deserves life in prison or death\nIf Jim stole the cookie, then Jim is guilty and either he deserves life in prison or he deserves death.\nJim did steal the cookie.\nTherefore, Jim is guilty and either he deserves life in prison or he deserves death.\n\nP \\(\\rightarrow\\) (Q & (R \\(\\lor\\) S))\nP\nTherefore,\n(Q & (R \\(\\lor\\) S))",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 08",
       "💻 Notes and Summary"
@@ -1130,6 +1223,7 @@
     "section": "However, we are only looking at a formula, a single claim. Not an argument.",
     "text": "However, we are only looking at a formula, a single claim. Not an argument.\n\nAn argument has a premise\nAnd an argument has a conclusion\nOurs is a single claim",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 08",
       "💻 Notes and Summary"
@@ -1142,6 +1236,7 @@
     "section": "Is it possible for . . .",
     "text": "Is it possible for . . .\n\nThe claim that: ‘Jim stole the cookie’; ‘P’\nThe claim that: ‘Jim is guilty’; ‘Q’\nThe claim that: ‘Jim deserves life in prison’; ‘R’\nThe claim that: ‘Jim deserves death’; ‘S’\n\nTo all be true at the same time?",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 08",
       "💻 Notes and Summary"
@@ -1154,6 +1249,7 @@
     "section": "Will our paths close like this?",
     "text": "Will our paths close like this?",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 08",
       "💻 Notes and Summary"
@@ -1166,6 +1262,7 @@
     "section": "Then look at the main operator . . .",
     "text": "Then look at the main operator . . .\nP \\(\\rightarrow\\) (Q & (R \\(\\lor\\) S))",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 08",
       "💻 Notes and Summary"
@@ -1178,6 +1275,7 @@
     "section": "This is what we are paying attention to . . .",
     "text": "This is what we are paying attention to . . .",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 08",
       "💻 Notes and Summary"
@@ -1190,6 +1288,7 @@
     "section": "In other words . . .",
     "text": "In other words . . .",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 08",
       "💻 Notes and Summary"
@@ -1202,6 +1301,7 @@
     "section": "This means that",
     "text": "This means that\n\n\n\n~ P\nQ\nR\nS\n\n\n\n\nT\nT\nT\nT\n\n\n\nor\n\n\n\nP\nQ\nR\nS\n\n\n\n\nF\nT\nT\nT",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 08",
       "💻 Notes and Summary"
@@ -1214,6 +1314,7 @@
     "section": "Or",
     "text": "Or",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 08",
       "💻 Notes and Summary"
@@ -1226,6 +1327,7 @@
     "section": "",
     "text": "29\nSimple translations\n271\n\n\n30\nMore on translations\n282\n\n\n\nInterlude: Arguing in QL\n290\n\n\n31\nInformal quantifier rules\n293\n\n\n32\nQL proofs\n299",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 08"
     ]
@@ -1237,6 +1339,7 @@
     "section": "👨‍🏫 Lecture Slides",
     "text": "👨‍🏫 Lecture Slides\nEither click on the slide area below or click here to view it in fullscreen. Use your keypad to navigate the slides.",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 08"
     ]
@@ -1248,6 +1351,7 @@
     "section": "✍️ Coursework",
     "text": "✍️ Coursework\n🚧 Come back after the lecture to read the coursework instructions for the week 🚧",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 08"
     ]
@@ -1259,6 +1363,7 @@
     "section": "📚 Recommended Reading",
     "text": "📚 Recommended Reading\n\nCheck the end of slides for the list of references cited in the lecture.",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 08"
     ]
@@ -1270,6 +1375,7 @@
     "section": "📟 Communication",
     "text": "📟 Communication\n\nIf you feel like it, introduce your ‘selves’ in the #introductions channel in Discussions",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 08"
     ]
@@ -1379,6 +1485,7 @@
     "section": "",
     "text": "The exam will have 10 questions on it. It will cover chapters 1, 2, 3, 4, 8 and 9.\n\n\nBy ‘argument’ we mean a chain of reasoning, short or long, in support of some conclusion.\n\n\n\nLogic, then, is concerned with evaluating stretches of reasoning. First, we can ask whether this argument’s premisses A(1) and A(2) are true. Second, we can ask about the quality of the inference step, the move which takes you from the premisses A(1) and A(2) to the conclusion A(3).\n\n\n\nAll philosophers are eccentric.\nJack is a philosopher.\nJack is eccentric.\n\n\nArgument A’s inference step is absolutely compelling: if A’s premisses are true, then its conclusion is guaranteed to be true too.\n\n\n\n\n\nEither Jill is in the library or she is in the bookshop.\nJill isn’t in the library. So\nJill is in the bookshop.\n\nWho knows whether the initial assumptions, the two premisses, are true or not? But we can immediately see that the inference step from 1 and 2 to 3, is again completely watertight.\n\nIf an inference step from premisses to a conclusion is completely watertight, i.e. if the truth of the premisses absolutely guarantees the truth of the conclusion, then we say that this inference step is deductively valid. Equivalently, when an inference step is deductively valid, we will say that its premisses deductively entail its conclusion.\n\n\n\n\n\n\n\n\nAll philosophers are eccentric.\nJack is a philosopher.\nJack is eccentric.\n\n\nArgument A’s inference step is absolutely compelling: if A’s premisses are true, then its conclusion is guaranteed to be true too.\n\n\n\n\n\nEither Jill is in the library or she is in the bookshop.\nJill isn’t in the library. So\nJill is in the bookshop.\n\nWho knows whether the initial assumptions, the two premisses, are true or not? But we can immediately see that the inference step from 1 and 2 to 3, is again completely watertight.\n\nIf an inference step from premisses to a conclusion is completely watertight, i.e. if the truth of the premisses absolutely guarantees the truth of the conclusion, then we say that this inference step is deductively valid. Equivalently, when an inference step is deductively valid, we will say that its premisses deductively entail its conclusion.\n\n\n\n\n\nAny inference step of the form\n\nAll F are G\nn is F\nSo: n is G\n\nIs reliable\n\n\n\nAll logicians are cool.\nRussell is a logician.\nTherefore, Russell is cool.\n\n\n\n\n\nAll robins have red breasts.\nTweety is a robin.\nTherefore, Tweety has a red breast.\n\n\n\n\n\nAll post-modernists write nonsense.\nDerrida is a post-modernist.\nTherefore, Derrida writes nonsense.\n\nHowever, this is not reliable:\n\nMost G are H\nMost H are K\nSo: At least some G are K.\n\n\n\n\n\nWhat are the premisses, inference markers, and conclusions of the following arguments? Which of these arguments do you suppose involve deductively valid reasoning? Which involve inductive reasoning?\n\nMost politicians are corrupt. After all, most ordinary people are corrupt – and politicians are ordinary people.\nAnyone who is well prepared for the exam, even if she doesn’t get an A grade, will at least get a B. Jane is well prepared, so she will get at least a B grade.\nJohn is taller than Mary and Jane is shorter than Mary. So John is taller than Jane.\nAt eleven, Fred is always either in the library or in the coffee bar. And assuming he’s in the coffee bar, he’s drinking an espresso. Fred was not in the library at eleven. So he was drinking an espresso then.\nThe Democrats will win the election. There’s only a week to go. The polls put them 20 points ahead, and a lead of 20 points with only a week to go to polling day can’t be overturned.\nDogs have four legs. Fido is a dog. Therefore Fido has four legs.",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 06",
       "💻 Notes and Summary"
@@ -1391,6 +1498,7 @@
     "section": "",
     "text": "By ‘argument’ we mean a chain of reasoning, short or long, in support of some conclusion.",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 06",
       "💻 Notes and Summary"
@@ -1403,6 +1511,7 @@
     "section": "",
     "text": "Logic, then, is concerned with evaluating stretches of reasoning. First, we can ask whether this argument’s premisses A(1) and A(2) are true. Second, we can ask about the quality of the inference step, the move which takes you from the premisses A(1) and A(2) to the conclusion A(3).\n\n\n\nAll philosophers are eccentric.\nJack is a philosopher.\nJack is eccentric.\n\n\nArgument A’s inference step is absolutely compelling: if A’s premisses are true, then its conclusion is guaranteed to be true too.\n\n\n\n\n\nEither Jill is in the library or she is in the bookshop.\nJill isn’t in the library. So\nJill is in the bookshop.\n\nWho knows whether the initial assumptions, the two premisses, are true or not? But we can immediately see that the inference step from 1 and 2 to 3, is again completely watertight.\n\nIf an inference step from premisses to a conclusion is completely watertight, i.e. if the truth of the premisses absolutely guarantees the truth of the conclusion, then we say that this inference step is deductively valid. Equivalently, when an inference step is deductively valid, we will say that its premisses deductively entail its conclusion.",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 06",
       "💻 Notes and Summary"
@@ -1415,6 +1524,7 @@
     "section": "",
     "text": "All philosophers are eccentric.\nJack is a philosopher.\nJack is eccentric.\n\n\nArgument A’s inference step is absolutely compelling: if A’s premisses are true, then its conclusion is guaranteed to be true too.\n\n\n\n\n\nEither Jill is in the library or she is in the bookshop.\nJill isn’t in the library. So\nJill is in the bookshop.\n\nWho knows whether the initial assumptions, the two premisses, are true or not? But we can immediately see that the inference step from 1 and 2 to 3, is again completely watertight.\n\nIf an inference step from premisses to a conclusion is completely watertight, i.e. if the truth of the premisses absolutely guarantees the truth of the conclusion, then we say that this inference step is deductively valid. Equivalently, when an inference step is deductively valid, we will say that its premisses deductively entail its conclusion.",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 06",
       "💻 Notes and Summary"
@@ -1427,6 +1537,7 @@
     "section": "",
     "text": "Any inference step of the form\n\nAll F are G\nn is F\nSo: n is G\n\nIs reliable\n\n\n\nAll logicians are cool.\nRussell is a logician.\nTherefore, Russell is cool.\n\n\n\n\n\nAll robins have red breasts.\nTweety is a robin.\nTherefore, Tweety has a red breast.\n\n\n\n\n\nAll post-modernists write nonsense.\nDerrida is a post-modernist.\nTherefore, Derrida writes nonsense.\n\nHowever, this is not reliable:\n\nMost G are H\nMost H are K\nSo: At least some G are K.",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 06",
       "💻 Notes and Summary"
@@ -1439,6 +1550,7 @@
     "section": "",
     "text": "What are the premisses, inference markers, and conclusions of the following arguments? Which of these arguments do you suppose involve deductively valid reasoning? Which involve inductive reasoning?\n\nMost politicians are corrupt. After all, most ordinary people are corrupt – and politicians are ordinary people.\nAnyone who is well prepared for the exam, even if she doesn’t get an A grade, will at least get a B. Jane is well prepared, so she will get at least a B grade.\nJohn is taller than Mary and Jane is shorter than Mary. So John is taller than Jane.\nAt eleven, Fred is always either in the library or in the coffee bar. And assuming he’s in the coffee bar, he’s drinking an espresso. Fred was not in the library at eleven. So he was drinking an espresso then.\nThe Democrats will win the election. There’s only a week to go. The polls put them 20 points ahead, and a lead of 20 points with only a week to go to polling day can’t be overturned.\nDogs have four legs. Fido is a dog. Therefore Fido has four legs.",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 06",
       "💻 Notes and Summary"
@@ -1451,6 +1563,7 @@
     "section": "2.1 Validity Defined More Carefully (p. 9)",
     "text": "2.1 Validity Defined More Carefully (p. 9)\n\nWe said in §1.3 that an inference step is deductively valid if it is completely watertight – in other words, assuming that the inference’s premisses are true, its conclusion is absolutely guaranteed to be true as well.But talk of an inference being ‘watertight’ and talk of a conclusion being ‘guaranteed’ to be true is too metaphorical for comfort.\n\nTherefore:\n\nAn inference step is valid if and only if there is no possible situation in which its premisses would be true and its conclusion false. Equivalently, in such a case, we will say that the inference’s premisses entail its conclusion.\n\n\n\n\n\n\n\nNote\n\n\n\nIt is necessarily true that C if and only if it is true that C in every possible situation, in our most inclusive sense of ‘possible’.",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 06",
       "💻 Notes and Summary"
@@ -1463,6 +1576,7 @@
     "section": "2.2 Consistency and equivalence (p. 11)",
     "text": "2.2 Consistency and equivalence (p. 11)\nWe need a term for the kind of thing that can feature as a premiss or conclusion in an argument – let’s use the traditional ‘proposition’. We will return in §§7.3–7.5 to consider the tricky question of the nature of propositions: for the moment, we just assume that propositions can sensibly be said to be true or false in various situations (unlike commands, questions, etc.).\n\n\n\n\n\n\nNote\n\n\n\nInconsistency: One or more propositions (statement that is either true or false) are (jointly) inconsistent if and only if there is no possible situation in which these propositions are all true together.\nConsistency: Or to put it another way, some propositions are (jointly) consistent if and only if there is a possible situation in which they are all true together.",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 06",
       "💻 Notes and Summary"
@@ -1475,6 +1589,7 @@
     "section": "2.3 Validity, Truth, and the Invalidity Principle",
     "text": "2.3 Validity, Truth, and the Invalidity Principle\n\n\n\n\n\n\nTip\n\n\n\n\nTo assess whether an inference step is deductively valid, it is usually not enough to look at what is the case in the actual world; we also need to consider alternative possible situations, alternative ways things might conceivably have been – or, as some say, alternative possible worlds.\n\n\n\n\nArgument B:\n\nNo Welshman is a great poet.\nShakespeare is a Welshman.\nSo, Shakespeare is not a great poet.\n\n\nThe propositions here are all false about the actual world. But that doesn’t settle whether the premisses of B entail its conclusion. In fact, the inference step here is valid; there is no situation at all – even a merely possible one, in the weakest sense – in which the premisses would be true and the conclusion false.",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 06",
       "💻 Notes and Summary"
@@ -1487,6 +1602,7 @@
     "section": "Forms of Inference",
     "text": "Forms of Inference\nWe saw in the first chapter how arguments can come in families which share the same type or pattern or form of inference step. Evaluating this shareable form of inference for reliability will then simultaneously give a verdict on a whole range of arguments depending on the same sort of inferential move.\nAll F are G\nn is F\nSo n is G.\nNo F is G\nn is F\nSo: n is not G\nSome F are R to every G\nNo F is R to any H\nSo: No G is H.\nFor the moment, let’s just note three more examples of deductively reliable forms of inference, involving different numbers of premisses:\nNo F is G\nSo: No G is F\n\nAll F are H\nNo G is H\nSo: No F is G\nAll F are either G or H\nAll G are K\nAll H are K\nSo: All F are K.",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 06",
       "💻 Notes and Summary"
@@ -1499,6 +1615,7 @@
     "section": "Exercises 3",
     "text": "Exercises 3\n\n\n\n\n\n\nNote\n\n\n\n\nWhich of the following patterns of inference are deductively reliable, meaning that all their instances are valid? (Here ‘F ’, ‘G’, and ‘H’ hold the places for general terms.) If you suspect an inference pattern is unreliable, find an instance which has to be invalid because it has true premisses and a false conclusion.\n\n\n\n\nSome F are G; no G is H; so, some F are not H.\nSome F are G; some H are F ; so, some G are H.\nAll F are G; some F are H; so, some H are G.\nNo F is G; some G are H; so, some H are not F.\nNo F is G; no H is G; so, some F are not H.\nAll F are G; no G is H; so, no H is F.",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 06",
       "💻 Notes and Summary"
@@ -1511,6 +1628,7 @@
     "section": "4.1 Proofs: first examples (28)",
     "text": "4.1 Proofs: first examples (28)\n\nBabies are illogical. (premiss)\nNobody is despised who can manage a crocodile. (premiss)\nIllogical persons are despised. (premiss)\nBabies are despised. (from 1, 3)\nBabies cannot manage a crocodile. (from 2, 4)\n\n\n\n\n\n\n\nNote\n\n\n\nWe can therefore get from the initial premisses to the final conclusion by a necessarily truth-preserving route.\nOne way of demonstrating that an inferential leap from some premisses to a given conclusion is valid is by breaking down the big leap into smaller inference steps, each one of which is clearly valid.",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 06",
       "💻 Notes and Summary"
@@ -1523,6 +1641,7 @@
     "section": "4.2 Fully annotated proofs (30)",
     "text": "4.2 Fully annotated proofs (30)\n\n\n\n\n\n\nTip\n\n\n\nIn our first two examples of proofs, we have indicated at each new step which earlier statements the inference depended on. But we can do even better by also explicitly indicating what type or form of inference move is being invoked at each stage.\n\n\nConsider:\n\nR:\nNo F is G\nn is F\nSo: n is not G\nand\n\n\nS\nNo F is G\nSo: No G is F\nAnd the argument:\n\nNo logician is bad at abstract thought. (premiss)\nJo is bad at abstract thought. (premiss)\nNo one bad at abstract thought is a logician. (from 1 by S)\nJo is not a logician. (from 3, 2 by R)\n\nIn form:\n\nNo F is G. (premiss)\nn is G. (premiss)\nNo G is F. (from 1 by S)\nSo n is not F. (from 3, 2 by R)\n\nAnother one:\n\nAnyone who understands human nature is clever\nevery true poet can stir the heart\nShakespeare wrote Hamlet\nno one who does not understand human nature can stir the heart\nno one who is not a true poet wrote Hamlet\na true poet wrote Hamlet\nwhoever wrote Hamlet can stir the heart\nShakespeare can stir the heart\nwhoever can stir the heart understands human nature\nShakespeare understands human nature\nso Shakespeare is clever.\n\nConsider example 8 from the book\n\nEither the butler or the cook committed the murder.\nThe victim died from poison if the cook was the murderer.\nThe butler carried out the murder only if the victim was stabbed.\nThe victim didn’t die from poison.\nSo, the victim was stabbed.\n\nThere are two ways to complete this exercise. The book gives us:\nAnother valid argument. We could argue like this (careful with the ‘if’s and ‘only if’s):\n\nEither the butler or the cook committed the murder. premiss\nThe victim died from poison if the cook did the murder. premiss\nThe butler did the murder only if the victim was stabbed. premiss\nThe victim didn’t die from poison. premiss\nThe cook committed the murder. supposition (Let’s suppose the cook committed the murder)\nThe victim died from poison. (If the cook committed the murder, then from 2, 5)\nContradiction (from 4, 6, but the victim did not die from poison)\nThe cook didn’t commit the murder. (from 5–7, by RAA, so the cook did not commit the murder)\nThe butler committed the murder. (from 1, 8, if the cook did not commit the murder, then the butler did)\nThe victim was stabbed. (from 3, 9, if the butler did commit the murder, then the victim was stabbed)\n\nBut watch this shorter way:\n\nEither the butler or the cook committed the murder.\nThe victim died from poison if the cook was the murderer.\nThe butler carried out the murder only if the victim was stabbed.\nThe victim didn’t die from poison.\nEither the victim was stabbed or the victim died from poison (from a, b, and c)\nSo, the victim was stabbed. (from d and e)\n\n\n\nExercise Set 4, problem 5\n\nEvery event is causally determined. (premise)\nNo action should be punished if the agent isn’t responsible for it. (premise)\nAgents are only responsible for actions they can avoid doing. (premise)\nIf an events are causally determined, then an agent cannot avoid doing it. (premise)\nAgents should only be punished for actions they can avoid doing. (from b and c)\nAgents cannot avoid doing any actions. (from d and a)\nHence no action should be punished. (d and e)",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 06",
       "💻 Notes and Summary"
@@ -1535,6 +1654,7 @@
     "section": "8.1 Two Simple Arguments",
     "text": "8.1 Two Simple Arguments\nA\n\nEither Jill is in the library or she is in the coffee bar.\nJill isn’t in the library. So (3) Jill is in the coffee bar.\n\nWe can represent this as having the form\nEither A or B\nNot-A\nSo: B.\nHere is another valid argument:\n\nB\n\nIt’s not the case that Jack played lots of football and also did well in his exams.\nJack played lots of football.\nSo, Jack did not do well in his exams.\n\nThis also instantiates a reliable pattern of inference, which we might represent:\nNot-(A and B)\nA\nSo: Not-B.",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 06",
       "💻 Notes and Summary"
@@ -1547,6 +1667,7 @@
     "section": "8.2 ‘And’ (p. 62)",
     "text": "8.2 ‘And’ (p. 62)\n\n\n\n\n\n\nNote\n\n\n\nFor example, take the sentences ‘Lyon is in France’ and ‘Turin is in Italy’; we can conjoin them to get ‘Lyon is in France and Turin is in Italy’.",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 06",
       "💻 Notes and Summary"
@@ -1559,6 +1680,7 @@
     "section": "8.3 ‘Or’ (p. 63)",
     "text": "8.3 ‘Or’ (p. 63)\n\n\n\n\n\n\nNote\n\n\n\nThis is true if Jack didn’t work, and also true if Jack is not good at abstract thought. But I don’t mean to rule out that he is both a slacker and hopelessly illogical. The ‘or’ here is inclusive.",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 06",
       "💻 Notes and Summary"
@@ -1571,6 +1693,7 @@
     "section": "8.4 ‘Not’ (p. 64)",
     "text": "8.4 ‘Not’ (p. 64)\n\n\n\n\n\n\nNote\n\n\n\nTo deny a claim A outright is equivalent to asserting some strict negation of A (meaning a sentence which is true when A is false and false when A is true).",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 06",
       "💻 Notes and Summary"
@@ -1583,6 +1706,7 @@
     "section": "8.5 Scope (p. 65)",
     "text": "8.5 Scope (p. 65)\n\n\n\n\n\n\nNote\n\n\n\nWhen it comes to considering sentences with multiple connectives in logical contexts, we evidently need some device to block scope ambiguities.\n\n\n\n\n\n\n\n\nTip\n\n\n\nWe will sidestep the complexities of natural language by reformulating the arguments we want to discuss; we will render them into more austere and regimented formalized languages, languages which are designed from the start to be very well-behaved, entirely clear and quite free of ambiguities and shifting meanings – at least as far as their logical apparatus is concerned.\n\n\n\n\n\n‘Or’\n= \\(\\lor\\)\n\n\n‘And’\n= \\(\\land\\) or &\n\n\n‘Not’\n= \\(\\neg\\) or ~",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 06",
       "💻 Notes and Summary"
@@ -1595,6 +1719,7 @@
     "section": "Exercise 8",
     "text": "Exercise 8\nGive negations of the following in natural English:\n\nIt is not the case that both Jack and Jill went up the hill.\nNeither Jack nor Jill went up the hill.\nNo one loves Jack.\nOnly tall men love Jill.\nEveryone who loves Jack admires Jill.\nSomeone loves both Jack and Jill\n\nRender the following as best you can into the PL language with the following glossary:\nP: Jack loves Jill.\nQ: Jill loves Jack.\nR: Jo loves Jill.\nS: Jack is wise.\n\nJack is unwise and loves Jill. (¬S ∧ P)\nJack and Jo both love Jill. (P ∧ R)\nIt isn’t true that Jack doesn’t love Jill. ¬¬P\nJack loves Jill but Jo doesn’t. (P ∧ ¬R)\nJack doesn’t love Jill, neither is he wise.",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 06",
       "💻 Notes and Summary"
@@ -1607,6 +1732,7 @@
     "section": "",
     "text": "21\nPL proofs: disjunction\n191\n\n\n22\nPL proofs: conditionals\n203\n\n\n23\nPL proofs: theorems\n211\n\n\n24\nPL proofs: metatheory\n216\n\n\n\nInterlude: Formalizing general propositions\n228",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 06"
     ]
@@ -1618,6 +1744,7 @@
     "section": "👨‍🏫 Lecture Slides",
     "text": "👨‍🏫 Lecture Slides\nEither click on the slide area below or click here to view it in fullscreen. Use your keypad to navigate the slides.",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 06"
     ]
@@ -1629,6 +1756,7 @@
     "section": "✍️ Coursework",
     "text": "✍️ Coursework\n🚧 Come back after the lecture to read the coursework instructions for the week 🚧",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 06"
     ]
@@ -1640,6 +1768,7 @@
     "section": "📚 Recommended Reading",
     "text": "📚 Recommended Reading\n\nCheck the end of slides for the list of references cited in the lecture.",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 06"
     ]
@@ -1651,6 +1780,7 @@
     "section": "📟 Communication",
     "text": "📟 Communication\n\nIf you feel like it, introduce your ‘selves’ in the #introductions channel in Discussions",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 06"
     ]
@@ -1662,6 +1792,7 @@
     "section": "",
     "text": "6-8\nReview and Connectives\n\n\n\n9\nPL syntax\n72\n\n\n11\n‘P’s, ‘Q’s, ‘α’s, ‘β’s – and form again\n94",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 05"
     ]
@@ -1673,6 +1804,7 @@
     "section": "👨‍🏫 Lecture Slides",
     "text": "👨‍🏫 Lecture Slides\nEither click on the slide area below or click here to view it in fullscreen. Use your keypad to navigate the slides.",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 05"
     ]
@@ -1684,6 +1816,7 @@
     "section": "✍️ Coursework",
     "text": "✍️ Coursework\n🚧 Come back after the lecture to read the coursework instructions for the week 🚧",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 05"
     ]
@@ -1695,6 +1828,7 @@
     "section": "📚 Recommended Reading",
     "text": "📚 Recommended Reading\n\nCheck the end of slides for the list of references cited in the lecture.",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 05"
     ]
@@ -1706,6 +1840,7 @@
     "section": "📟 Communication",
     "text": "📟 Communication\n\nIf you feel like it, introduce your ‘selves’ in the #introductions channel in Discussions",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 05"
     ]
@@ -1927,6 +2062,7 @@
     "section": "",
     "text": "ImportantStudy Guide is Out!\n\n\n\n\n\n(02/07/2026)\nClick Here for Study Guide\n\n\n\n\n\n \n\n\n\n\n\n\n\n\nImportantUpdated Office House\n\n\n\n\n\nI’ve added more flexibility this semester!\n\nTuesday: 1:00–3:00 PM\nThursday: 1:00–3:00 PM\n\nCome by anytime during these windows for help, discussion, or just to chat.",
     "crumbs": [
+      "mihlab.org",
       "🏠 Course home"
     ]
   },
@@ -1937,6 +2073,7 @@
     "section": "",
     "text": "ImportantStudy Guide is Out!\n\n\n\n\n\n(02/07/2026)\nClick Here for Study Guide\n\n\n\n\n\n \n\n\n\n\n\n\n\n\nImportantUpdated Office House\n\n\n\n\n\nI’ve added more flexibility this semester!\n\nTuesday: 1:00–3:00 PM\nThursday: 1:00–3:00 PM\n\nCome by anytime during these windows for help, discussion, or just to chat.",
     "crumbs": [
+      "mihlab.org",
       "🏠 Course home"
     ]
   },
@@ -1947,6 +2084,7 @@
     "section": "📢 Weekly Philosophy Hangouts-Join us!",
     "text": "📢 Weekly Philosophy Hangouts-Join us!\n\n\n\n\n\n\n\n\n\nImportantLo-Phi in the Philosophy Lounge\n\n\n\n\n\n\nTime: 2:00–4:00 PM (overlaps with office hours)\nLocation: Elizabeth Hall 104\nWhat to expect: A relaxed space to hang out, read philosophy, talk ideas, and do some casual philosophizing with others. Bring your book, your thoughts, or just yourself!\n\n\n\n\n\n\n \n\n\n\n\n\n\n\n\nImportantThursdays: The Experience Machine\n\n\n\n\n\n\nTime: After office hours (1:00–3:00 PM)\n\nWhat it is: Come play video games with a philosophical twist! We’ll explore deep questions raised by gaming.\nSome of the questions we’ll think about together:\n\nIs it okay to exploit game mechanics to your advantage?\nIs sharing secrets outside the game world cheating?\nIs it wrong to gang up on defenseless players?\nWhat exactly makes someone an A$$Hole in a PVP environment?\nBonus debate: Is philosophy D&D better than regular D&D?\nGet ready for some weird unconventional DND adventures . . .\n\nGaming with friends is always more fun (and thought-provoking) in a group:\n\n\n\n\n\n\n\nHope to see many of you there—whether for quiet reading, heated game debates, or just good company! Questions? Drop by office hours. 😊\n\n\n \n\n\n\n\n\n\n\n\n\nImportant📢 Important\n\n\n\n\n\n(01/16/2026)\nDownload the Text Book Here!\nAccess Additional Logic Resources Here!\nDownload the Syllabus Here!",
     "crumbs": [
+      "mihlab.org",
       "🏠 Course home"
     ]
   },
@@ -1957,6 +2095,7 @@
     "section": "",
     "text": "In this first week, we will cover what you can expect to learn from this course and the course logistics: all you need to know about the structure of the lectures, classes, assessments, and how we will interact throughout this course.",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 01"
     ]
@@ -1968,6 +2107,7 @@
     "section": "👨‍🏫 Lecture Slides",
     "text": "👨‍🏫 Lecture Slides\nEither click on the slide area below or click here to view it in fullscreen. Use your keypad to navigate the slides.",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 01"
     ]
@@ -1979,6 +2119,7 @@
     "section": "✍️ Coursework",
     "text": "✍️ Coursework\n🚧 Come back after the lecture to read the coursework instructions for the week 🚧",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 01"
     ]
@@ -1990,6 +2131,7 @@
     "section": "📚 Recommended Reading",
     "text": "📚 Recommended Reading\n\nCheck the end of slides for the list of references cited in the lecture.",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 01"
     ]
@@ -2001,6 +2143,7 @@
     "section": "",
     "text": "In this first week, we will cover what you can expect to learn from this course and the course logistics: all you need to know about the structure of the lectures, classes, assessments, and how we will interact throughout this course.\nIn this first week, we will cover what you can expect to learn from this course and the course logistics: all you need to know about the structure of the lectures, classes, assessments, and how we will interact throughout this course.",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 02"
     ]
@@ -2012,6 +2155,7 @@
     "section": "👨‍🏫 Lecture Slides",
     "text": "👨‍🏫 Lecture Slides\nEither click on the slide area below or click here to view it in fullscreen. Use your keypad to navigate the slides.",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 02"
     ]
@@ -2023,6 +2167,7 @@
     "section": "✍️ Coursework",
     "text": "✍️ Coursework\n🚧 Come back after the lecture to read the coursework instructions for the week 🚧",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 02"
     ]
@@ -2034,6 +2179,7 @@
     "section": "📚 Recommended Reading",
     "text": "📚 Recommended Reading\n\nCheck the end of slides for the list of references cited in the lecture.",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 02"
     ]
@@ -2045,6 +2191,7 @@
     "section": "📟 Communication",
     "text": "📟 Communication\n\nIf you feel like it, introduce your ‘selves’ in the #introductions channel in Discussions",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 02"
     ]
@@ -2056,6 +2203,7 @@
     "section": "",
     "text": "9\nPL syntax\n72\n\n\n10\nPL semantics\n81\n\n\n11\n‘P’s, ‘Q’s, ‘α’s, ‘β’s – and form again\n94\n\n\n12\nTruth functions\n104",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 03"
     ]
@@ -2067,6 +2215,7 @@
     "section": "👨‍🏫 Lecture Slides",
     "text": "👨‍🏫 Lecture Slides\nEither click on the slide area below or click here to view it in fullscreen. Use your keypad to navigate the slides.",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 03"
     ]
@@ -2078,6 +2227,7 @@
     "section": "✍️ Coursework",
     "text": "✍️ Coursework\n🚧 Come back after the lecture to read the coursework instructions for the week 🚧",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 03"
     ]
@@ -2089,6 +2239,7 @@
     "section": "📚 Recommended Reading",
     "text": "📚 Recommended Reading\n\nCheck the end of slides for the list of references cited in the lecture.",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 03"
     ]
@@ -2100,6 +2251,7 @@
     "section": "📟 Communication",
     "text": "📟 Communication\n\nIf you feel like it, introduce your ‘selves’ in the #introductions channel in Discussions",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 03"
     ]
@@ -2111,6 +2263,7 @@
     "section": "",
     "text": "ch. 6 & 7\nValidity & Connectives\nch. 6 & 7",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 04"
     ]
@@ -2122,6 +2275,7 @@
     "section": "👨‍🏫 Lecture Slides",
     "text": "👨‍🏫 Lecture Slides\nEither click on the slide area below or click here to view it in fullscreen. Use your keypad to navigate the slides.",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 04"
     ]
@@ -2133,6 +2287,7 @@
     "section": "✍️ Coursework",
     "text": "✍️ Coursework\n🚧 Come back after the lecture to read the coursework instructions for the week 🚧",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 04"
     ]
@@ -2144,6 +2299,7 @@
     "section": "📚 Recommended Reading",
     "text": "📚 Recommended Reading\n\nCheck the end of slides for the list of references cited in the lecture.",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 04"
     ]
@@ -2155,6 +2311,7 @@
     "section": "📟 Communication",
     "text": "📟 Communication\n\nIf you feel like it, introduce your ‘selves’ in the #introductions channel in Discussions",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 04"
     ]
@@ -2166,6 +2323,7 @@
     "section": "",
     "text": "Argument Forms Informal and Formal Last Week, can you guess? This Week\n\n\n\n\nContent\nStructure\n\nSyntax  Semantics\n\n\n\n\n\n\nI was a ghost, I was alone 어두워진 앞길 속에 (hah)\n\n\nGiven the throne, I didn’t know how to believe\n\n\nI was the queen that I’m meant to be\n\n\nI lived two lives, tried to play both sides\n\n\nBut I couldn’t find my own place\n\n\nCalled a problem child ’cause I got too wild\n\n\nBut now that’s how I’m getting paid 끝없이 on stage\n\n\n\n\nWhat is the conclusion? What are the supporting premises?\n\nI was a ghost, I was alone 어두워진 앞길 속에 (hah) (?)\n\n\nIs it valid?\nIs it sound?\n\n\n\n\n\n\n\n\n\nI was a ghost\nI was alone 어두워진 앞길 속에 (hah)\nGiven the throne I didn’t know how to believe\n\n\n\n\nTrue\nTrue\nTrue\n\n\nTrue\nTrue\nFalse\n\n\nTrue\nFalse\nTrue\n\n\nTrue\nFalse\nFalse\n\n\nFalse\nTrue\nTrue\n\n\nFalse\nTrue\nFalse\n\n\nFalse\nFalse\nTrue\n\n\nFalse\nFalse\nFalse\n\n\n\n\n\n\n\nLogical truth, a statement true in all possible situations.\nA set of propositions (or a single proposition) is inconsistent if there is no possible situation in which they are all true (or in which it is true).\nLook for logical operators, terms representing logical relationships between propositions, except in the case of negations.\nSome are contingent, true in some possible situations but false in others.\n\n\n\n\nWords or phrases taht signal the presence of an argument.\n\nPremise Indicators\n\nsince, because, for, as shown by, given that, may be inferred from, follows from, inasmuch as, in view of the fact that, seeing that, for the reason that, etc.\n\nConclusion Indicators\n\ntherefore, thus, hence, so, consequently, it follows that, we may infer that, entails that, which implies that, accordingly, as a result, etc.",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 04",
       "💻 Notes and Summary"
@@ -2178,6 +2336,7 @@
     "section": "",
     "text": "Argument Forms Informal and Formal Last Week, can you guess? This Week\n\n\n\n\nContent\nStructure\n\nSyntax  Semantics",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 04",
       "💻 Notes and Summary"
@@ -2190,6 +2349,7 @@
     "section": "",
     "text": "I was a ghost, I was alone 어두워진 앞길 속에 (hah)\n\n\nGiven the throne, I didn’t know how to believe\n\n\nI was the queen that I’m meant to be\n\n\nI lived two lives, tried to play both sides\n\n\nBut I couldn’t find my own place\n\n\nCalled a problem child ’cause I got too wild\n\n\nBut now that’s how I’m getting paid 끝없이 on stage",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 04",
       "💻 Notes and Summary"
@@ -2202,6 +2362,7 @@
     "section": "",
     "text": "What is the conclusion? What are the supporting premises?\n\nI was a ghost, I was alone 어두워진 앞길 속에 (hah) (?)\n\n\nIs it valid?\nIs it sound?\n\n\n\n\n\n\n\n\n\nI was a ghost\nI was alone 어두워진 앞길 속에 (hah)\nGiven the throne I didn’t know how to believe\n\n\n\n\nTrue\nTrue\nTrue\n\n\nTrue\nTrue\nFalse\n\n\nTrue\nFalse\nTrue\n\n\nTrue\nFalse\nFalse\n\n\nFalse\nTrue\nTrue\n\n\nFalse\nTrue\nFalse\n\n\nFalse\nFalse\nTrue\n\n\nFalse\nFalse\nFalse",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 04",
       "💻 Notes and Summary"
@@ -2214,6 +2375,7 @@
     "section": "",
     "text": "Logical truth, a statement true in all possible situations.\nA set of propositions (or a single proposition) is inconsistent if there is no possible situation in which they are all true (or in which it is true).\nLook for logical operators, terms representing logical relationships between propositions, except in the case of negations.\nSome are contingent, true in some possible situations but false in others.",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 04",
       "💻 Notes and Summary"
@@ -2226,6 +2388,7 @@
     "section": "",
     "text": "Words or phrases taht signal the presence of an argument.\n\nPremise Indicators\n\nsince, because, for, as shown by, given that, may be inferred from, follows from, inasmuch as, in view of the fact that, seeing that, for the reason that, etc.\n\nConclusion Indicators\n\ntherefore, thus, hence, so, consequently, it follows that, we may infer that, entails that, which implies that, accordingly, as a result, etc.",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 04",
       "💻 Notes and Summary"
@@ -2238,6 +2401,7 @@
     "section": "Classical Propositional Logic: Syntax",
     "text": "Classical Propositional Logic: Syntax\nIn this chapter, we cover syntax, which is its grammar and rules for constructing sentences.",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 04",
       "💻 Notes and Summary"
@@ -2250,6 +2414,7 @@
     "section": "Argument Forms",
     "text": "Argument Forms\n\nInformal Logic: Studying arguments as they occur in natural language\nFormal Logic: Argument forms",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 04",
       "💻 Notes and Summary"
@@ -2262,6 +2427,7 @@
     "section": "Some Valid Argument Forms",
     "text": "Some Valid Argument Forms\n\n\nModus Ponens\nP1. P \\(\\rightarrow\\) Q.\nP2. P.\nC. \\(\\therefore\\) Q.\nModus Tollens\nP1. P \\(\\rightarrow\\) Q.\nP2. ~Q.\nC. \\(\\therefore\\) ~P.\n\nHypothetical Syllogism\nP1. P \\(\\rightarrow\\) Q.\nP2. Q \\(\\rightarrow\\) R.\nC. P \\(\\rightarrow\\) R\nDisjunctive Syllogism\nP1. P \\(\\lor\\) Q.\nP2. ~P. [or ~Q.]\nC. \\(\\therefore\\) Q. [∴ P.]\n\n\nConstructive Dilemma\nP1. P \\(\\lor\\) Q.\nP2. P \\(\\lor\\) R.\nP3. Q \\(\\rightarrow\\) S.\nC. \\(\\therefore\\) R \\(\\lor\\) S",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 04",
       "💻 Notes and Summary"
@@ -2274,6 +2440,7 @@
     "section": "Some Terms from Chapter 2",
     "text": "Some Terms from Chapter 2\nTurnstile\nSequent\nPropositional Logic\nNegation Operator\nDisjunct\nScope Ambiguity\nAutomic Formulas",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 04",
       "💻 Notes and Summary"
@@ -2286,6 +2453,7 @@
     "section": "FORMATION RULES FOR PROPOSITIONAL LOGIC",
     "text": "FORMATION RULES FOR PROPOSITIONAL LOGIC\n1 Any sentence letter, with or without a sequence of numerals as a subscript, is a formula.\n2 If \\(\\phi\\) is a formula, then so is ~\\(\\phi\\).\n3 If \\(\\phi\\) and \\(\\psi\\) are formulas, then so are (\\(\\phi\\) & \\(\\psi\\)), (\\(\\phi\\) \\(\\lor\\) \\(\\psi\\)), (\\(\\phi\\) \\(\\rightarrow\\) \\(\\psi\\)) and (\\(\\phi\\) \\(\\Leftrightarrow\\) \\(\\psi\\)).\n\n~(P) (~P) (P): These are not formulas!\n\n\nWhat is classical logic? What is the principle of bivalence?\nDEFINITION: A valuation of a formula or set of formulas of propositional logic is an assigment of one and only one of the truth values T and F to each of the sentence letters occuring in that formula or in any formula of that set.",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 04",
       "💻 Notes and Summary"
@@ -2298,6 +2466,7 @@
     "section": "What are the valuation rules?",
     "text": "What are the valuation rules?\n\n\n\nValuation Rules",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 04",
       "💻 Notes and Summary"
@@ -2310,6 +2479,7 @@
     "section": "Better",
     "text": "Better",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 04",
       "💻 Notes and Summary"
@@ -2322,6 +2492,7 @@
     "section": "Some More Definitions",
     "text": "Some More Definitions\nDEFINITION: A counterexample to a sequent or argument form is a valuation on which its premises are true and its conclusion is not true.\nDEFINITION: A sequent or argument form is valid iff there is no valuation on which its premises are true and its conclusion is not true.\nDEFINITION: A sequent or argument form is invalid iff there is at least one valuation on which its premises are true and its conclusion is not true.\nDEFINITION: A valid formula is a formula true on all its valuations.\nDEFINITION: A tautology is a formula whose truth table displays a column consisting entirely of ’T’s under its main operator.\nDEFINITION: A formula is inconsistent iff there is no valuation on which it is true.\nDEFINITION: A set of formulas is inconsistent iff there is no valuation on which all the formulas in the set are true.\nDEFINITION: A formula is consistent iff it is true on at least one valuation.\nDEFINITION: A set of formulas is consistent iff there is at least one valuation on which all the formulas in the set are true.\nDEFINITION: A formula is contingent iff it is true on some of its valuations and not true on others.\nDEFINITION: Two formulas are logically equivalent iff they have the same truth value on every valuation of both.\n\n\n\n\n\n\n\n\n\nType of formula\nDefinition\nTruth Table Indication\n\n\n\n\nValid (Tautologous)\nTrue on all Valutions\nColumn under main operator contains only ’T’s\n\n\nContingent\nTrue on at least one valuation\nColumn under main operator contains both ’T’s and ’F’s\n\n\nInconsistent\nTrue on no valuations\nColumn under main operator contains only ’F’s\n\n\n\n\n\n\n\n\n\n\n\n\nType of set\nDefinition\nTruth Table Indication\n\n\n\n\n\nConsistent\nThere is at least one valuation on which all formulas in the set are true\nThere is at least on Horizontal line on which all formulas in the set have ’T’s under their main operators\n\n\n\nInconsistent\nThere is no valuation on which all formulas in the set are true\nThere is no horizontal line on which all formulas in the set have ’T’s under their main operators",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 04",
       "💻 Notes and Summary"
@@ -2488,6 +2659,7 @@
     "section": "",
     "text": "25\nNames and predicates\n230\n\n\n26\nQuantifiers in ordinary language\n240\n\n\n27\nQuantifier-variable notation\n249\n\n\n28\nQL languages\n258",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 07"
     ]
@@ -2499,6 +2671,7 @@
     "section": "👨‍🏫 Lecture Slides",
     "text": "👨‍🏫 Lecture Slides\nEither click on the slide area below or click here to view it in fullscreen. Use your keypad to navigate the slides.",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 07"
     ]
@@ -2510,6 +2683,7 @@
     "section": "✍️ Coursework",
     "text": "✍️ Coursework\n🚧 Come back after the lecture to read the coursework instructions for the week 🚧",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 07"
     ]
@@ -2521,6 +2695,7 @@
     "section": "📚 Recommended Reading",
     "text": "📚 Recommended Reading\n\nCheck the end of slides for the list of references cited in the lecture.",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 07"
     ]
@@ -2532,6 +2707,7 @@
     "section": "📟 Communication",
     "text": "📟 Communication\n\nIf you feel like it, introduce your ‘selves’ in the #introductions channel in Discussions",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 07"
     ]
@@ -2543,6 +2719,7 @@
     "section": "",
     "text": "See? Hard\n\n\n\n\n\n\nSee? Easy\n\n\n\n\n\n\n\n\n\n\nnegation  negated negation  conjunction  negated conjunction  disjunction  negated disjunction  conditional  negated conditional  biconditional  negated bi-conditional\n\n\n\n\n\nConsider the following proposition:",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 07",
       "💻 Notes and Summary"
@@ -2555,6 +2732,7 @@
     "section": "",
     "text": "See? Hard\n\n\n\n\n\n\nSee? Easy",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 07",
       "💻 Notes and Summary"
@@ -2567,6 +2745,7 @@
     "section": "",
     "text": "negation  negated negation  conjunction  negated conjunction  disjunction  negated disjunction  conditional  negated conditional  biconditional  negated bi-conditional",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 07",
       "💻 Notes and Summary"
@@ -2579,6 +2758,7 @@
     "section": "",
     "text": "Consider the following proposition:",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 07",
       "💻 Notes and Summary"
@@ -2591,6 +2771,7 @@
     "section": "We have",
     "text": "We have\nA number of formulas that together form the proposition below. (Formula is a fancy way of saying ‘claim’)\nClaim / Formula: P \\(\\rightarrow\\) (Q & (R \\(\\lor\\) S))",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 07",
       "💻 Notes and Summary"
@@ -2603,6 +2784,7 @@
     "section": "This claim / formula is made up of the following claims / formulas:",
     "text": "This claim / formula is made up of the following claims / formulas:\n\nThe claim that: ‘Jim stole the cookie’; ‘P’\nThe claim that: ‘Jim is guilty’; ‘Q’\nThe claim that: ‘Jim deserves life in prison’; ‘R’\nThe claim that: ‘Jim deserves death’; ‘S’",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 07",
       "💻 Notes and Summary"
@@ -2615,6 +2797,7 @@
     "section": "Any one of these can be true,",
     "text": "Any one of these can be true,\nOr . . . they can all be true. What we ultimately want to know, is whether together, they make a true proposition, that if:\n\nJim stole the cookie,\n\nThen\n\nJim is guilty,\n\nand",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 07",
       "💻 Notes and Summary"
@@ -2627,6 +2810,7 @@
     "section": "He either",
     "text": "He either\n\ndeserves life in prison,",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 07",
       "💻 Notes and Summary"
@@ -2639,6 +2823,7 @@
     "section": "But there are many other claims as well . . .",
     "text": "But there are many other claims as well . . .\n\nIf Jim stole the cookie, then he is guilty.\n\nThis claim is an independent one.\n\nJim is guilty and deserves either life in prison, or death\nHe deserves life in prison or he deserves death\n\nThese are all independent claims\n\nWhat we want to know, is whether any of them acts as a logical contradiction, or fail in some other way when combined with the others. Consider the two claims below:\n\n‘The boy is tall’\n‘The boy is not tall’",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 07",
       "💻 Notes and Summary"
@@ -2651,6 +2836,7 @@
     "section": "4 Semantic properties we can test for",
     "text": "4 Semantic properties we can test for\n\n\n\nSemantic Properties\n\n\n\n\nValid: The formula or sequent (argument), is true on all valuations. No counter examples (open paths)\nContingent: True on at least one, but not all valuations. (At least one open path, but not all)\nInconsistent: True on no valuations. All paths are closed.\nConsistent: At least one valuation where all formulas are true. (Open paths show valuations that make the formula or set of formulas true)\n\n\n\n\n\n\n\n\n\n\n\nType of Formula\nDefinition\nTruth Tree Result\n\n\n\n\nValid Sequent\nThere are no counter examples\nNo Open Paths\n\n\nInvalid Sequent\nThere is at least one valuation where the sequent is not true\nAt least one open path\n\n\nValid Formula\nThe formula is true on all its valuations (T under main operator)\nAll the paths are closed\n\n\nInvalid\nThere is at least one valuation on which the formula is False\nOpen paths display valuations on which formula is false\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nType of Formula\nDefinition\nTruth Tree Result\n\n\n\n\nContingent\nTrue on at least one, but not all valuations\nAt least one open path, but not all\n\n\nInconsistent\nNot true on any valuations\nAll paths are closed\n\n\nConsistent\nAt least one valuation where all formulas are true\nOpen paths show valuations that make the formula or set of formulas true",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 07",
       "💻 Notes and Summary"
@@ -2663,6 +2849,7 @@
     "section": "This is an argument",
     "text": "This is an argument",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 07",
       "💻 Notes and Summary"
@@ -2675,6 +2862,7 @@
     "section": "Jim is guilty and deserves life in prison or death",
     "text": "Jim is guilty and deserves life in prison or death\nIf Jim stole the cookie, then Jim is guilty and either he deserves life in prison or he deserves death.\nJim did steal the cookie.\nTherefore, Jim is guilty and either he deserves life in prison or he deserves death.\n\nP \\(\\rightarrow\\) (Q & (R \\(\\lor\\) S))\nP\nTherefore,\n(Q & (R \\(\\lor\\) S))",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 07",
       "💻 Notes and Summary"
@@ -2687,6 +2875,7 @@
     "section": "However, we are only looking at a formula, a single claim. Not an argument.",
     "text": "However, we are only looking at a formula, a single claim. Not an argument.\n\nAn argument has a premise\nAnd an argument has a conclusion\nOurs is a single claim",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 07",
       "💻 Notes and Summary"
@@ -2699,6 +2888,7 @@
     "section": "Is it possible for . . .",
     "text": "Is it possible for . . .\n\nThe claim that: ‘Jim stole the cookie’; ‘P’\nThe claim that: ‘Jim is guilty’; ‘Q’\nThe claim that: ‘Jim deserves life in prison’; ‘R’\nThe claim that: ‘Jim deserves death’; ‘S’\n\nTo all be true at the same time?",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 07",
       "💻 Notes and Summary"
@@ -2711,6 +2901,7 @@
     "section": "Will our paths close like this?",
     "text": "Will our paths close like this?",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 07",
       "💻 Notes and Summary"
@@ -2723,6 +2914,7 @@
     "section": "Then look at the main operator . . .",
     "text": "Then look at the main operator . . .\nP \\(\\rightarrow\\) (Q & (R \\(\\lor\\) S))",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 07",
       "💻 Notes and Summary"
@@ -2735,6 +2927,7 @@
     "section": "This is what we are paying attention to . . .",
     "text": "This is what we are paying attention to . . .",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 07",
       "💻 Notes and Summary"
@@ -2747,6 +2940,7 @@
     "section": "In other words . . .",
     "text": "In other words . . .",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 07",
       "💻 Notes and Summary"
@@ -2759,6 +2953,7 @@
     "section": "This means that",
     "text": "This means that\n\n\n\n~ P\nQ\nR\nS\n\n\n\n\nT\nT\nT\nT\n\n\n\nor\n\n\n\nP\nQ\nR\nS\n\n\n\n\nF\nT\nT\nT",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 07",
       "💻 Notes and Summary"
@@ -2771,6 +2966,7 @@
     "section": "Or",
     "text": "Or",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 07",
       "💻 Notes and Summary"
@@ -2790,6 +2986,7 @@
     "section": "",
     "text": "33\nMore QL Proofs\n315\n\n\n34\nEmpty Domains\n329\n\n\n35\nQ-Valuations\n333",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 09"
     ]
@@ -2801,6 +2998,7 @@
     "section": "👨‍🏫 Lecture Slides",
     "text": "👨‍🏫 Lecture Slides\nEither click on the slide area below or click here to view it in fullscreen. Use your keypad to navigate the slides.",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 09"
     ]
@@ -2812,6 +3010,7 @@
     "section": "✍️ Coursework",
     "text": "✍️ Coursework\n🚧 Come back after the lecture to read the coursework instructions for the week 🚧",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 09"
     ]
@@ -2823,6 +3022,7 @@
     "section": "📚 Recommended Reading",
     "text": "📚 Recommended Reading\n\nCheck the end of slides for the list of references cited in the lecture.",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 09"
     ]
@@ -2834,6 +3034,7 @@
     "section": "📟 Communication",
     "text": "📟 Communication\n\nIf you feel like it, introduce your ‘selves’ in the #introductions channel in Discussions",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 09"
     ]
@@ -2845,6 +3046,7 @@
     "section": "",
     "text": "See? Hard\n\n\n\n\n\n\nSee? Easy\n\n\n\n\n\n\n\n\n\n\nnegation  negated negation  conjunction  negated conjunction  disjunction  negated disjunction  conditional  negated conditional  biconditional  negated bi-conditional\n\n\n\n\n\nConsider the following proposition:",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 09",
       "💻 Notes and Summary"
@@ -2857,6 +3059,7 @@
     "section": "",
     "text": "See? Hard\n\n\n\n\n\n\nSee? Easy",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 09",
       "💻 Notes and Summary"
@@ -2869,6 +3072,7 @@
     "section": "",
     "text": "negation  negated negation  conjunction  negated conjunction  disjunction  negated disjunction  conditional  negated conditional  biconditional  negated bi-conditional",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 09",
       "💻 Notes and Summary"
@@ -2881,6 +3085,7 @@
     "section": "",
     "text": "Consider the following proposition:",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 09",
       "💻 Notes and Summary"
@@ -2893,6 +3098,7 @@
     "section": "We have",
     "text": "We have\nA number of formulas that together form the proposition below. (Formula is a fancy way of saying ‘claim’)\nClaim / Formula: P \\(\\rightarrow\\) (Q & (R \\(\\lor\\) S))",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 09",
       "💻 Notes and Summary"
@@ -2905,6 +3111,7 @@
     "section": "This claim / formula is made up of the following claims / formulas:",
     "text": "This claim / formula is made up of the following claims / formulas:\n\nThe claim that: ‘Jim stole the cookie’; ‘P’\nThe claim that: ‘Jim is guilty’; ‘Q’\nThe claim that: ‘Jim deserves life in prison’; ‘R’\nThe claim that: ‘Jim deserves death’; ‘S’",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 09",
       "💻 Notes and Summary"
@@ -2917,6 +3124,7 @@
     "section": "Any one of these can be true,",
     "text": "Any one of these can be true,\nOr . . . they can all be true. What we ultimately want to know, is whether together, they make a true proposition, that if:\n\nJim stole the cookie,\n\nThen\n\nJim is guilty,\n\nand",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 09",
       "💻 Notes and Summary"
@@ -2929,6 +3137,7 @@
     "section": "He either",
     "text": "He either\n\ndeserves life in prison,",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 09",
       "💻 Notes and Summary"
@@ -2941,6 +3150,7 @@
     "section": "But there are many other claims as well . . .",
     "text": "But there are many other claims as well . . .\n\nIf Jim stole the cookie, then he is guilty.\n\nThis claim is an independent one.\n\nJim is guilty and deserves either life in prison, or death\nHe deserves life in prison or he deserves death\n\nThese are all independent claims\n\nWhat we want to know, is whether any of them acts as a logical contradiction, or fail in some other way when combined with the others. Consider the two claims below:\n\n‘The boy is tall’\n‘The boy is not tall’",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 09",
       "💻 Notes and Summary"
@@ -2953,6 +3163,7 @@
     "section": "4 Semantic properties we can test for",
     "text": "4 Semantic properties we can test for\n\n\n\nSemantic Properties\n\n\n\n\nValid: The formula or sequent (argument), is true on all valuations. No counter examples (open paths)\nContingent: True on at least one, but not all valuations. (At least one open path, but not all)\nInconsistent: True on no valuations. All paths are closed.\nConsistent: At least one valuation where all formulas are true. (Open paths show valuations that make the formula or set of formulas true)\n\n\n\n\n\n\n\n\n\n\n\nType of Formula\nDefinition\nTruth Tree Result\n\n\n\n\nValid Sequent\nThere are no counter examples\nNo Open Paths\n\n\nInvalid Sequent\nThere is at least one valuation where the sequent is not true\nAt least one open path\n\n\nValid Formula\nThe formula is true on all its valuations (T under main operator)\nAll the paths are closed\n\n\nInvalid\nThere is at least one valuation on which the formula is False\nOpen paths display valuations on which formula is false\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nType of Formula\nDefinition\nTruth Tree Result\n\n\n\n\nContingent\nTrue on at least one, but not all valuations\nAt least one open path, but not all\n\n\nInconsistent\nNot true on any valuations\nAll paths are closed\n\n\nConsistent\nAt least one valuation where all formulas are true\nOpen paths show valuations that make the formula or set of formulas true",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 09",
       "💻 Notes and Summary"
@@ -2965,6 +3176,7 @@
     "section": "This is an argument",
     "text": "This is an argument",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 09",
       "💻 Notes and Summary"
@@ -2977,6 +3189,7 @@
     "section": "Jim is guilty and deserves life in prison or death",
     "text": "Jim is guilty and deserves life in prison or death\nIf Jim stole the cookie, then Jim is guilty and either he deserves life in prison or he deserves death.\nJim did steal the cookie.\nTherefore, Jim is guilty and either he deserves life in prison or he deserves death.\n\nP \\(\\rightarrow\\) (Q & (R \\(\\lor\\) S))\nP\nTherefore,\n(Q & (R \\(\\lor\\) S))",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 09",
       "💻 Notes and Summary"
@@ -2989,6 +3202,7 @@
     "section": "However, we are only looking at a formula, a single claim. Not an argument.",
     "text": "However, we are only looking at a formula, a single claim. Not an argument.\n\nAn argument has a premise\nAnd an argument has a conclusion\nOurs is a single claim",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 09",
       "💻 Notes and Summary"
@@ -3001,6 +3215,7 @@
     "section": "Is it possible for . . .",
     "text": "Is it possible for . . .\n\nThe claim that: ‘Jim stole the cookie’; ‘P’\nThe claim that: ‘Jim is guilty’; ‘Q’\nThe claim that: ‘Jim deserves life in prison’; ‘R’\nThe claim that: ‘Jim deserves death’; ‘S’\n\nTo all be true at the same time?",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 09",
       "💻 Notes and Summary"
@@ -3013,6 +3228,7 @@
     "section": "Will our paths close like this?",
     "text": "Will our paths close like this?",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 09",
       "💻 Notes and Summary"
@@ -3025,6 +3241,7 @@
     "section": "Then look at the main operator . . .",
     "text": "Then look at the main operator . . .\nP \\(\\rightarrow\\) (Q & (R \\(\\lor\\) S))",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 09",
       "💻 Notes and Summary"
@@ -3037,6 +3254,7 @@
     "section": "This is what we are paying attention to . . .",
     "text": "This is what we are paying attention to . . .",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 09",
       "💻 Notes and Summary"
@@ -3049,6 +3267,7 @@
     "section": "In other words . . .",
     "text": "In other words . . .",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 09",
       "💻 Notes and Summary"
@@ -3061,6 +3280,7 @@
     "section": "This means that",
     "text": "This means that\n\n\n\n~ P\nQ\nR\nS\n\n\n\n\nT\nT\nT\nT\n\n\n\nor\n\n\n\nP\nQ\nR\nS\n\n\n\n\nF\nT\nT\nT",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 09",
       "💻 Notes and Summary"
@@ -3073,6 +3293,7 @@
     "section": "Or",
     "text": "Or",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 09",
       "💻 Notes and Summary"
@@ -3092,6 +3313,7 @@
     "section": "",
     "text": "39\nQL=Languages\n367\n\n\n40\nDefinite Descriptions\n375\n\n\n41\nQL=Proofs\n382",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 11"
     ]
@@ -3103,6 +3325,7 @@
     "section": "👨‍🏫 Lecture Slides",
     "text": "👨‍🏫 Lecture Slides\nEither click on the slide area below or click here to view it in fullscreen. Use your keypad to navigate the slides.",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 11"
     ]
@@ -3114,6 +3337,7 @@
     "section": "✍️ Coursework",
     "text": "✍️ Coursework\n🚧 Come back after the lecture to read the coursework instructions for the week 🚧",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 11"
     ]
@@ -3125,6 +3349,7 @@
     "section": "📚 Recommended Reading",
     "text": "📚 Recommended Reading\n\nCheck the end of slides for the list of references cited in the lecture.",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 11"
     ]
@@ -3136,6 +3361,7 @@
     "section": "📟 Communication",
     "text": "📟 Communication\n\nIf you feel like it, introduce your ‘selves’ in the #introductions channel in Discussions",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 11"
     ]
@@ -3147,6 +3373,7 @@
     "section": "",
     "text": "See? Hard\n\n\n\n\n\n\nSee? Easy\n\n\n\n\n\n\n\n\n\n\nnegation  negated negation  conjunction  negated conjunction  disjunction  negated disjunction  conditional  negated conditional  biconditional  negated bi-conditional\n\n\n\n\n\nConsider the following proposition:",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 11",
       "💻 Notes and Summary"
@@ -3159,6 +3386,7 @@
     "section": "",
     "text": "See? Hard\n\n\n\n\n\n\nSee? Easy",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 11",
       "💻 Notes and Summary"
@@ -3171,6 +3399,7 @@
     "section": "",
     "text": "negation  negated negation  conjunction  negated conjunction  disjunction  negated disjunction  conditional  negated conditional  biconditional  negated bi-conditional",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 11",
       "💻 Notes and Summary"
@@ -3183,6 +3412,7 @@
     "section": "",
     "text": "Consider the following proposition:",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 11",
       "💻 Notes and Summary"
@@ -3195,6 +3425,7 @@
     "section": "We have",
     "text": "We have\nA number of formulas that together form the proposition below. (Formula is a fancy way of saying ‘claim’)\nClaim / Formula: P \\(\\rightarrow\\) (Q & (R \\(\\lor\\) S))",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 11",
       "💻 Notes and Summary"
@@ -3207,6 +3438,7 @@
     "section": "This claim / formula is made up of the following claims / formulas:",
     "text": "This claim / formula is made up of the following claims / formulas:\n\nThe claim that: ‘Jim stole the cookie’; ‘P’\nThe claim that: ‘Jim is guilty’; ‘Q’\nThe claim that: ‘Jim deserves life in prison’; ‘R’\nThe claim that: ‘Jim deserves death’; ‘S’",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 11",
       "💻 Notes and Summary"
@@ -3219,6 +3451,7 @@
     "section": "Any one of these can be true,",
     "text": "Any one of these can be true,\nOr . . . they can all be true. What we ultimately want to know, is whether together, they make a true proposition, that if:\n\nJim stole the cookie,\n\nThen\n\nJim is guilty,\n\nand",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 11",
       "💻 Notes and Summary"
@@ -3231,6 +3464,7 @@
     "section": "He either",
     "text": "He either\n\ndeserves life in prison,",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 11",
       "💻 Notes and Summary"
@@ -3243,6 +3477,7 @@
     "section": "But there are many other claims as well . . .",
     "text": "But there are many other claims as well . . .\n\nIf Jim stole the cookie, then he is guilty.\n\nThis claim is an independent one.\n\nJim is guilty and deserves either life in prison, or death\nHe deserves life in prison or he deserves death\n\nThese are all independent claims\n\nWhat we want to know, is whether any of them acts as a logical contradiction, or fail in some other way when combined with the others. Consider the two claims below:\n\n‘The boy is tall’\n‘The boy is not tall’",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 11",
       "💻 Notes and Summary"
@@ -3255,6 +3490,7 @@
     "section": "4 Semantic properties we can test for",
     "text": "4 Semantic properties we can test for\n\n\n\nSemantic Properties\n\n\n\n\nValid: The formula or sequent (argument), is true on all valuations. No counter examples (open paths)\nContingent: True on at least one, but not all valuations. (At least one open path, but not all)\nInconsistent: True on no valuations. All paths are closed.\nConsistent: At least one valuation where all formulas are true. (Open paths show valuations that make the formula or set of formulas true)\n\n\n\n\n\n\n\n\n\n\n\nType of Formula\nDefinition\nTruth Tree Result\n\n\n\n\nValid Sequent\nThere are no counter examples\nNo Open Paths\n\n\nInvalid Sequent\nThere is at least one valuation where the sequent is not true\nAt least one open path\n\n\nValid Formula\nThe formula is true on all its valuations (T under main operator)\nAll the paths are closed\n\n\nInvalid\nThere is at least one valuation on which the formula is False\nOpen paths display valuations on which formula is false\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nType of Formula\nDefinition\nTruth Tree Result\n\n\n\n\nContingent\nTrue on at least one, but not all valuations\nAt least one open path, but not all\n\n\nInconsistent\nNot true on any valuations\nAll paths are closed\n\n\nConsistent\nAt least one valuation where all formulas are true\nOpen paths show valuations that make the formula or set of formulas true",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 11",
       "💻 Notes and Summary"
@@ -3267,6 +3503,7 @@
     "section": "This is an argument",
     "text": "This is an argument",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 11",
       "💻 Notes and Summary"
@@ -3279,6 +3516,7 @@
     "section": "Jim is guilty and deserves life in prison or death",
     "text": "Jim is guilty and deserves life in prison or death\nIf Jim stole the cookie, then Jim is guilty and either he deserves life in prison or he deserves death.\nJim did steal the cookie.\nTherefore, Jim is guilty and either he deserves life in prison or he deserves death.\n\nP \\(\\rightarrow\\) (Q & (R \\(\\lor\\) S))\nP\nTherefore,\n(Q & (R \\(\\lor\\) S))",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 11",
       "💻 Notes and Summary"
@@ -3291,6 +3529,7 @@
     "section": "However, we are only looking at a formula, a single claim. Not an argument.",
     "text": "However, we are only looking at a formula, a single claim. Not an argument.\n\nAn argument has a premise\nAnd an argument has a conclusion\nOurs is a single claim",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 11",
       "💻 Notes and Summary"
@@ -3303,6 +3542,7 @@
     "section": "Is it possible for . . .",
     "text": "Is it possible for . . .\n\nThe claim that: ‘Jim stole the cookie’; ‘P’\nThe claim that: ‘Jim is guilty’; ‘Q’\nThe claim that: ‘Jim deserves life in prison’; ‘R’\nThe claim that: ‘Jim deserves death’; ‘S’\n\nTo all be true at the same time?",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 11",
       "💻 Notes and Summary"
@@ -3315,6 +3555,7 @@
     "section": "Will our paths close like this?",
     "text": "Will our paths close like this?",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 11",
       "💻 Notes and Summary"
@@ -3327,6 +3568,7 @@
     "section": "Then look at the main operator . . .",
     "text": "Then look at the main operator . . .\nP \\(\\rightarrow\\) (Q & (R \\(\\lor\\) S))",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 11",
       "💻 Notes and Summary"
@@ -3339,6 +3581,7 @@
     "section": "This is what we are paying attention to . . .",
     "text": "This is what we are paying attention to . . .",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 11",
       "💻 Notes and Summary"
@@ -3351,6 +3594,7 @@
     "section": "In other words . . .",
     "text": "In other words . . .",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 11",
       "💻 Notes and Summary"
@@ -3363,6 +3607,7 @@
     "section": "This means that",
     "text": "This means that\n\n\n\n~ P\nQ\nR\nS\n\n\n\n\nT\nT\nT\nT\n\n\n\nor\n\n\n\nP\nQ\nR\nS\n\n\n\n\nF\nT\nT\nT",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 11",
       "💻 Notes and Summary"
@@ -3375,6 +3620,7 @@
     "section": "Or",
     "text": "Or",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 11",
       "💻 Notes and Summary"
@@ -3394,6 +3640,7 @@
     "section": "",
     "text": "42\nFunctions\n391",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 13"
     ]
@@ -3405,6 +3652,7 @@
     "section": "👨‍🏫 Lecture Slides",
     "text": "👨‍🏫 Lecture Slides\nEither click on the slide area below or click here to view it in fullscreen. Use your keypad to navigate the slides.",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 13"
     ]
@@ -3416,6 +3664,7 @@
     "section": "✍️ Coursework",
     "text": "✍️ Coursework\n🚧 Come back after the lecture to read the coursework instructions for the week 🚧",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 13"
     ]
@@ -3427,6 +3676,7 @@
     "section": "📚 Recommended Reading",
     "text": "📚 Recommended Reading\n\nCheck the end of slides for the list of references cited in the lecture.",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 13"
     ]
@@ -3438,6 +3688,7 @@
     "section": "📟 Communication",
     "text": "📟 Communication\n\nIf you feel like it, introduce your ‘selves’ in the #introductions channel in Discussions",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 13"
     ]
@@ -3449,6 +3700,7 @@
     "section": "",
     "text": "See? Hard\n\n\n\n\n\n\nSee? Easy\n\n\n\n\n\n\n\n\n\n\nnegation  negated negation  conjunction  negated conjunction  disjunction  negated disjunction  conditional  negated conditional  biconditional  negated bi-conditional\n\n\n\n\n\nConsider the following proposition:",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 13",
       "💻 Notes and Summary"
@@ -3461,6 +3713,7 @@
     "section": "",
     "text": "See? Hard\n\n\n\n\n\n\nSee? Easy",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 13",
       "💻 Notes and Summary"
@@ -3473,6 +3726,7 @@
     "section": "",
     "text": "negation  negated negation  conjunction  negated conjunction  disjunction  negated disjunction  conditional  negated conditional  biconditional  negated bi-conditional",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 13",
       "💻 Notes and Summary"
@@ -3485,6 +3739,7 @@
     "section": "",
     "text": "Consider the following proposition:",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 13",
       "💻 Notes and Summary"
@@ -3497,6 +3752,7 @@
     "section": "We have",
     "text": "We have\nA number of formulas that together form the proposition below. (Formula is a fancy way of saying ‘claim’)\nClaim / Formula: P \\(\\rightarrow\\) (Q & (R \\(\\lor\\) S))",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 13",
       "💻 Notes and Summary"
@@ -3509,6 +3765,7 @@
     "section": "This claim / formula is made up of the following claims / formulas:",
     "text": "This claim / formula is made up of the following claims / formulas:\n\nThe claim that: ‘Jim stole the cookie’; ‘P’\nThe claim that: ‘Jim is guilty’; ‘Q’\nThe claim that: ‘Jim deserves life in prison’; ‘R’\nThe claim that: ‘Jim deserves death’; ‘S’",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 13",
       "💻 Notes and Summary"
@@ -3521,6 +3778,7 @@
     "section": "Any one of these can be true,",
     "text": "Any one of these can be true,\nOr . . . they can all be true. What we ultimately want to know, is whether together, they make a true proposition, that if:\n\nJim stole the cookie,\n\nThen\n\nJim is guilty,\n\nand",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 13",
       "💻 Notes and Summary"
@@ -3533,6 +3791,7 @@
     "section": "He either",
     "text": "He either\n\ndeserves life in prison,",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 13",
       "💻 Notes and Summary"
@@ -3545,6 +3804,7 @@
     "section": "But there are many other claims as well . . .",
     "text": "But there are many other claims as well . . .\n\nIf Jim stole the cookie, then he is guilty.\n\nThis claim is an independent one.\n\nJim is guilty and deserves either life in prison, or death\nHe deserves life in prison or he deserves death\n\nThese are all independent claims\n\nWhat we want to know, is whether any of them acts as a logical contradiction, or fail in some other way when combined with the others. Consider the two claims below:\n\n‘The boy is tall’\n‘The boy is not tall’",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 13",
       "💻 Notes and Summary"
@@ -3557,6 +3817,7 @@
     "section": "4 Semantic properties we can test for",
     "text": "4 Semantic properties we can test for\n\n\n\nSemantic Properties\n\n\n\n\nValid: The formula or sequent (argument), is true on all valuations. No counter examples (open paths)\nContingent: True on at least one, but not all valuations. (At least one open path, but not all)\nInconsistent: True on no valuations. All paths are closed.\nConsistent: At least one valuation where all formulas are true. (Open paths show valuations that make the formula or set of formulas true)\n\n\n\n\n\n\n\n\n\n\n\nType of Formula\nDefinition\nTruth Tree Result\n\n\n\n\nValid Sequent\nThere are no counter examples\nNo Open Paths\n\n\nInvalid Sequent\nThere is at least one valuation where the sequent is not true\nAt least one open path\n\n\nValid Formula\nThe formula is true on all its valuations (T under main operator)\nAll the paths are closed\n\n\nInvalid\nThere is at least one valuation on which the formula is False\nOpen paths display valuations on which formula is false\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nType of Formula\nDefinition\nTruth Tree Result\n\n\n\n\nContingent\nTrue on at least one, but not all valuations\nAt least one open path, but not all\n\n\nInconsistent\nNot true on any valuations\nAll paths are closed\n\n\nConsistent\nAt least one valuation where all formulas are true\nOpen paths show valuations that make the formula or set of formulas true",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 13",
       "💻 Notes and Summary"
@@ -3569,6 +3830,7 @@
     "section": "This is an argument",
     "text": "This is an argument",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 13",
       "💻 Notes and Summary"
@@ -3581,6 +3843,7 @@
     "section": "Jim is guilty and deserves life in prison or death",
     "text": "Jim is guilty and deserves life in prison or death\nIf Jim stole the cookie, then Jim is guilty and either he deserves life in prison or he deserves death.\nJim did steal the cookie.\nTherefore, Jim is guilty and either he deserves life in prison or he deserves death.\n\nP \\(\\rightarrow\\) (Q & (R \\(\\lor\\) S))\nP\nTherefore,\n(Q & (R \\(\\lor\\) S))",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 13",
       "💻 Notes and Summary"
@@ -3593,6 +3856,7 @@
     "section": "However, we are only looking at a formula, a single claim. Not an argument.",
     "text": "However, we are only looking at a formula, a single claim. Not an argument.\n\nAn argument has a premise\nAnd an argument has a conclusion\nOurs is a single claim",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 13",
       "💻 Notes and Summary"
@@ -3605,6 +3869,7 @@
     "section": "Is it possible for . . .",
     "text": "Is it possible for . . .\n\nThe claim that: ‘Jim stole the cookie’; ‘P’\nThe claim that: ‘Jim is guilty’; ‘Q’\nThe claim that: ‘Jim deserves life in prison’; ‘R’\nThe claim that: ‘Jim deserves death’; ‘S’\n\nTo all be true at the same time?",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 13",
       "💻 Notes and Summary"
@@ -3617,6 +3882,7 @@
     "section": "Will our paths close like this?",
     "text": "Will our paths close like this?",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 13",
       "💻 Notes and Summary"
@@ -3629,6 +3895,7 @@
     "section": "Then look at the main operator . . .",
     "text": "Then look at the main operator . . .\nP \\(\\rightarrow\\) (Q & (R \\(\\lor\\) S))",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 13",
       "💻 Notes and Summary"
@@ -3641,6 +3908,7 @@
     "section": "This is what we are paying attention to . . .",
     "text": "This is what we are paying attention to . . .",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 13",
       "💻 Notes and Summary"
@@ -3653,6 +3921,7 @@
     "section": "In other words . . .",
     "text": "In other words . . .",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 13",
       "💻 Notes and Summary"
@@ -3665,6 +3934,7 @@
     "section": "This means that",
     "text": "This means that\n\n\n\n~ P\nQ\nR\nS\n\n\n\n\nT\nT\nT\nT\n\n\n\nor\n\n\n\nP\nQ\nR\nS\n\n\n\n\nF\nT\nT\nT",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 13",
       "💻 Notes and Summary"
@@ -3677,6 +3947,7 @@
     "section": "Or",
     "text": "Or",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 13",
       "💻 Notes and Summary"
@@ -3696,6 +3967,7 @@
     "section": "",
     "text": "42\nFunctions\n391",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 15"
     ]
@@ -3707,6 +3979,7 @@
     "section": "👨‍🏫 Lecture Slides",
     "text": "👨‍🏫 Lecture Slides\nEither click on the slide area below or click here to view it in fullscreen. Use your keypad to navigate the slides.",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 15"
     ]
@@ -3718,6 +3991,7 @@
     "section": "✍️ Coursework",
     "text": "✍️ Coursework\n🚧 Come back after the lecture to read the coursework instructions for the week 🚧",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 15"
     ]
@@ -3729,6 +4003,7 @@
     "section": "📚 Recommended Reading",
     "text": "📚 Recommended Reading\n\nCheck the end of slides for the list of references cited in the lecture.",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 15"
     ]
@@ -3740,6 +4015,7 @@
     "section": "📟 Communication",
     "text": "📟 Communication\n\nIf you feel like it, introduce your ‘selves’ in the #introductions channel in Discussions",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 15"
     ]
@@ -3751,6 +4027,7 @@
     "section": "",
     "text": "See? Hard\n\n\n\n\n\n\nSee? Easy\n\n\n\n\n\n\n\n\n\n\nnegation  negated negation  conjunction  negated conjunction  disjunction  negated disjunction  conditional  negated conditional  biconditional  negated bi-conditional\n\n\n\n\n\nConsider the following proposition:",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 15",
       "💻 Notes and Summary"
@@ -3763,6 +4040,7 @@
     "section": "",
     "text": "See? Hard\n\n\n\n\n\n\nSee? Easy",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 15",
       "💻 Notes and Summary"
@@ -3775,6 +4053,7 @@
     "section": "",
     "text": "negation  negated negation  conjunction  negated conjunction  disjunction  negated disjunction  conditional  negated conditional  biconditional  negated bi-conditional",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 15",
       "💻 Notes and Summary"
@@ -3787,6 +4066,7 @@
     "section": "",
     "text": "Consider the following proposition:",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 15",
       "💻 Notes and Summary"
@@ -3799,6 +4079,7 @@
     "section": "We have",
     "text": "We have\nA number of formulas that together form the proposition below. (Formula is a fancy way of saying ‘claim’)\nClaim / Formula: P \\(\\rightarrow\\) (Q & (R \\(\\lor\\) S))",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 15",
       "💻 Notes and Summary"
@@ -3811,6 +4092,7 @@
     "section": "This claim / formula is made up of the following claims / formulas:",
     "text": "This claim / formula is made up of the following claims / formulas:\n\nThe claim that: ‘Jim stole the cookie’; ‘P’\nThe claim that: ‘Jim is guilty’; ‘Q’\nThe claim that: ‘Jim deserves life in prison’; ‘R’\nThe claim that: ‘Jim deserves death’; ‘S’",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 15",
       "💻 Notes and Summary"
@@ -3823,6 +4105,7 @@
     "section": "Any one of these can be true,",
     "text": "Any one of these can be true,\nOr . . . they can all be true. What we ultimately want to know, is whether together, they make a true proposition, that if:\n\nJim stole the cookie,\n\nThen\n\nJim is guilty,\n\nand",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 15",
       "💻 Notes and Summary"
@@ -3835,6 +4118,7 @@
     "section": "He either",
     "text": "He either\n\ndeserves life in prison,",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 15",
       "💻 Notes and Summary"
@@ -3847,6 +4131,7 @@
     "section": "But there are many other claims as well . . .",
     "text": "But there are many other claims as well . . .\n\nIf Jim stole the cookie, then he is guilty.\n\nThis claim is an independent one.\n\nJim is guilty and deserves either life in prison, or death\nHe deserves life in prison or he deserves death\n\nThese are all independent claims\n\nWhat we want to know, is whether any of them acts as a logical contradiction, or fail in some other way when combined with the others. Consider the two claims below:\n\n‘The boy is tall’\n‘The boy is not tall’",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 15",
       "💻 Notes and Summary"
@@ -3859,6 +4144,7 @@
     "section": "4 Semantic properties we can test for",
     "text": "4 Semantic properties we can test for\n\n\n\nSemantic Properties\n\n\n\n\nValid: The formula or sequent (argument), is true on all valuations. No counter examples (open paths)\nContingent: True on at least one, but not all valuations. (At least one open path, but not all)\nInconsistent: True on no valuations. All paths are closed.\nConsistent: At least one valuation where all formulas are true. (Open paths show valuations that make the formula or set of formulas true)\n\n\n\n\n\n\n\n\n\n\n\nType of Formula\nDefinition\nTruth Tree Result\n\n\n\n\nValid Sequent\nThere are no counter examples\nNo Open Paths\n\n\nInvalid Sequent\nThere is at least one valuation where the sequent is not true\nAt least one open path\n\n\nValid Formula\nThe formula is true on all its valuations (T under main operator)\nAll the paths are closed\n\n\nInvalid\nThere is at least one valuation on which the formula is False\nOpen paths display valuations on which formula is false\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nType of Formula\nDefinition\nTruth Tree Result\n\n\n\n\nContingent\nTrue on at least one, but not all valuations\nAt least one open path, but not all\n\n\nInconsistent\nNot true on any valuations\nAll paths are closed\n\n\nConsistent\nAt least one valuation where all formulas are true\nOpen paths show valuations that make the formula or set of formulas true",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 15",
       "💻 Notes and Summary"
@@ -3871,6 +4157,7 @@
     "section": "This is an argument",
     "text": "This is an argument",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 15",
       "💻 Notes and Summary"
@@ -3883,6 +4170,7 @@
     "section": "Jim is guilty and deserves life in prison or death",
     "text": "Jim is guilty and deserves life in prison or death\nIf Jim stole the cookie, then Jim is guilty and either he deserves life in prison or he deserves death.\nJim did steal the cookie.\nTherefore, Jim is guilty and either he deserves life in prison or he deserves death.\n\nP \\(\\rightarrow\\) (Q & (R \\(\\lor\\) S))\nP\nTherefore,\n(Q & (R \\(\\lor\\) S))",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 15",
       "💻 Notes and Summary"
@@ -3895,6 +4183,7 @@
     "section": "However, we are only looking at a formula, a single claim. Not an argument.",
     "text": "However, we are only looking at a formula, a single claim. Not an argument.\n\nAn argument has a premise\nAnd an argument has a conclusion\nOurs is a single claim",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 15",
       "💻 Notes and Summary"
@@ -3907,6 +4196,7 @@
     "section": "Is it possible for . . .",
     "text": "Is it possible for . . .\n\nThe claim that: ‘Jim stole the cookie’; ‘P’\nThe claim that: ‘Jim is guilty’; ‘Q’\nThe claim that: ‘Jim deserves life in prison’; ‘R’\nThe claim that: ‘Jim deserves death’; ‘S’\n\nTo all be true at the same time?",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 15",
       "💻 Notes and Summary"
@@ -3919,6 +4209,7 @@
     "section": "Will our paths close like this?",
     "text": "Will our paths close like this?",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 15",
       "💻 Notes and Summary"
@@ -3931,6 +4222,7 @@
     "section": "Then look at the main operator . . .",
     "text": "Then look at the main operator . . .\nP \\(\\rightarrow\\) (Q & (R \\(\\lor\\) S))",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 15",
       "💻 Notes and Summary"
@@ -3943,6 +4235,7 @@
     "section": "This is what we are paying attention to . . .",
     "text": "This is what we are paying attention to . . .",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 15",
       "💻 Notes and Summary"
@@ -3955,6 +4248,7 @@
     "section": "In other words . . .",
     "text": "In other words . . .",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 15",
       "💻 Notes and Summary"
@@ -3967,6 +4261,7 @@
     "section": "This means that",
     "text": "This means that\n\n\n\n~ P\nQ\nR\nS\n\n\n\n\nT\nT\nT\nT\n\n\n\nor\n\n\n\nP\nQ\nR\nS\n\n\n\n\nF\nT\nT\nT",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 15",
       "💻 Notes and Summary"
@@ -3979,6 +4274,7 @@
     "section": "Or",
     "text": "Or",
     "crumbs": [
+      "mihlab.org",
       "🗓️ Introduction to Logic",
       "Week 15",
       "💻 Notes and Summary"
