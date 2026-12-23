@@ -14,7 +14,7 @@ format:
   revealjs:
     includes:
       in_header: preamble.tex
-    theme: ../../../css/mihlab-slides.scss
+    theme: moon
     fig-responsive: true
     slide-number: true
     incremental: true

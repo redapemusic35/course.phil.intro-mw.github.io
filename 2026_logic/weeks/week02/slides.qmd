@@ -12,7 +12,7 @@ center-title-slide: false
 from: markdown+emoji
 format:
   revealjs:
-    theme: ../../../css/mihlab-slides.scss
+    theme: moon
     html-math-method: mathjax
     fig-responsive: true
     slide-number: true

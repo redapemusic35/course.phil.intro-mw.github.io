@@ -15,11 +15,281 @@ Eleonore Stump calls this non-propositional knowledge and through it, a love of 
 
 > It will be my contention that the sort of union of love appropriate to friendship among mentally fully functioning adult human beings requires two things: personal presence and mutual closeness. (Stump 2010, 109)
 
+> Virtual reality is genuine reality. (Chalmers and Peacock 2022)
+
 ::: {.notes}
 
-This course is called *The Slow Existential Death of a Spaceman*. There is a reason for this nomenclature. Scientists often use thought experiments. These are attempts to draw instruction from a process of hypothetical reasoning (Horowitz et al. 1991). Planning and imagination play important roles in many of the activities that we carry out on a daily basis. Some of these activities are associated with escape, daydreaming, and fantasy. However, many of the other ones are associated with learning and discovery. Sometimes our imaginative activities enable us to learn about what the world is like, including our place in it. This is the premise that this course is built on.
+This course is called *The Slow Existential Death of a Spaceman*. There is a reason for this nomenclature. Scientists often use thought experiments, what we might call simulations as models they build when they want to better understand how some system works. The use of the model allows us to isolate one or another variable that we can then manipulate, change, stretch and subject it to tests of our own design. In other words, experiments like these are attempts to draw instruction from a process of hypothetical reasoning (Horowitz et al. 1991). We ask "what happens when I do this?".
 
-Video games can, and often do, function as thought experiments. They can at one time be used to escape or daydream, but they can also be used to help us learn about the world as it is, for instance when we use them to model problems in metaphysics, values, epistemology, or the hard sciences.
+Imagination plays key roles in many of these kinds of activities, and in ones that we carry out on a daily basis. Some of those activities are associated with escape, daydreaming, and fantasy. However, many of the other ones are associated with learning and discovery as shown in the above example. Sometimes our imaginative activities enable us to learn about what the world is like, including our place in it. This is the premise that this course is built on, that video games can, and often do, function as *thought* experiments. They can at one time be used to escape or daydream, but they can also be used to help us learn about the world as it is, for instance when we use them to model problems in metaphysics, values, epistemology, or the hard sciences.
+:::
+
+---
+
+## Plato's Cave
+
+Should we prefer life inside or outside the cave?
+
+::: {.notes}
+
+Some questions. In the past when I've taught this course, I primarily relied on David Chalmer's book *Reality+: Virtual Worlds and the Problems of Philosophy* (Chalmers and Peacock 2022). In *Reality+*, Chalmers defends three theses as he pursues a broader aim, the value of philosophical reflection. These are those aims:
+:::
+
+---
+
+- Virtual worlds are not illusions or fictions, or at least they need not be. What happens in VR really happens. The objects we interact with in VR are real. 
+- Life in virtual worlds can be as good, in principle, as life outside virtual worlds. You can lead a fully meaningful life in a virtual world. 
+- The world we’re living in could be a virtual world. I’m not saying it is. But it’s a possibility we can’t rule out.
+
+::: {.notes}
+
+However, as time goes on, I am beginning to realize that in some ways, Chalmer's treatment of the issues he raises can trivialize them. It does this in one of two ways, on the one hand it can make them inaccessible in that the conclusions he considers do not do enough to give the average undergraduate at a non-research institution to take them seriously. But this can never be the case in a popular democracy. We are all responsible for the successful governance of our society, as long as we have the obligation to vote and decide on issues that are raised by the questions that philosophy raises. Ultimately then, another aim of this course is to explore the question: "What is philosophy?" At some point in the recent past, a group of philosophers known as the Vienna circle proposed a specific answer to this question.
+:::
+
+---
+
+ > The traditional disputes of philosophers are, for the most part, as unwarranted as they are unfruitful. The surest way to end them is to establish beyond question what should be the purpose and method of a philosophical inquiry. — A.J. Ayer, *Language, Truth, and Logic*
+
+---
+
+### Bertrand Russell
+
+Following Bertrand Russell’s introduction to the Tractatus, there are four primary problems of language that we think are philosophical problems:
+
+::: {.notes}
+
+First, there is the problem of what actually occurs in our minds when we use language with the intention of meaning something by it; this problem belongs to psychology. 
+
+Secondly, there is the problem as to what is the relation subsisting between thoughts, words, or sentences, and that which they refer to or mean; this problem belongs to epistemology. 
+
+Thirdly, there is the problem of using sentences so as to convey truth rather than falsehood; this belongs to
+the special sciences dealing with the subject-matter of the sentences in
+question. 
+
+Fourthly, there is the question: what relation must one fact (such as a sentence) have to another in order to be capable of being a
+symbol for that other? This last is a logical question, and is the one with
+which Mr Wittgenstein is concerned.
+:::
+
+---
+
+### The Criterion of Verifiability
+
+- A sentence is **meaningful** when it is *factually significant*
+- A sentence is factually significant if and only if it is **empirically verifiable**
+- To verify a sentence: you must know what observations would lead you to accept or reject it
+
+---
+
+> We say that a sentence is factually significant to any given person, if, and only if, he knows how to verify the proposition which it purports to express—that is, if he knows what observations would lead him, under certain conditions, to accept the proposition as being true, or reject it as being false. — Ayer
+
+---
+
+### Strong vs. Weak Verificationism
+
+| Version | Criterion |
+| --- | --- |
+| **Strong** | A sentence is meaningful only if it can be conclusively verified by experience |
+| **Weak** | A sentence is meaningful if it is *possible* for experience to render it *probable* |
+
+::: {.notes}
+
+This leads us to an important distinction. But it doesn't tell us what a proposition is. . . .
+:::
+
+---
+
+## What is a Proposition?
+
+Possible candidates:
+
+- Sentences
+- Words
+- Indicatives
+- Imperatives
+- Declarative statements
+
+---
+
+**Working definition:** A statement that is true or false
+
+**Ways to determine truth or falsity:**
+
+- Understand the historical meaning
+- See the truth with your own eyes
+- Trust a testimonial source
+
+---
+
+## Arguments and Logic
+
+An argument is a **sequence of declarative sentences** where some are premises and one is a conclusion.
+
+**Two ways to evaluate an argument:**
+
+4. Is it **valid**? (Does the conclusion follow from the premises?)
+5. Is it **sound**? (Is it valid AND are all premises true?)
+
+---
+
+### Discussion Questions
+
+- Can you empirically prove the original moon landing?
+- Can you prove every bird you see is not a mechanical robot?
+- Can you prove the earth is not flat?
+
+---
+
+## Bostrom’s Trilemma
+
+At least one of the following must be true:
+
+1. The human species is very likely to go **extinct** before reaching a posthuman stage
+2. Any posthuman civilization is extremely unlikely to run **significant simulations** of their evolutionary history
+3. We are almost certainly **living in a computer simulation**
+
+::: {.notes}
+
+But recall Bostrom's simulation argument. It does not rely on sense experience, it is not empirical and so it fails the verifiability test.
+
+There are a number of ways to approach this shortcoming. For one, while I think that the first thesis and third are interesting, and helpful for cultivating critical thinking, it is a mistake to think that they might be more important than the second thesis. This question forces us to confront what it means to live a meaningful life. To address this short coming, I've been building a list of thinkers and readings, to be fair from the traditional Christian community. This list includes the Patristics, the early Christian philosophers who thoughts and ideas shaped Christianity and many of our current societies. I also recognize that many of these works were preserved by the Arabic and Jewish philosophers who would provide a basis of intellectual thought that Christian philosophers after them would too be working from. But this component of the over all project would be a future stage.
+
+I think that focusing on these "philosophical roots" is central addressing the heart of the second thesis. It goes without saying that these thinkers were confronted with a different world than ours. From their perspective, it is not unreasonable to think that we take many miracles for granted. These points leave a more looming question, whether the ancient philosophical world was more capable of appreciating life more than the modern philosophical one.
+
+As such, this course attempts to solve the second question:
+:::
+
+---
+
+> whether life in virtual worlds can be meaningful.
+
+::: {.notes}
+
+On a preliminary glance, it may seem that this question at once trivializes the importance of philosophical reflection in a way that I accuse *Reality+* of doing. When I hear this question, it seems to me that what is being asked, is whether one should spend their time playing video games. The answer to this question, and questions like it can be easily answered; "It depends". Are you neglecting other duties and responsibilities? But the question as I understand it, is a deeper one. 
+
+There are many kinds of virtual worlds and only some virtual worlds are digital. Others can be found on table tops, like *Dungeons and Dragons* or in novels like *Fifty Shades of Grey* (James 2012). And while the same approach to these kinds of virtual worlds is possible, "it depends", what neither approach asks is whether virtual worlds can improve our lives in some way. 
+
+It is our modern day habit to treat these, and most all, virtual worlds trivially. But if a life inside of a virtual world can be just as meaningful as the actual world, then it would be a mistake to treat them, and our time spent inside them, with triviality and frivolity, or worse yet, with a sole focus on profit. A question that Chalmers keeps returning to, is whether we are in a virtual world. His answer is "what does it matter?". He explores a number of ways to address this answer, and none change the value we would attach to the answer. What would it matter if we lived in a simulation? It wouldn't. What does matter is what we do whether in a simulation or not. I argue that what we should do whether in a simulation or on the outside of one, is think deeply. Thought experiments are cognitive technologies we use to aid in our "thinking deeply".
+
+The slow existential death of a spaceman is what happens when we fail to think deeply. Here are some other famous thought experiments.
+:::
+
+---
+
+## Famous Thought Experiments and the Rocky Road to Knowledge
+
+- Is this the real world?
+- How do we *know* this is the real world?
+- Should I care that this is the real world?
+
+---
+
+## Chalmers’s Three Theses
+
+| Thesis              | Statement                                                     |
+| ------------------- | ------------------------------------------------------------- |
+| **1. Metaphysics**  | Virtual worlds are real. Virtual objects really exist.        |
+| **2. Epistemology** | I don’t know whether we’re in a virtual world or not.         |
+| **3. Value**        | Can you lead a good life in a virtual world? (Chalmers: yes.) |
+
+---
+
+### Other Thought Experiments
+
+- Robert Nozick’s _Experience Machine_
+-  Pascal's Wager
+- Rene Descartes’ Evil Demon, Dream etc.
+
+::: {.notes}
+
+- The justified True Belief Theory
+- Traditional Skepticism
+- Contemporary Skepticism
+- Traditional Responses
+- Response throughout the ages
+- Looking more closely
+- Ruling out some objections
+- Virtual Response to Skepticism
+
+I think that knowledge is a good place to begin with. Consider this question:
+
+What do we know? There are many things that we do know. These include for instance what happened yesterday, with perhaps some lower degree of confidence, what will happen tomorrow, we know things about friends and family members who are close to us, and what happened say on July $\text{4}^{th}$ 1776. Now, consider this, there are some who may think that we don't know anything but that is not important here. What is important is whether or not these individuals would be right if we were in a simulation.
+
+Many many years ago, the Chinese philosopher Zhuangzhi had a dream where he had turned into a butterfly. When he woke up, he asked whether he was a man who had dreamt of being a butterfly, or a butterfly currently dreaming that he is a man. Several hundred years after that, Rene Descartes wanted to test all his knowledge in a search for one belief that could not be doubted. He discovered the *cogito ergo sum*, "I think therefore I am". While Descartes was able to find a reason to doubt every single other belief that he held, he could not doubt the fact that he could doubt. In other words, Descartes could think and therefore at the very least, he couldn't doubt that he himself existed.
+
+The 1900s was a fascinating time for the study of knowledge. Until a four-page paper published by Edmund Gettier in 1963, one dominant theory had held fast since 369 BC. This theory was the analysis of knowledge as a justified true belief. According to it, an analysis of knowledge included three components. For something to count as knowledge these would have to first be satisfied. 
+:::
+
+---
+
+$S$ knows that $p$ *iff*:
+
+1. $p$ is true.
+2. Some believer $S$ believes that $p$.
+3. The same agent, agent $S$, is justified in believing that $p$.
+
+::: {.notes}
+
+Or, we might more succinctly say: $S$ knows that $p$ *iff*:
+
+One perhaps goes without saying. It would be weird to say that you knew apples are a citrus fruit, given that it is not true that apples are citrus. Additionally, it would be equally as weird to say that you knew the earth is flat, if you did not believe the earth was flat. Justification is more contestable. However recently, one prominent view is that maybe knowledge does not need justification, but justification instead needs knowledge. For instance, let's say that Sam is driving down a highway. He has just entered "barn" country, known for the plethora of barns in this particular area of the country. Now what no one who is not a resident of barn country knows, is that ninety percent of the barns in barn country are not barns, but instead barn facades. Similarly, Sam does not know this fact. As such, as Sam is driving along, he sees one particular barn and thinks to himself *My my. Now that's a mighty fine barn.* 
+
+Now, Sam is a very lucky person. Just last week he won a thousand dollars off a scratch off ticket. Today, Sam has pointed to one of the few actual barns in barn country, thinking that it was a might fine barn. However, Sam is lucky because while he happens to hold an actually true belief, the barn he saw is real, statistically speaking, Sam could just have easily said the same of one of the many barn facades. As such, we would not think that Sam knows that the object he is referring to, is in fact a barn since he is not justified in believing that the barn is real.
+
+This view is no-longer held or defended by most epistemologist. In a future video I will show why. Since 1963, many philosophers sought to discover what to add to the JTB theory of knowledge. Here's a strange question that might best portray the current landscape, according to which, knowledge is a kind of achievement. I am playing the video game Star Citizen right now, but do you know where I am? Am I on Crusader, in New Babbage, orbiting around Nyx. 
+
+Let's look around a moment. What do you see? You might be looking at a walking path, perhaps some potted plants over along the wall or in the corner. Maybe you see Stanton's primary star coming into view around MicroTech. Assuming that I am planet-side, if you're lucky, you might look up and see a space ship, depending on whether I am out in the open or not. If I am in a more populated area, flight restrictions in the game may constrain your ability to see anything flying over my head. What you would see instead are perhaps tall buildings and other structures.
+
+But you're probably thinking also that I am in none of these places. I turn my head, the camera angle changes, and though you can now see things like plants, cubicles, sales counters, stall attendants, none of these are real. They are only representational images of things that are imagined. But this might be answering the wrong question. Referring to the previous question, "Do you know where I am right now", the question is whether or not you *know* where I am. In other words, it is not a question about whether the objects around me are real. So your criticism is in response to the wrong question.
+:::
+
+---
+
+
+Notice the difference between the two kinds of questions.
+
+1. Do you know where I am right now? Look at the wall coverings, the metallic panels, can you guess? Do you know?
+2. No, because none of it is real.
+
+::: {.notes}
+
+Looking at the screen before you, there are sets of stairs, geraniums, floating, flapping digital insects, and wall decorations. Current thinkers  like John Greco, for instance as seen on page 71 of his book *Achieving Knowledge*, would attempt to answer the question this way.
+:::
+
+---
+
+
+> *S* knows that *p if and only if S* believes the truth (with respect to *p*) because $S$ 's belief that $p$ is produced by intellectual ability. (Greco 2010, p. 71)
+
+::: {.notes}
+
+In this case, you know where I am iff your knowledge is a kind of success derived from the exercise of your epistemic virtues. 
+
+On this account then, knowledge is a kind of value judgment (Greco 2010). If you say "you are in the video game Star Citizen", then I would only attribute knowledge to your statement as a kind of praise. But your belief that I am inside the game Star Citizen is false. You've got the evidence all wrong. As such, your belief is not the result of the virtuous exercise of your abilities.
+
+But notice how the truth of this second claim is in part dependent on the truth of ontological status of your evidence. Are the objects you see real?
+:::
+
+---
+
+1. Do you know where I am right now? Look at the wall coverings, the metallic panels, can you guess? Do you know?
+2. No, I do not know where you are because none of it is real.
+3. Yes, I do know where you are because I can see with my eyes.
+
+
+---
+
+## Possible Worlds and Thought Experiments
+
+---
+
+## What is a Simulation?
+
+> A simulation usually concentrates on a certain level. A population-level simulation approximates human behavior with simple psychological models, but it doesn’t usually try to simulate the neural networks that underlie the psychology.
+
+**Discussion:** What are the implications of this for whether we could ever know we’re in a simulation? What would count as evidence either way?
+
+::: {.notes}
 
 The first video game is likely *Tennis for Two* created in 1958 by the physicist William Higinbotham at the Brookhaven National Laboratory. The first ever space game was a collaboration between [Steve Russell](https://en.wikipedia.org/wiki/Steve_Russell_(computer_scientist)), Martin Graetz, Wayne Wiitanen, [Bob Saunders](https://en.wikipedia.org/wiki/Robert_Alan_Saunders), Steve Piner, and others, and involved two ships being controlled by human players navigating the gravity well of a star. 
 
@@ -33,9 +303,91 @@ MMOs such as Eve, Elite Dangerous and Star Citizen often host large numbers of p
 
 The virtual space of Eve Online is divided into three categories based on how active non-player (computer controlled) law enforcement bodies are. High security space is inhabited by newer players or players with little to no in-game resources or experience, weapons, ships, and strategic partnerships, time spent grinding. Low security space is monitored but interstellar law is not enforced. Instead, players that commit infractions such as killing another player, receive restrictions on their ability to visit high security spaces. Lawless, or null sec is virtual space where crimes are ignored by computer controlled law enforcement. The most valuable in-game resources can be found here leading players to colonize and exploit these regions. Players therefore create alliances with one-another, self-organizing into player controlled organizations providing one another with support and social networking opportunities. These organizations practice their own forms of government and social strategy to ensure frictionless cooperative activity to exploit the game of its most valuable items. Strategies used by these corporations often include inter-corporate alliances that include shared foreign policy stances, military cooperation treaties and freedom of movement as well as trade agreements with members communicating with one another through third party external communication channels. 
 
-Conflicts between organizations do not only include active inter-organizational combat however, but can also include negotiations between two organizations [The three faces of Eve; Information Operations in and around EVE Online], espionage when a player from one organization infiltrates another and steals valuable intellectual property, players have been known to sow disinformation to opposing organizations and so on. It is often the case that during conflicts such as these that a character dies (i.e. a player loses the engagement). But what happens to the player afterwards? The majority of the items available to the player in order to successfully experience game play, such as ships, weapons, and ammunition, is provided by players who mine and manufacture raw materials to produce these in-game items. But this fact says nothing about the ontological status of the player's character. This raises a question then about the relationship between a player and their character. 
+Conflicts between organizations do not only include active inter-organizational combat however, but can also include negotiations between two organizations [The three faces of Eve; Information Operations in and around EVE Online], espionage when a player from one organization infiltrates another and steals valuable intellectual property, players have been known to sow disinformation to opposing organizations and so on. It is often the case that during conflicts such as these that a character dies (i.e. a player loses the engagement). But what happens to the player afterwards? The majority of the items available to the player in order to successfully experience game play, such as ships, weapons, and ammunition, is provided by players who mine and manufacture raw materials to produce these in-game items. But this fact says nothing about the ontological status of the player's character. This raises a question then about the relationship between a player and their character.
+:::
+
+---
+
+### What *are* the Four kinds of possible world simulation?
+
+- Reality Based
+- Simulate possibility “something that _could_ happen” (p. 22)
+- Simulate counterfactuals, something that _could have_ happened [but did not], alternate possibility
+- Worlds that bear no resemblance at all to reality
+
+::: {.notes}
+
+In his book, Reality+, David Chalmers gives an argument for why the Matrix question is a difficult question to solve.
+
+If you are unfamiliar with this question, it is just the skeptical hypothesis that we are living in a simulation. He answers on two fronts, one, that we cannot know that we are not living in a simulation, and two, that even if we were living in a simulation, what would it matter? Here is the brief argument:
+:::
+
+---
+
+1. It’s not _**impossible**_ that we are living in a simulation. (Metaphysical Thesis)
+2. Therefore we cannot know that we are not living in a simulation. (Skeptical Epistemology)
+3. As such, why would it matter if we were living in a simulation? (Anti-Skeptical Value Theory)
+
+::: {.notes}
+
+Importantly, his argument is not so much a defense of why we should think that we are living in a simulation, but why the question is one without a possible answer and why the answer may not even be that interesting.
+
+Notably, this book really is a broader explanation about what philosophers do, and why they’re jobs are interestingly important.
+
+Covering all the major areas of philosophy, metaphysics, epistemology, value theory, logic, what Chalmers does is introduce the novice reader to the philosophical discipline.
+
+But Let’s imagine that Chalmers himself takes not the primary thesis as fundamental, not the negative thesis that we cannot know, but the positive thesis, that if we are living in a simulation, then what?
+
+One important claim that he makes, is that if we are living in a simulation, then the objects around us, though virtual, are real, they are just really virtual.
+:::
+
+---
+
+### Some examples
+
+Military Simulations
+
+- Flight simulator
+
+Biology
+
+- Evolutionary Simulation
+
+Physics simulator
+
+- simulate a world without gravity
+
+::: {.notes}
 
 Like most video games, MMOs often use some form of  “character regeneration” mechanic (or respawning) in order to allow the player to continuing playing the game after a particular defeat without too much loss. A game without this mechanic may at first blush appear strange. If the aim of video games is to sometimes model reality, which aspects of reality should it focus on and which can be ignored. Respawn mechanics tell us that the standard human life cycle can be discarded in favor of more dynamic game play. A character's birth and childhood are often not included in that character's narrative arc. In addition, the players death does not result in their loss of agency.
+
+Some have argued that this reduces one’s sense of wonder during gameplay and that removing this mechanic, also known as “permadeath”, will make gameplay more meaningful. Star Citizen’s Chris Roberts Death of a Spaceman - Roberts Space Industries  Follow the development of Star Citizen and  has proposed a concept he calls “the Death of a Spaceman”. Accordingly, after too many death’s of a player’s character, the player’s character would be reset. The character will lose any in game advances made up to this point. These include notable characteristics that the player’s character would have developed by this point. For instance his grander idea is that characters will develop defining traits physical traits such as scars, prosthetic limbs, etc. Here is Chris Roberts making this point:
+
+> I also feel that if everyone can be cloned easily, it fundamentally changes the structure of the universe. You now have a universe of immortal gods that can’t be killed.  Death is just a financial and time inconvenience that has no further consequences. The life and death cycle of humanity is what has brought us our history, our need to “make a mark” in our time, to push forward. If I want a living, breathing universe that has a lot of the dynamics of a real world and is inspired by the decline and fall of the Roman Empire, immortality for all is problematic. Death of a Spaceman - Roberts Space Industries  Follow the development of Star Citizen and 
+
+What Roberts is suggesting, is a closer relationship between a player’s in-game character and their own personal identity. This point is similar to questions about consciousness and mind. Gabriel Marcel has also argued that when we lose our sense of wonder, our sense of what defines us is lost, our humanity. We begin to only see ourselves as a set of functions and sources of productivity, where similar to Robert’s claim, death is only a financial and time inconvenience. In other words, we begin to lose our ability to identity with our in-game characters in much the same way that we begin to lose our ability to identify with ourselves in real-life.
+
+One argument is that the scientific method, by its very nature is central to our our loss of wonder, namely that the purpose of science is to dispel our sense of wonder by removing objects of mystery, for instance cancer. If this is true, then science by its very nature, is responsible for our loss of wonder. 
+
+Conversely however, Helen De Cruz argues that this story about science is incomplete. Rather, the insights of science help us to discover new sources of wonder. Not having to worry about our loved ones dying of cancer frees us up to give our attention to other more meaningful things. This sounds plausible. First our emotional systems, and therefore our emotions are central to the way that our minds work The emotional mind. Given that the evolution of the way our brain works, then our emotions, a faculty of our mind, is central to how organisms like us take care of our offspring and avoid potentially harmful situations. As such, it ought to be the case that our emotions can arise to new sources of wonder, objects that science reveals for us.
+
+This is related to the death mechanic as it would seem that if science does dispel our sense of wonder, then one way it might do so, is by extending our mortal lives so that death is something we need to worry about less. For instance, a future wherein humans can merely regenerate their bodies and download their consciousness into newly cloned bodies, is not one that would make our actions meaningless. This strengthens the claim that science reduces our humanity. A future where we could merely download our consciousness into a regenerated body, is a future could be one where a person devotes hundreds of years to exploring the radiation cast off by a neutron star.
+:::
+
+---
+
+## The SimUniverse Thought Experiment
+
+- From the inside, _SimUniverse_ is indistinguishable from the universe it simulates
+- Say the simulation contains 10 billion people
+- If _SimUniverse_ is a very popular program, millions or billions of devices may be running it
+- Therefore: **there will be many more sims than non-sims**
+
+::: {.notes}
+
+A primary component of this course is to run De Cruz’s idea as a narrative thought experiment. This course will use this thought experiment to test these two positions by contrasting them against one another. For instance, looking at death mechanics in video games, does the existence of this mechanic mean that the player is more committed to satisfying their wonder and curiosity within the game? [ ]
+
+Along the way, the course broadly uses questions about the love, wonder, meaning and other concepts of mind to ask about mind, consciousness, value and meaning. It is a joint course that doubles either as an introduction philosophy, or to the philosophy of mind, organized around a sustained inquiry into love, emotion, suffering, and meaning, all thought to be aspects of wonder.  We will cover topics such as philosophical materialism, intentionality, consciousness, other minds, and the self. All these topics will be covered in contrast to the primary question about whether games should remove the death mechanic or keep it in.
 
 In her book *Wonderstruck*, Helen De Cruz states that the emotions of wonder and awe are appropriate to cultivate as apt responses to living things. 
 
@@ -46,6 +398,116 @@ In this respect, awe and wonder is a kind of virtue. A virtue for someone or som
 What is a video game? What is its ontological status? This course will focus on the application of permadeath in video games arguing that respawn mechanics are important to the ontological status of a given video game. At first, there are two distinct possibilities. The first says that video games are no different than other forms of media. These are called narratologists and they argue that video games are like other forms of media such as literature, and as such, should be judged on account of their plot, narrative and character development. The other possibility is ludic, here, video games are a form of play. The ontology of video games can best be understood by treating them as a unique form of media, one that encourages interactivity with game analysis focusing on the mechanics and the types of play that the mechanic enables [Notion/Moral Imagination and Hope Laboratory/Notero Advanced/Simulating Philosophy; Unit Operations An Approach to Videogame Criticism. Marcus Schulzke and other philosophers have pointed out that thought experiments can be used to assess myriad theoretical and empirical research questions, therefore interpreting games as thought experiments goes beyond strictly treating them as narratives or play since video games encourage audiences to give answers to the questions they pose.
 
 So central to our focus in this course, is the idea that we can use video games to "simulate philosophical reflection" (Schulzke 2014).  What I mean by simulating philosophical reflection, is the idea that we can cultivate the virtue of self-reflection by modeling it in a video game. But what is the virtue of self-reflection? What does it mean? For this, I will borrow a point defended by Eleonore Stump in her book *Wandering in Darkdness*.
+
+These answers reflect two different answers to the Value Question: Could you live a good life in virtual reality? Why wouldn’t we? We want to be importantly connected to reality, not to live in a delusion. But what does it mean to say “importantly connected to reality?” What is important? What is important about it? In the experience machine, we’re not courageous or kind; we’re not any sort of person. We’re just indeterminate blobs. In the experience machine, we’re limited to a human-made reality. Everything we experience was constructed by humans.
+
+No chance? No uncertainty?
+
+First, you don’t know you’re in the experience machine while you’re in there, but you know you’re in the reality machine. How might you not know? Because of the lack of chance and risk? How important is chance and risk? Second, the experience machine preprograms all your experiences, but the reality machine does not. The reality machine allows your friends and family to share a reality with you.
+
+Is VR illusory?
+
+In his 2000 Forbes article extending the experience machine to real-life VR, he said that the contents of VR are not “truly real.” VR is not preprogrammed. Typically, it’s open-ended. So users can indeed be genuinely courageous or genuinely kind in the reality machine.
+
+“Which option would be best for me?”
+
+But even when we speak of what’s best for others, it’s a matter of personal value: What’s better or worse for them? In this chapter, when I ask what makes for a good life, I’m asking: What makes a life good for oneself?
+
+To ask what makes a good life for someone, perhaps we can start by asking what makes anything good for someone. 
+
+Consider first
+
+**hedonism:** something is good for someone to the extent that it gives them pleasure and not pain.
+
+- The frivolous pleasure from a parlor game counts as much as the high-minded pleasure from cultural pursuits.
+	- wireheading: users experience great pleasure all the time.
+
+This is probably the closest:
+
+**experientialism:** the fundamental objects of value are conscious experiences.
+
+- Experientialism says that something is good for someone to the extent that it gives them positive experiences and not negative experiences.
+
+The experience machine goes beyond the pleasure machine by supplying the user not just with pleasure but with experiences of all sorts. Nozick makes the case that inside the experience machine, you’ll have more positive experiences in the experience machine than you will have outside the experience machine—but nevertheless it’s preferable to live outside the machine than to live inside the machine. It follows that experientialism is incorrect; experiences aren’t all that matter.
+
+**desire-satisfaction:** a good life is one in which our desires are satisfied, or in which things are as we want them to be.
+
+- Our life goes better when the world is as we want it to be, even if this doesn’t affect our own experiences.
+
+Hedonism says that a life with the unfaithful partner is just as good as a life with the faithful partner, because the experiences are the same. In this case, we want our partner to be faithful. On the desire-satisfaction view, value is largely subjective, but the **social view of value:** where the core idea here is that all value comes from our connections to other people.
+
+Finally, there’s the **objective-list view of value**, in which the basic source of value are the items on a list: say, **knowledge, friendship, fulfillment**, and more. Some will say that sheer physicality is missing in VR, and physicality is something we value.
+
+Orange highlight | Location: 5,116
+
+Options
+
+A related worry is that life in virtual worlds may be a form of escapism from the nonvirtual world, in the way that video games can be. There is something to this, but full-scale virtual worlds are not video games.
+
+Potential problems arise from transfer between the virtual and nonvirtual worlds.
+
+- Some people worry that habits learned in virtual worlds will transfer to the nonvirtual world.
+- A serious limitation of many virtual worlds is that they are transient.
+	- People are not born nor do they die
+
+More importantly, no virtual world we’ve yet created has anything like the long history of our nonvirtual world, and history is something that many of us greatly value.
+
+- Perhaps the most striking absence in virtual worlds is the absence of birth and death.
+
+### Works of Art
+
+David Chalmers gives also gives an argument for why the Matrix question is a difficult question to solve. If you are unfamiliar with this question, it is just the skeptical hypothesis that we are living in a simulation. He answers on two fronts, one, that we cannot know that we are not living in a simulation, and two, that even if we were living in a simulation, what would it matter? Here is the brief argument:
+
+1.  It’s not ***impossible*** that we are living in a simulation. (Metaphysical Thesis)
+2. Therefore we cannot know that we are not living in a simulation. (Skeptical Epistemology)
+3. As such, why would it matter if we were living in a simulation? (Anti-Skeptical Value Theory)
+
+Importantly, his argument is not so much a defense of why we should think that we are living in a simulation, but why the question is one without a possible answer and why the answer may not even be that interesting.  Notably, this book really is a broader explanation about what philosophers do, and why they’re jobs are interestingly important. 
+
+Covering all the major areas of philosophy, metaphysics, epistemology, value theory, logic, what Chalmers does is introduce the novice reader to the philosophical discipline. But Let’s imagine that Chalmers himself takes not the primary thesis as fundamental, not the negative thesis that we cannot know, but the positive thesis, that if we are living in a simulation, then what? 
+
+One important claim that he makes, is that if we are living in a simulation, then the objects around us, though virtual, are real, they are just really virtual. 
+
+But what about art? 
+
+The game Star Citizen includes three objects that may be classified as art. I want to know whether these objects are works of art independent of the work of art that is Star Citizen. 
+
+They include:
+
+4. Unheard Song, Fay Womack, steel, and empty cage sings only of freedom
+5. Bruised soul, Fay Womack, aluminum, and when we fall, the landing always leaves a mark
+6. Diatribe, Tamara Wheel, marble, A shifting circle illustrating that the whole is never as unified as it first appears
+
+First, it is important to note that the question about whether independent art works can exist inside a video game is a question along Chalmers’ third thesis, why would it matter? One aspect of this question involves the implications around objects inside a simulation. A worry is that if we are living in a simulation, then we wouldn’t be real. 
+
+In the movie *Ready Player One*, one of the main characters makes a claim that says “Reality is the only thing that’s real”. What this character is doing however, is making a pronouncement about objects inside a very popular digital universe, **Planet Ludus**. 
+
+In *Ready Player One, *while the real world is bleak and dystopian, the digital universe is full of possibilities with most of the city’s characters spending the majority of their time in it. Schooling and other cultural activities primarily occur in the digital universe with all the characters donning VR headsets to attend. 
+
+As such, what the character infers is not the tautology “Reality is the only thing that’s real”, but the metaphysical argument that 
+
+7. “physical reality is the only thing that’s real”. 
+8. therefore “virtual reality is not real”.
+
+Chalmers’ argument denies the first premise arguing instead that “physical reality is not the only thing that’s real”. This enables him to accept ***virtual realism*** adopted from Michael Heim’s work on virtual and digital technologies (The metaphysics of virtual reality; Electric Language; Virtual Realism). According to this view: “Virtual entities are indeed real, functional, and even central to life in coming eras.”
+
+I adopt this view but ask how we might further adapt it to art objects inside other art objects, does the object exist as a work independent of the simulation? 
+
+What about simulations? Say we are not living in a simulation, but merely playing in one, are the art objects in that simulation real? 
+
+In Progress Papers/Bruised Soul/Bruised Soul Indy/Grafton-Cardwell, 2021 
+
+Because the study of aesthetics is generally a question about what a person is doing when they are creating works of art. I would hope to understand better understand definitions of art that both rely on the ability of an audience to appreciate something as art, and on the artist to understand that what they are doing is creating a work of art. 
+
+On one such account, the aesthetic engagement theory of art, something is an artwork if and only if the fulfilment of its function by a subject requires that that subject aesthetically engage it. This is a kind of functionalist theory of art then where something is an artwork “iff the fulfillment of its function (that a given audience engage aesthetically) by a subject requires that the subject aesthetically engage it”. 
+
+To understand what it means to say that a work of art is a piece that is independent of another work of art where it is found, we have to first understand what it means to see games as artworks. On one account, games are art because they are a kind of fiction (See Games Agency as Art; and The art of videogames); or a kind cinema (See Notice here that I am not asking whether the game itself is a work of art, lots of philosophers have given arguments in favor of this view already. 
+
+For instance, Grant Tavinor argues that video games are art because they are a type of fiction (2009). Others have argued that given cinema is art, that games are art since they are at type of interactive fiction (Gaut 2010). Flanagan argued in 2013 that games are a kind of conceptual art since they offer social critique. 
+
+Others argue that they represent a special way of criticizing economic and political systems by simulating them, and therefore are a kind of art. But what does it mean for a “work of art” to exist inside a video-game? 
+
+Can an artist-developer create works of art inside video games? Which account can be explain why an object inside a game world could be considered a work of art?
 
 In *Wandering*, Stump tackles the problem of evil. What this argument concludes is that the existence of God is incompatible with the existence of evil. Stump rejects the moniker *evil* and adapts *suffering* as it is a concept that is more difficult to square with God's existence.
 
