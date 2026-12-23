@@ -89,6 +89,32 @@ def sidebar(cfg):
     return {"style": "docked", "contents": contents}
 
 
+def site_url():
+    """The site's web address, from CNAME (e.g. https://courses.mihlab.org/)."""
+    cname = ROOT / "CNAME"
+    host = cname.read_text().strip() if cname.exists() else "redapemusic35.github.io/course.phil.intro-mw.github.io"
+    return f"https://{host}/"
+
+
+def course_menu(current):
+    """The top-bar Courses menu: every course on the site, newest term first."""
+    items = []
+    for f in COURSES.glob("*.yml"):
+        c = yaml.safe_load(f.read_text())["course"]
+        if c.get("hidden"):
+            continue
+        href = site_url() + ("" if c.get("root") else f"{c['slug']}/")
+        text = f"{c['title']} ({c['term']})" if c.get("term") else c["title"]
+        if c["slug"] == current:
+            text = "✓ " + text
+        items.append((str(c["slug"]), {"text": text, "href": href}))
+    def order(item):
+        slug = item[0]
+        year = max((int(y) for y in re.findall(r"\d{4}", slug)), default=0)
+        return (-year, item[1]["text"])
+    return [i for _, i in sorted(items, key=order)]
+
+
 def write_profile(cfg):
     c = cfg["course"]
     project = {
@@ -111,9 +137,19 @@ def write_profile(cfg):
             "    f'<!DOCTYPE html><meta charset=\"utf-8\"><meta http-equiv=\"refresh\" content=\"0; url={target}\">'\n"
             "    f'<link rel=\"canonical\" href=\"{target}\"><a href=\"{target}\">Go to the course</a>')\n")
         project["post-render"] = [script.name]
+    website = {"title": c["term"], "sidebar": sidebar(cfg)}
+    menu = course_menu(c["slug"])
+    if len(menu) > 1:
+        website["navbar"] = {"left": [{"text": "📚 Courses", "menu": menu}]}
+        # links to the other courses are part of this site: same tab, no "external link" icon
+        host = re.escape(site_url().split("//", 1)[1].split("/", 1)[0])
+        profile_format = {"html": {"link-external-filter": rf"^(?:http:|https:)\/\/(?:{host}|localhost)"}}
+    else:
+        profile_format = None
     profile = {
         "project": project,
-        "website": {"title": c["term"], "sidebar": sidebar(cfg)},
+        "website": website,
+        **({"format": profile_format} if profile_format else {}),
         "course": c,  # available on every page as {{< meta course.* >}}
     }
     out = ROOT / f"_quarto-{c['slug']}.yml"
