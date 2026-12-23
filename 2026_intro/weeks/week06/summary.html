@@ -119,6 +119,35 @@ ul.task-list li input[type="checkbox"] {
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-courses" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">📚 Courses</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-courses">    
+        <li>
+    <a class="dropdown-item" href="https://courses.mihlab.org/intro-2027/">
+ <span class="dropdown-text">Introduction to Philosophy (Spring 2027)</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="https://courses.mihlab.org/aesthetics-2026/">
+ <span class="dropdown-text">Aesthetics (Spring 2026)</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="https://courses.mihlab.org/logic-2026/">
+ <span class="dropdown-text">Introduction to Logic (Spring 2026)</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="https://courses.mihlab.org/law-2026/">
+ <span class="dropdown-text">Philosophy of Law (Spring 2026)</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="https://courses.mihlab.org/">
+ <span class="dropdown-text">✓ Introduction to Philosophy (Spring 2026)</span></a>
+  </li>  
+    </ul>
+  </li>
+</ul>
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item">
     <a class="nav-link" href="https://mihlab.org"> 
@@ -771,7 +800,7 @@ ul.task-list li input[type="checkbox"] {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp("^(?:http:|https:)\/\/(?:lse-dsi\.github\.io\/|localhost)");
+        var filterRegex = new RegExp("^(?:http:|https:)\/\/(?:courses\.mihlab\.org|localhost)");
       const newWindowLabel = "(opens in a new tab)";
       const newWindowNoteId = "quarto-ext-newwindow-label";
       // Links reference one hidden label through aria-describedby, so the
