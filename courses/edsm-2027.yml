@@ -1,0 +1,33 @@
+# Published from MIHLab Hub (Site Course 'edsm-2027').
+# Edit the course in the Hub: this file is replaced on every publish.
+course:
+  slug: edsm-2027
+  folder: 2027_edsm
+  code: '0001'
+  title: The Existential Death of a Spaceman
+  term: Spring
+  instructor: Montaque Reynolds
+  email: montaque@mihlab.org
+  institution: Salty Church
+  slide_theme: moon
+  layout: topics
+extra_pages:
+- text: Course home
+  href: index.qmd
+topics:
+- n: 1
+  title: 'Justin Martyr: Philosophy and Meaning'
+- n: 2
+  title: 'Clement of Alexandria: Philosophy and the Gospel'
+- n: 3
+  title: 'Faith and Reason: Blaise Pascal, Wager; reasons of the heart'
+- n: 4
+  title: 'Faith and Reason: Summa Theologia 1 Prologue and Question 1'
+- n: 5
+  title: 'Knowledge: Alvin Plantinga, preface to Warranted Christian Belief'
+- n: 6
+  title: 'God''s Existence: Thomas Aquinas, Summa theologiae I, q. 2, a. 3'
+- n: 7
+  title: 'Ethics and Value: Augustine, De Musica'
+- n: 8
+  title: 'Ethics and Value: Eleonore Stump, Other-Worldly Redemption'
