@@ -1,18 +1,16 @@
-# Drafted by Claude: Intro organized by topic, with one slide deck. Import into the MIHLab Hub
-# (Courses -> Import from GitHub) to manage it there; after that the Hub replaces this file.
+# Published from MIHLab Hub (Site Course 'intro-2027').
+# Edit the course in the Hub: this file is replaced on every publish.
 course:
   slug: intro-2027
   folder: 2027_intro
-  layout: topics
   code: PHIL101B
   title: Introduction to Philosophy
   term: Spring 2027
   instructor: Dr. Monty Reynolds
   email: mreynolds1@stetson.edu
   institution: Stetson University
-  lms: ''
-  meets: ''
   slide_theme: /css/mihlab-slides.scss
+  layout: topics
 extra_pages:
 - text: 🏠 Course home
   href: index.qmd
