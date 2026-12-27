@@ -1,0 +1,87 @@
+
+.navbar-dark .navbar-brand {
+  color: #ffffff;
+}
+
+/* Stetson logo in the margin: it is drawn for a white page, so give it a light card on the dark theme */
+#quarto-margin-sidebar .margin-header img,
+.quarto-margin-header img {
+  background: #ffffff;
+  border-radius: 0.75rem;
+  padding: 0.5rem 0.75rem;
+  max-width: 100%;
+}
+
+div.csl-entry {
+  margin-top: 1rem;
+}
+
+div.csl-entry a::before {
+  content: "\a";
+  white-space: pre;
+}
+
+div.csl-entry a {
+  color: #7DD3E8;
+}
+
+/* CSS */
+.button-61 {
+    align-items: center;
+    appearance: none;
+    border-radius: 9999px;
+    border-style: none;
+    box-shadow: none;
+    box-sizing: border-box;
+    color: #0a1929;
+    cursor: pointer;
+    display: inline-flex;
+    font-family: Inter, system-ui, sans-serif;
+    font-size: .875rem;
+    font-weight: 600;
+    min-height: 44px;
+    justify-content: center;
+    letter-spacing: .0892857em;
+    line-height: normal;
+    min-width: 64px;
+    outline: none;
+    overflow: visible;
+    padding: 0 24px;
+    position: relative;
+    text-align: center;
+    text-decoration: none;
+    text-transform: uppercase;
+    transition: box-shadow 280ms cubic-bezier(.4, 0, .2, 1);
+    user-select: none;
+    -webkit-user-select: none;
+    touch-action: manipulation;
+    vertical-align: middle;
+    will-change: transform,opacity;
+  }
+  
+  .button-61:hover {
+    background-color: #7DD3E8 !important;
+    box-shadow: 0 0 0 4px rgba(125, 211, 232, .18);
+  }
+  
+  .button-61:disabled {
+    background-color: rgba(0, 0, 0, .12);
+    box-shadow: rgba(0, 0, 0, .2) 0 0 0 0, rgba(0, 0, 0, .14) 0 0 0 0, rgba(0, 0, 0, .12) 0 0 0 0;
+    color: rgba(0, 0, 0, .37);
+    cursor: default;
+    pointer-events: none;
+  }
+  
+  .button-61:not(:disabled) {
+    background-color: #4DBDD9;
+  }
+  
+  .button-61:focus-visible {
+    outline: 2px solid #7DD3E8;
+    outline-offset: 3px;
+  }
+  
+  .button-61:active {
+    box-shadow: none;
+    background: #3AA8C4;
+  }
